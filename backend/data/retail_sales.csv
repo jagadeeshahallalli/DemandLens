@@ -1,0 +1,4321 @@
+date,product_id,product_name,category,units_sold
+2025-06-29,P001,Laptop,Electronics,31
+2025-06-30,P001,Laptop,Electronics,22
+2025-07-01,P001,Laptop,Electronics,27
+2025-07-02,P001,Laptop,Electronics,28
+2025-07-03,P001,Laptop,Electronics,19
+2025-07-04,P001,Laptop,Electronics,22
+2025-07-05,P001,Laptop,Electronics,31
+2025-07-06,P001,Laptop,Electronics,30
+2025-07-07,P001,Laptop,Electronics,26
+2025-07-08,P001,Laptop,Electronics,23
+2025-07-09,P001,Laptop,Electronics,28
+2025-07-10,P001,Laptop,Electronics,28
+2025-07-11,P001,Laptop,Electronics,26
+2025-07-12,P001,Laptop,Electronics,35
+2025-07-13,P001,Laptop,Electronics,33
+2025-07-14,P001,Laptop,Electronics,24
+2025-07-15,P001,Laptop,Electronics,27
+2025-07-16,P001,Laptop,Electronics,24
+2025-07-17,P001,Laptop,Electronics,29
+2025-07-18,P001,Laptop,Electronics,26
+2025-07-19,P001,Laptop,Electronics,31
+2025-07-20,P001,Laptop,Electronics,30
+2025-07-21,P001,Laptop,Electronics,31
+2025-07-22,P001,Laptop,Electronics,26
+2025-07-23,P001,Laptop,Electronics,26
+2025-07-24,P001,Laptop,Electronics,26
+2025-07-25,P001,Laptop,Electronics,29
+2025-07-26,P001,Laptop,Electronics,34
+2025-07-27,P001,Laptop,Electronics,34
+2025-07-28,P001,Laptop,Electronics,29
+2025-07-29,P001,Laptop,Electronics,34
+2025-07-30,P001,Laptop,Electronics,26
+2025-07-31,P001,Laptop,Electronics,26
+2025-08-01,P001,Laptop,Electronics,25
+2025-08-02,P001,Laptop,Electronics,35
+2025-08-03,P001,Laptop,Electronics,37
+2025-08-04,P001,Laptop,Electronics,28
+2025-08-05,P001,Laptop,Electronics,26
+2025-08-06,P001,Laptop,Electronics,26
+2025-08-07,P001,Laptop,Electronics,30
+2025-08-08,P001,Laptop,Electronics,30
+2025-08-09,P001,Laptop,Electronics,36
+2025-08-10,P001,Laptop,Electronics,32
+2025-08-11,P001,Laptop,Electronics,29
+2025-08-12,P001,Laptop,Electronics,29
+2025-08-13,P001,Laptop,Electronics,29
+2025-08-14,P001,Laptop,Electronics,31
+2025-08-15,P001,Laptop,Electronics,29
+2025-08-16,P001,Laptop,Electronics,37
+2025-08-17,P001,Laptop,Electronics,35
+2025-08-18,P001,Laptop,Electronics,30
+2025-08-19,P001,Laptop,Electronics,31
+2025-08-20,P001,Laptop,Electronics,25
+2025-08-21,P001,Laptop,Electronics,28
+2025-08-22,P001,Laptop,Electronics,28
+2025-08-23,P001,Laptop,Electronics,33
+2025-08-24,P001,Laptop,Electronics,34
+2025-08-25,P001,Laptop,Electronics,34
+2025-08-26,P001,Laptop,Electronics,27
+2025-08-27,P001,Laptop,Electronics,32
+2025-08-28,P001,Laptop,Electronics,25
+2025-08-29,P001,Laptop,Electronics,29
+2025-08-30,P001,Laptop,Electronics,36
+2025-08-31,P001,Laptop,Electronics,37
+2025-09-01,P001,Laptop,Electronics,32
+2025-09-02,P001,Laptop,Electronics,32
+2025-09-03,P001,Laptop,Electronics,29
+2025-09-04,P001,Laptop,Electronics,29
+2025-09-05,P001,Laptop,Electronics,33
+2025-09-06,P001,Laptop,Electronics,35
+2025-09-07,P001,Laptop,Electronics,32
+2025-09-08,P001,Laptop,Electronics,27
+2025-09-09,P001,Laptop,Electronics,27
+2025-09-10,P001,Laptop,Electronics,32
+2025-09-11,P001,Laptop,Electronics,31
+2025-09-12,P001,Laptop,Electronics,32
+2025-09-13,P001,Laptop,Electronics,35
+2025-09-14,P001,Laptop,Electronics,37
+2025-09-15,P001,Laptop,Electronics,32
+2025-09-16,P001,Laptop,Electronics,30
+2025-09-17,P001,Laptop,Electronics,32
+2025-09-18,P001,Laptop,Electronics,29
+2025-09-19,P001,Laptop,Electronics,29
+2025-09-20,P001,Laptop,Electronics,36
+2025-09-21,P001,Laptop,Electronics,33
+2025-09-22,P001,Laptop,Electronics,32
+2025-09-23,P001,Laptop,Electronics,29
+2025-09-24,P001,Laptop,Electronics,31
+2025-09-25,P001,Laptop,Electronics,32
+2025-09-26,P001,Laptop,Electronics,32
+2025-09-27,P001,Laptop,Electronics,39
+2025-09-28,P001,Laptop,Electronics,37
+2025-09-29,P001,Laptop,Electronics,30
+2025-09-30,P001,Laptop,Electronics,31
+2025-10-01,P001,Laptop,Electronics,26
+2025-10-02,P001,Laptop,Electronics,27
+2025-10-03,P001,Laptop,Electronics,27
+2025-10-04,P001,Laptop,Electronics,34
+2025-10-05,P001,Laptop,Electronics,38
+2025-10-06,P001,Laptop,Electronics,28
+2025-10-07,P001,Laptop,Electronics,30
+2025-10-08,P001,Laptop,Electronics,35
+2025-10-09,P001,Laptop,Electronics,30
+2025-10-10,P001,Laptop,Electronics,33
+2025-10-11,P001,Laptop,Electronics,34
+2025-10-12,P001,Laptop,Electronics,37
+2025-10-13,P001,Laptop,Electronics,28
+2025-10-14,P001,Laptop,Electronics,30
+2025-10-15,P001,Laptop,Electronics,34
+2025-10-16,P001,Laptop,Electronics,26
+2025-10-17,P001,Laptop,Electronics,32
+2025-10-18,P001,Laptop,Electronics,38
+2025-10-19,P001,Laptop,Electronics,35
+2025-10-20,P001,Laptop,Electronics,27
+2025-10-21,P001,Laptop,Electronics,31
+2025-10-22,P001,Laptop,Electronics,29
+2025-10-23,P001,Laptop,Electronics,32
+2025-10-24,P001,Laptop,Electronics,31
+2025-10-25,P001,Laptop,Electronics,42
+2025-10-26,P001,Laptop,Electronics,37
+2025-10-27,P001,Laptop,Electronics,28
+2025-10-28,P001,Laptop,Electronics,32
+2025-10-29,P001,Laptop,Electronics,32
+2025-10-30,P001,Laptop,Electronics,35
+2025-10-31,P001,Laptop,Electronics,33
+2025-11-01,P001,Laptop,Electronics,38
+2025-11-02,P001,Laptop,Electronics,42
+2025-11-03,P001,Laptop,Electronics,27
+2025-11-04,P001,Laptop,Electronics,29
+2025-11-05,P001,Laptop,Electronics,28
+2025-11-06,P001,Laptop,Electronics,30
+2025-11-07,P001,Laptop,Electronics,27
+2025-11-08,P001,Laptop,Electronics,39
+2025-11-09,P001,Laptop,Electronics,36
+2025-11-10,P001,Laptop,Electronics,26
+2025-11-11,P001,Laptop,Electronics,28
+2025-11-12,P001,Laptop,Electronics,32
+2025-11-13,P001,Laptop,Electronics,33
+2025-11-14,P001,Laptop,Electronics,37
+2025-11-15,P001,Laptop,Electronics,45
+2025-11-16,P001,Laptop,Electronics,38
+2025-11-17,P001,Laptop,Electronics,28
+2025-11-18,P001,Laptop,Electronics,24
+2025-11-19,P001,Laptop,Electronics,31
+2025-11-20,P001,Laptop,Electronics,28
+2025-11-21,P001,Laptop,Electronics,29
+2025-11-22,P001,Laptop,Electronics,35
+2025-11-23,P001,Laptop,Electronics,36
+2025-11-24,P001,Laptop,Electronics,34
+2025-11-25,P001,Laptop,Electronics,31
+2025-11-26,P001,Laptop,Electronics,30
+2025-11-27,P001,Laptop,Electronics,27
+2025-11-28,P001,Laptop,Electronics,25
+2025-11-29,P001,Laptop,Electronics,35
+2025-11-30,P001,Laptop,Electronics,36
+2025-12-01,P001,Laptop,Electronics,35
+2025-12-02,P001,Laptop,Electronics,30
+2025-12-03,P001,Laptop,Electronics,33
+2025-12-04,P001,Laptop,Electronics,28
+2025-12-05,P001,Laptop,Electronics,26
+2025-12-06,P001,Laptop,Electronics,33
+2025-12-07,P001,Laptop,Electronics,34
+2025-12-08,P001,Laptop,Electronics,36
+2025-12-09,P001,Laptop,Electronics,27
+2025-12-10,P001,Laptop,Electronics,32
+2025-12-11,P001,Laptop,Electronics,27
+2025-12-12,P001,Laptop,Electronics,32
+2025-12-13,P001,Laptop,Electronics,37
+2025-12-14,P001,Laptop,Electronics,35
+2025-12-15,P001,Laptop,Electronics,29
+2025-12-16,P001,Laptop,Electronics,27
+2025-12-17,P001,Laptop,Electronics,31
+2025-12-18,P001,Laptop,Electronics,28
+2025-12-19,P001,Laptop,Electronics,25
+2025-12-20,P001,Laptop,Electronics,31
+2025-12-21,P001,Laptop,Electronics,35
+2025-12-22,P001,Laptop,Electronics,34
+2025-12-23,P001,Laptop,Electronics,29
+2025-12-24,P001,Laptop,Electronics,29
+2025-12-25,P001,Laptop,Electronics,30
+2025-12-26,P001,Laptop,Electronics,33
+2025-12-27,P001,Laptop,Electronics,35
+2025-12-28,P001,Laptop,Electronics,33
+2025-12-29,P001,Laptop,Electronics,32
+2025-12-30,P001,Laptop,Electronics,30
+2025-12-31,P001,Laptop,Electronics,33
+2026-01-01,P001,Laptop,Electronics,29
+2026-01-02,P001,Laptop,Electronics,25
+2026-01-03,P001,Laptop,Electronics,30
+2026-01-04,P001,Laptop,Electronics,39
+2026-01-05,P001,Laptop,Electronics,33
+2026-01-06,P001,Laptop,Electronics,28
+2026-01-07,P001,Laptop,Electronics,27
+2026-01-08,P001,Laptop,Electronics,32
+2026-01-09,P001,Laptop,Electronics,25
+2026-01-10,P001,Laptop,Electronics,31
+2026-01-11,P001,Laptop,Electronics,35
+2026-01-12,P001,Laptop,Electronics,27
+2026-01-13,P001,Laptop,Electronics,28
+2026-01-14,P001,Laptop,Electronics,27
+2026-01-15,P001,Laptop,Electronics,29
+2026-01-16,P001,Laptop,Electronics,32
+2026-01-17,P001,Laptop,Electronics,33
+2026-01-18,P001,Laptop,Electronics,35
+2026-01-19,P001,Laptop,Electronics,21
+2026-01-20,P001,Laptop,Electronics,27
+2026-01-21,P001,Laptop,Electronics,25
+2026-01-22,P001,Laptop,Electronics,24
+2026-01-23,P001,Laptop,Electronics,25
+2026-01-24,P001,Laptop,Electronics,32
+2026-01-25,P001,Laptop,Electronics,35
+2026-01-26,P001,Laptop,Electronics,23
+2026-01-27,P001,Laptop,Electronics,27
+2026-01-28,P001,Laptop,Electronics,26
+2026-01-29,P001,Laptop,Electronics,26
+2026-01-30,P001,Laptop,Electronics,30
+2026-01-31,P001,Laptop,Electronics,34
+2026-02-01,P001,Laptop,Electronics,36
+2026-02-02,P001,Laptop,Electronics,26
+2026-02-03,P001,Laptop,Electronics,25
+2026-02-04,P001,Laptop,Electronics,26
+2026-02-05,P001,Laptop,Electronics,27
+2026-02-06,P001,Laptop,Electronics,27
+2026-02-07,P001,Laptop,Electronics,29
+2026-02-08,P001,Laptop,Electronics,32
+2026-02-09,P001,Laptop,Electronics,27
+2026-02-10,P001,Laptop,Electronics,34
+2026-02-11,P001,Laptop,Electronics,32
+2026-02-12,P001,Laptop,Electronics,24
+2026-02-13,P001,Laptop,Electronics,26
+2026-02-14,P001,Laptop,Electronics,27
+2026-02-15,P001,Laptop,Electronics,30
+2026-02-16,P001,Laptop,Electronics,27
+2026-02-17,P001,Laptop,Electronics,30
+2026-02-18,P001,Laptop,Electronics,24
+2026-02-19,P001,Laptop,Electronics,24
+2026-02-20,P001,Laptop,Electronics,20
+2026-02-21,P001,Laptop,Electronics,31
+2026-02-22,P001,Laptop,Electronics,28
+2026-02-23,P001,Laptop,Electronics,25
+2026-02-24,P001,Laptop,Electronics,23
+2026-02-25,P001,Laptop,Electronics,26
+2026-02-26,P001,Laptop,Electronics,21
+2026-02-27,P001,Laptop,Electronics,22
+2026-02-28,P001,Laptop,Electronics,38
+2026-03-01,P001,Laptop,Electronics,27
+2026-03-02,P001,Laptop,Electronics,23
+2026-03-03,P001,Laptop,Electronics,31
+2026-03-04,P001,Laptop,Electronics,35
+2026-03-05,P001,Laptop,Electronics,22
+2026-03-06,P001,Laptop,Electronics,25
+2026-03-07,P001,Laptop,Electronics,32
+2026-03-08,P001,Laptop,Electronics,36
+2026-03-09,P001,Laptop,Electronics,23
+2026-03-10,P001,Laptop,Electronics,25
+2026-03-11,P001,Laptop,Electronics,28
+2026-03-12,P001,Laptop,Electronics,27
+2026-03-13,P001,Laptop,Electronics,25
+2026-03-14,P001,Laptop,Electronics,31
+2026-03-15,P001,Laptop,Electronics,27
+2026-03-16,P001,Laptop,Electronics,25
+2026-03-17,P001,Laptop,Electronics,25
+2026-03-18,P001,Laptop,Electronics,26
+2026-03-19,P001,Laptop,Electronics,24
+2026-03-20,P001,Laptop,Electronics,27
+2026-03-21,P001,Laptop,Electronics,34
+2026-03-22,P001,Laptop,Electronics,31
+2026-03-23,P001,Laptop,Electronics,27
+2026-03-24,P001,Laptop,Electronics,26
+2026-03-25,P001,Laptop,Electronics,26
+2026-03-26,P001,Laptop,Electronics,24
+2026-03-27,P001,Laptop,Electronics,27
+2026-03-28,P001,Laptop,Electronics,31
+2026-03-29,P001,Laptop,Electronics,37
+2026-03-30,P001,Laptop,Electronics,31
+2026-03-31,P001,Laptop,Electronics,27
+2026-04-01,P001,Laptop,Electronics,24
+2026-04-02,P001,Laptop,Electronics,23
+2026-04-03,P001,Laptop,Electronics,30
+2026-04-04,P001,Laptop,Electronics,32
+2026-04-05,P001,Laptop,Electronics,33
+2026-04-06,P001,Laptop,Electronics,21
+2026-04-07,P001,Laptop,Electronics,29
+2026-04-08,P001,Laptop,Electronics,27
+2026-04-09,P001,Laptop,Electronics,23
+2026-04-10,P001,Laptop,Electronics,25
+2026-04-11,P001,Laptop,Electronics,32
+2026-04-12,P001,Laptop,Electronics,32
+2026-04-13,P001,Laptop,Electronics,25
+2026-04-14,P001,Laptop,Electronics,26
+2026-04-15,P001,Laptop,Electronics,26
+2026-04-16,P001,Laptop,Electronics,27
+2026-04-17,P001,Laptop,Electronics,31
+2026-04-18,P001,Laptop,Electronics,24
+2026-04-19,P001,Laptop,Electronics,31
+2026-04-20,P001,Laptop,Electronics,27
+2026-04-21,P001,Laptop,Electronics,28
+2026-04-22,P001,Laptop,Electronics,26
+2026-04-23,P001,Laptop,Electronics,21
+2026-04-24,P001,Laptop,Electronics,28
+2026-04-25,P001,Laptop,Electronics,37
+2026-04-26,P001,Laptop,Electronics,28
+2026-04-27,P001,Laptop,Electronics,30
+2026-04-28,P001,Laptop,Electronics,26
+2026-04-29,P001,Laptop,Electronics,27
+2026-04-30,P001,Laptop,Electronics,24
+2026-05-01,P001,Laptop,Electronics,26
+2026-05-02,P001,Laptop,Electronics,37
+2026-05-03,P001,Laptop,Electronics,34
+2026-05-04,P001,Laptop,Electronics,33
+2026-05-05,P001,Laptop,Electronics,31
+2026-05-06,P001,Laptop,Electronics,29
+2026-05-07,P001,Laptop,Electronics,33
+2026-05-08,P001,Laptop,Electronics,29
+2026-05-09,P001,Laptop,Electronics,36
+2026-05-10,P001,Laptop,Electronics,32
+2026-05-11,P001,Laptop,Electronics,28
+2026-05-12,P001,Laptop,Electronics,26
+2026-05-13,P001,Laptop,Electronics,31
+2026-05-14,P001,Laptop,Electronics,24
+2026-05-15,P001,Laptop,Electronics,30
+2026-05-16,P001,Laptop,Electronics,33
+2026-05-17,P001,Laptop,Electronics,37
+2026-05-18,P001,Laptop,Electronics,31
+2026-05-19,P001,Laptop,Electronics,34
+2026-05-20,P001,Laptop,Electronics,31
+2026-05-21,P001,Laptop,Electronics,24
+2026-05-22,P001,Laptop,Electronics,28
+2026-05-23,P001,Laptop,Electronics,31
+2026-05-24,P001,Laptop,Electronics,33
+2026-05-25,P001,Laptop,Electronics,33
+2026-05-26,P001,Laptop,Electronics,31
+2026-05-27,P001,Laptop,Electronics,27
+2026-05-28,P001,Laptop,Electronics,26
+2026-05-29,P001,Laptop,Electronics,29
+2026-05-30,P001,Laptop,Electronics,32
+2026-05-31,P001,Laptop,Electronics,33
+2026-06-01,P001,Laptop,Electronics,30
+2026-06-02,P001,Laptop,Electronics,33
+2026-06-03,P001,Laptop,Electronics,32
+2026-06-04,P001,Laptop,Electronics,23
+2026-06-05,P001,Laptop,Electronics,31
+2026-06-06,P001,Laptop,Electronics,36
+2026-06-07,P001,Laptop,Electronics,37
+2026-06-08,P001,Laptop,Electronics,35
+2026-06-09,P001,Laptop,Electronics,24
+2026-06-10,P001,Laptop,Electronics,29
+2026-06-11,P001,Laptop,Electronics,32
+2026-06-12,P001,Laptop,Electronics,26
+2026-06-13,P001,Laptop,Electronics,41
+2026-06-14,P001,Laptop,Electronics,38
+2026-06-15,P001,Laptop,Electronics,33
+2026-06-16,P001,Laptop,Electronics,29
+2026-06-17,P001,Laptop,Electronics,34
+2026-06-18,P001,Laptop,Electronics,34
+2026-06-19,P001,Laptop,Electronics,32
+2026-06-20,P001,Laptop,Electronics,38
+2026-06-21,P001,Laptop,Electronics,39
+2026-06-22,P001,Laptop,Electronics,29
+2026-06-23,P001,Laptop,Electronics,31
+2026-06-24,P001,Laptop,Electronics,31
+2026-06-25,P001,Laptop,Electronics,33
+2026-06-26,P001,Laptop,Electronics,35
+2026-06-27,P001,Laptop,Electronics,35
+2026-06-28,P001,Laptop,Electronics,38
+2026-06-29,P001,Laptop,Electronics,37
+2026-06-30,P001,Laptop,Electronics,30
+2026-07-01,P001,Laptop,Electronics,30
+2026-07-02,P001,Laptop,Electronics,33
+2026-07-03,P001,Laptop,Electronics,35
+2026-07-04,P001,Laptop,Electronics,39
+2026-07-05,P001,Laptop,Electronics,43
+2026-07-06,P001,Laptop,Electronics,36
+2026-07-07,P001,Laptop,Electronics,36
+2026-07-08,P001,Laptop,Electronics,35
+2026-07-09,P001,Laptop,Electronics,40
+2026-07-10,P001,Laptop,Electronics,33
+2026-07-11,P001,Laptop,Electronics,34
+2026-07-12,P001,Laptop,Electronics,45
+2026-07-13,P001,Laptop,Electronics,32
+2026-07-14,P001,Laptop,Electronics,34
+2026-07-15,P001,Laptop,Electronics,38
+2026-07-16,P001,Laptop,Electronics,29
+2026-07-17,P001,Laptop,Electronics,30
+2026-07-18,P001,Laptop,Electronics,36
+2026-07-19,P001,Laptop,Electronics,39
+2026-07-20,P001,Laptop,Electronics,36
+2026-07-21,P001,Laptop,Electronics,36
+2026-07-22,P001,Laptop,Electronics,35
+2026-07-23,P001,Laptop,Electronics,31
+2026-07-24,P001,Laptop,Electronics,28
+2026-07-25,P001,Laptop,Electronics,42
+2026-07-26,P001,Laptop,Electronics,41
+2026-07-27,P001,Laptop,Electronics,37
+2026-07-28,P001,Laptop,Electronics,37
+2026-07-29,P001,Laptop,Electronics,36
+2026-07-30,P001,Laptop,Electronics,38
+2026-07-31,P001,Laptop,Electronics,36
+2026-08-01,P001,Laptop,Electronics,44
+2026-08-02,P001,Laptop,Electronics,41
+2026-08-03,P001,Laptop,Electronics,35
+2026-08-04,P001,Laptop,Electronics,36
+2026-08-05,P001,Laptop,Electronics,38
+2026-08-06,P001,Laptop,Electronics,35
+2026-08-07,P001,Laptop,Electronics,38
+2026-08-08,P001,Laptop,Electronics,43
+2026-08-09,P001,Laptop,Electronics,43
+2026-08-10,P001,Laptop,Electronics,39
+2026-08-11,P001,Laptop,Electronics,31
+2026-08-12,P001,Laptop,Electronics,33
+2026-08-13,P001,Laptop,Electronics,32
+2026-08-14,P001,Laptop,Electronics,30
+2026-08-15,P001,Laptop,Electronics,42
+2026-08-16,P001,Laptop,Electronics,47
+2026-08-17,P001,Laptop,Electronics,36
+2026-08-18,P001,Laptop,Electronics,38
+2026-08-19,P001,Laptop,Electronics,40
+2026-08-20,P001,Laptop,Electronics,41
+2026-08-21,P001,Laptop,Electronics,37
+2026-08-22,P001,Laptop,Electronics,49
+2026-08-23,P001,Laptop,Electronics,45
+2026-08-24,P001,Laptop,Electronics,35
+2026-08-25,P001,Laptop,Electronics,36
+2026-08-26,P001,Laptop,Electronics,33
+2026-08-27,P001,Laptop,Electronics,35
+2026-08-28,P001,Laptop,Electronics,37
+2026-08-29,P001,Laptop,Electronics,48
+2026-08-30,P001,Laptop,Electronics,51
+2026-08-31,P001,Laptop,Electronics,34
+2026-09-01,P001,Laptop,Electronics,39
+2026-09-02,P001,Laptop,Electronics,35
+2026-09-03,P001,Laptop,Electronics,40
+2026-09-04,P001,Laptop,Electronics,38
+2026-09-05,P001,Laptop,Electronics,40
+2026-09-06,P001,Laptop,Electronics,49
+2026-09-07,P001,Laptop,Electronics,37
+2026-09-08,P001,Laptop,Electronics,37
+2026-09-09,P001,Laptop,Electronics,35
+2026-09-10,P001,Laptop,Electronics,37
+2026-09-11,P001,Laptop,Electronics,40
+2026-09-12,P001,Laptop,Electronics,46
+2026-09-13,P001,Laptop,Electronics,47
+2026-09-14,P001,Laptop,Electronics,40
+2026-09-15,P001,Laptop,Electronics,43
+2026-09-16,P001,Laptop,Electronics,38
+2026-09-17,P001,Laptop,Electronics,34
+2026-09-18,P001,Laptop,Electronics,42
+2026-09-19,P001,Laptop,Electronics,46
+2026-09-20,P001,Laptop,Electronics,50
+2026-09-21,P001,Laptop,Electronics,40
+2026-09-22,P001,Laptop,Electronics,39
+2026-09-23,P001,Laptop,Electronics,40
+2026-09-24,P001,Laptop,Electronics,45
+2026-09-25,P001,Laptop,Electronics,45
+2026-09-26,P001,Laptop,Electronics,47
+2026-09-27,P001,Laptop,Electronics,48
+2026-09-28,P001,Laptop,Electronics,42
+2026-09-29,P001,Laptop,Electronics,37
+2026-09-30,P001,Laptop,Electronics,40
+2026-10-01,P001,Laptop,Electronics,39
+2026-10-02,P001,Laptop,Electronics,40
+2026-10-03,P001,Laptop,Electronics,45
+2026-10-04,P001,Laptop,Electronics,42
+2026-10-05,P001,Laptop,Electronics,33
+2026-10-06,P001,Laptop,Electronics,36
+2026-10-07,P001,Laptop,Electronics,38
+2026-10-08,P001,Laptop,Electronics,39
+2026-10-09,P001,Laptop,Electronics,45
+2026-10-10,P001,Laptop,Electronics,51
+2026-10-11,P001,Laptop,Electronics,44
+2026-10-12,P001,Laptop,Electronics,40
+2026-10-13,P001,Laptop,Electronics,38
+2026-10-14,P001,Laptop,Electronics,39
+2026-10-15,P001,Laptop,Electronics,40
+2026-10-16,P001,Laptop,Electronics,41
+2026-10-17,P001,Laptop,Electronics,46
+2026-10-18,P001,Laptop,Electronics,50
+2026-10-19,P001,Laptop,Electronics,36
+2026-10-20,P001,Laptop,Electronics,39
+2026-10-21,P001,Laptop,Electronics,47
+2026-10-22,P001,Laptop,Electronics,40
+2026-10-23,P001,Laptop,Electronics,44
+2026-10-24,P001,Laptop,Electronics,47
+2026-10-25,P001,Laptop,Electronics,49
+2026-10-26,P001,Laptop,Electronics,39
+2026-10-27,P001,Laptop,Electronics,39
+2026-10-28,P001,Laptop,Electronics,37
+2026-10-29,P001,Laptop,Electronics,41
+2026-10-30,P001,Laptop,Electronics,37
+2026-10-31,P001,Laptop,Electronics,49
+2026-11-01,P001,Laptop,Electronics,50
+2026-11-02,P001,Laptop,Electronics,40
+2026-11-03,P001,Laptop,Electronics,38
+2026-11-04,P001,Laptop,Electronics,40
+2026-11-05,P001,Laptop,Electronics,38
+2026-11-06,P001,Laptop,Electronics,42
+2026-11-07,P001,Laptop,Electronics,41
+2026-11-08,P001,Laptop,Electronics,46
+2026-11-09,P001,Laptop,Electronics,33
+2026-11-10,P001,Laptop,Electronics,34
+2026-11-11,P001,Laptop,Electronics,43
+2026-11-12,P001,Laptop,Electronics,41
+2026-11-13,P001,Laptop,Electronics,37
+2026-11-14,P001,Laptop,Electronics,42
+2026-11-15,P001,Laptop,Electronics,38
+2026-11-16,P001,Laptop,Electronics,37
+2026-11-17,P001,Laptop,Electronics,46
+2026-11-18,P001,Laptop,Electronics,40
+2026-11-19,P001,Laptop,Electronics,37
+2026-11-20,P001,Laptop,Electronics,40
+2026-11-21,P001,Laptop,Electronics,41
+2026-11-22,P001,Laptop,Electronics,45
+2026-11-23,P001,Laptop,Electronics,39
+2026-11-24,P001,Laptop,Electronics,38
+2026-11-25,P001,Laptop,Electronics,41
+2026-11-26,P001,Laptop,Electronics,39
+2026-11-27,P001,Laptop,Electronics,40
+2026-11-28,P001,Laptop,Electronics,44
+2026-11-29,P001,Laptop,Electronics,48
+2026-11-30,P001,Laptop,Electronics,43
+2026-12-01,P001,Laptop,Electronics,35
+2026-12-02,P001,Laptop,Electronics,35
+2026-12-03,P001,Laptop,Electronics,42
+2026-12-04,P001,Laptop,Electronics,37
+2026-12-05,P001,Laptop,Electronics,49
+2026-12-06,P001,Laptop,Electronics,44
+2026-12-07,P001,Laptop,Electronics,42
+2026-12-08,P001,Laptop,Electronics,38
+2026-12-09,P001,Laptop,Electronics,38
+2026-12-10,P001,Laptop,Electronics,42
+2026-12-11,P001,Laptop,Electronics,36
+2026-12-12,P001,Laptop,Electronics,42
+2026-12-13,P001,Laptop,Electronics,43
+2026-12-14,P001,Laptop,Electronics,38
+2026-12-15,P001,Laptop,Electronics,32
+2026-12-16,P001,Laptop,Electronics,39
+2026-12-17,P001,Laptop,Electronics,35
+2026-12-18,P001,Laptop,Electronics,40
+2026-12-19,P001,Laptop,Electronics,37
+2026-12-20,P001,Laptop,Electronics,42
+2025-06-29,P002,Smartphone,Electronics,65
+2025-06-30,P002,Smartphone,Electronics,59
+2025-07-01,P002,Smartphone,Electronics,67
+2025-07-02,P002,Smartphone,Electronics,64
+2025-07-03,P002,Smartphone,Electronics,64
+2025-07-04,P002,Smartphone,Electronics,65
+2025-07-05,P002,Smartphone,Electronics,81
+2025-07-06,P002,Smartphone,Electronics,72
+2025-07-07,P002,Smartphone,Electronics,72
+2025-07-08,P002,Smartphone,Electronics,72
+2025-07-09,P002,Smartphone,Electronics,70
+2025-07-10,P002,Smartphone,Electronics,72
+2025-07-11,P002,Smartphone,Electronics,70
+2025-07-12,P002,Smartphone,Electronics,97
+2025-07-13,P002,Smartphone,Electronics,81
+2025-07-14,P002,Smartphone,Electronics,66
+2025-07-15,P002,Smartphone,Electronics,63
+2025-07-16,P002,Smartphone,Electronics,61
+2025-07-17,P002,Smartphone,Electronics,59
+2025-07-18,P002,Smartphone,Electronics,62
+2025-07-19,P002,Smartphone,Electronics,83
+2025-07-20,P002,Smartphone,Electronics,86
+2025-07-21,P002,Smartphone,Electronics,70
+2025-07-22,P002,Smartphone,Electronics,64
+2025-07-23,P002,Smartphone,Electronics,77
+2025-07-24,P002,Smartphone,Electronics,76
+2025-07-25,P002,Smartphone,Electronics,69
+2025-07-26,P002,Smartphone,Electronics,80
+2025-07-27,P002,Smartphone,Electronics,90
+2025-07-28,P002,Smartphone,Electronics,73
+2025-07-29,P002,Smartphone,Electronics,60
+2025-07-30,P002,Smartphone,Electronics,71
+2025-07-31,P002,Smartphone,Electronics,74
+2025-08-01,P002,Smartphone,Electronics,65
+2025-08-02,P002,Smartphone,Electronics,88
+2025-08-03,P002,Smartphone,Electronics,76
+2025-08-04,P002,Smartphone,Electronics,83
+2025-08-05,P002,Smartphone,Electronics,83
+2025-08-06,P002,Smartphone,Electronics,71
+2025-08-07,P002,Smartphone,Electronics,76
+2025-08-08,P002,Smartphone,Electronics,55
+2025-08-09,P002,Smartphone,Electronics,79
+2025-08-10,P002,Smartphone,Electronics,86
+2025-08-11,P002,Smartphone,Electronics,66
+2025-08-12,P002,Smartphone,Electronics,80
+2025-08-13,P002,Smartphone,Electronics,90
+2025-08-14,P002,Smartphone,Electronics,65
+2025-08-15,P002,Smartphone,Electronics,68
+2025-08-16,P002,Smartphone,Electronics,92
+2025-08-17,P002,Smartphone,Electronics,103
+2025-08-18,P002,Smartphone,Electronics,66
+2025-08-19,P002,Smartphone,Electronics,77
+2025-08-20,P002,Smartphone,Electronics,90
+2025-08-21,P002,Smartphone,Electronics,63
+2025-08-22,P002,Smartphone,Electronics,66
+2025-08-23,P002,Smartphone,Electronics,88
+2025-08-24,P002,Smartphone,Electronics,87
+2025-08-25,P002,Smartphone,Electronics,83
+2025-08-26,P002,Smartphone,Electronics,78
+2025-08-27,P002,Smartphone,Electronics,63
+2025-08-28,P002,Smartphone,Electronics,81
+2025-08-29,P002,Smartphone,Electronics,73
+2025-08-30,P002,Smartphone,Electronics,103
+2025-08-31,P002,Smartphone,Electronics,88
+2025-09-01,P002,Smartphone,Electronics,73
+2025-09-02,P002,Smartphone,Electronics,82
+2025-09-03,P002,Smartphone,Electronics,84
+2025-09-04,P002,Smartphone,Electronics,81
+2025-09-05,P002,Smartphone,Electronics,65
+2025-09-06,P002,Smartphone,Electronics,98
+2025-09-07,P002,Smartphone,Electronics,86
+2025-09-08,P002,Smartphone,Electronics,80
+2025-09-09,P002,Smartphone,Electronics,67
+2025-09-10,P002,Smartphone,Electronics,82
+2025-09-11,P002,Smartphone,Electronics,72
+2025-09-12,P002,Smartphone,Electronics,69
+2025-09-13,P002,Smartphone,Electronics,100
+2025-09-14,P002,Smartphone,Electronics,97
+2025-09-15,P002,Smartphone,Electronics,74
+2025-09-16,P002,Smartphone,Electronics,91
+2025-09-17,P002,Smartphone,Electronics,76
+2025-09-18,P002,Smartphone,Electronics,80
+2025-09-19,P002,Smartphone,Electronics,82
+2025-09-20,P002,Smartphone,Electronics,91
+2025-09-21,P002,Smartphone,Electronics,99
+2025-09-22,P002,Smartphone,Electronics,76
+2025-09-23,P002,Smartphone,Electronics,77
+2025-09-24,P002,Smartphone,Electronics,91
+2025-09-25,P002,Smartphone,Electronics,72
+2025-09-26,P002,Smartphone,Electronics,61
+2025-09-27,P002,Smartphone,Electronics,109
+2025-09-28,P002,Smartphone,Electronics,116
+2025-09-29,P002,Smartphone,Electronics,77
+2025-09-30,P002,Smartphone,Electronics,65
+2025-10-01,P002,Smartphone,Electronics,78
+2025-10-02,P002,Smartphone,Electronics,78
+2025-10-03,P002,Smartphone,Electronics,79
+2025-10-04,P002,Smartphone,Electronics,88
+2025-10-05,P002,Smartphone,Electronics,101
+2025-10-06,P002,Smartphone,Electronics,85
+2025-10-07,P002,Smartphone,Electronics,69
+2025-10-08,P002,Smartphone,Electronics,86
+2025-10-09,P002,Smartphone,Electronics,97
+2025-10-10,P002,Smartphone,Electronics,82
+2025-10-11,P002,Smartphone,Electronics,94
+2025-10-12,P002,Smartphone,Electronics,96
+2025-10-13,P002,Smartphone,Electronics,86
+2025-10-14,P002,Smartphone,Electronics,67
+2025-10-15,P002,Smartphone,Electronics,82
+2025-10-16,P002,Smartphone,Electronics,78
+2025-10-17,P002,Smartphone,Electronics,95
+2025-10-18,P002,Smartphone,Electronics,96
+2025-10-19,P002,Smartphone,Electronics,110
+2025-10-20,P002,Smartphone,Electronics,72
+2025-10-21,P002,Smartphone,Electronics,85
+2025-10-22,P002,Smartphone,Electronics,83
+2025-10-23,P002,Smartphone,Electronics,74
+2025-10-24,P002,Smartphone,Electronics,82
+2025-10-25,P002,Smartphone,Electronics,106
+2025-10-26,P002,Smartphone,Electronics,94
+2025-10-27,P002,Smartphone,Electronics,67
+2025-10-28,P002,Smartphone,Electronics,80
+2025-10-29,P002,Smartphone,Electronics,74
+2025-10-30,P002,Smartphone,Electronics,78
+2025-10-31,P002,Smartphone,Electronics,80
+2025-11-01,P002,Smartphone,Electronics,83
+2025-11-02,P002,Smartphone,Electronics,84
+2025-11-03,P002,Smartphone,Electronics,84
+2025-11-04,P002,Smartphone,Electronics,76
+2025-11-05,P002,Smartphone,Electronics,60
+2025-11-06,P002,Smartphone,Electronics,86
+2025-11-07,P002,Smartphone,Electronics,82
+2025-11-08,P002,Smartphone,Electronics,91
+2025-11-09,P002,Smartphone,Electronics,86
+2025-11-10,P002,Smartphone,Electronics,86
+2025-11-11,P002,Smartphone,Electronics,83
+2025-11-12,P002,Smartphone,Electronics,98
+2025-11-13,P002,Smartphone,Electronics,83
+2025-11-14,P002,Smartphone,Electronics,83
+2025-11-15,P002,Smartphone,Electronics,94
+2025-11-16,P002,Smartphone,Electronics,102
+2025-11-17,P002,Smartphone,Electronics,84
+2025-11-18,P002,Smartphone,Electronics,89
+2025-11-19,P002,Smartphone,Electronics,75
+2025-11-20,P002,Smartphone,Electronics,76
+2025-11-21,P002,Smartphone,Electronics,75
+2025-11-22,P002,Smartphone,Electronics,101
+2025-11-23,P002,Smartphone,Electronics,106
+2025-11-24,P002,Smartphone,Electronics,75
+2025-11-25,P002,Smartphone,Electronics,75
+2025-11-26,P002,Smartphone,Electronics,81
+2025-11-27,P002,Smartphone,Electronics,77
+2025-11-28,P002,Smartphone,Electronics,86
+2025-11-29,P002,Smartphone,Electronics,76
+2025-11-30,P002,Smartphone,Electronics,87
+2025-12-01,P002,Smartphone,Electronics,72
+2025-12-02,P002,Smartphone,Electronics,60
+2025-12-03,P002,Smartphone,Electronics,70
+2025-12-04,P002,Smartphone,Electronics,71
+2025-12-05,P002,Smartphone,Electronics,76
+2025-12-06,P002,Smartphone,Electronics,102
+2025-12-07,P002,Smartphone,Electronics,91
+2025-12-08,P002,Smartphone,Electronics,69
+2025-12-09,P002,Smartphone,Electronics,77
+2025-12-10,P002,Smartphone,Electronics,85
+2025-12-11,P002,Smartphone,Electronics,69
+2025-12-12,P002,Smartphone,Electronics,70
+2025-12-13,P002,Smartphone,Electronics,96
+2025-12-14,P002,Smartphone,Electronics,90
+2025-12-15,P002,Smartphone,Electronics,81
+2025-12-16,P002,Smartphone,Electronics,76
+2025-12-17,P002,Smartphone,Electronics,82
+2025-12-18,P002,Smartphone,Electronics,68
+2025-12-19,P002,Smartphone,Electronics,76
+2025-12-20,P002,Smartphone,Electronics,89
+2025-12-21,P002,Smartphone,Electronics,81
+2025-12-22,P002,Smartphone,Electronics,63
+2025-12-23,P002,Smartphone,Electronics,81
+2025-12-24,P002,Smartphone,Electronics,72
+2025-12-25,P002,Smartphone,Electronics,67
+2025-12-26,P002,Smartphone,Electronics,74
+2025-12-27,P002,Smartphone,Electronics,98
+2025-12-28,P002,Smartphone,Electronics,72
+2025-12-29,P002,Smartphone,Electronics,63
+2025-12-30,P002,Smartphone,Electronics,67
+2025-12-31,P002,Smartphone,Electronics,86
+2026-01-01,P002,Smartphone,Electronics,76
+2026-01-02,P002,Smartphone,Electronics,80
+2026-01-03,P002,Smartphone,Electronics,80
+2026-01-04,P002,Smartphone,Electronics,80
+2026-01-05,P002,Smartphone,Electronics,77
+2026-01-06,P002,Smartphone,Electronics,74
+2026-01-07,P002,Smartphone,Electronics,77
+2026-01-08,P002,Smartphone,Electronics,72
+2026-01-09,P002,Smartphone,Electronics,75
+2026-01-10,P002,Smartphone,Electronics,89
+2026-01-11,P002,Smartphone,Electronics,93
+2026-01-12,P002,Smartphone,Electronics,79
+2026-01-13,P002,Smartphone,Electronics,60
+2026-01-14,P002,Smartphone,Electronics,55
+2026-01-15,P002,Smartphone,Electronics,80
+2026-01-16,P002,Smartphone,Electronics,81
+2026-01-17,P002,Smartphone,Electronics,78
+2026-01-18,P002,Smartphone,Electronics,71
+2026-01-19,P002,Smartphone,Electronics,72
+2026-01-20,P002,Smartphone,Electronics,79
+2026-01-21,P002,Smartphone,Electronics,85
+2026-01-22,P002,Smartphone,Electronics,75
+2026-01-23,P002,Smartphone,Electronics,68
+2026-01-24,P002,Smartphone,Electronics,78
+2026-01-25,P002,Smartphone,Electronics,85
+2026-01-26,P002,Smartphone,Electronics,68
+2026-01-27,P002,Smartphone,Electronics,63
+2026-01-28,P002,Smartphone,Electronics,86
+2026-01-29,P002,Smartphone,Electronics,84
+2026-01-30,P002,Smartphone,Electronics,79
+2026-01-31,P002,Smartphone,Electronics,77
+2026-02-01,P002,Smartphone,Electronics,91
+2026-02-02,P002,Smartphone,Electronics,75
+2026-02-03,P002,Smartphone,Electronics,73
+2026-02-04,P002,Smartphone,Electronics,79
+2026-02-05,P002,Smartphone,Electronics,74
+2026-02-06,P002,Smartphone,Electronics,75
+2026-02-07,P002,Smartphone,Electronics,88
+2026-02-08,P002,Smartphone,Electronics,86
+2026-02-09,P002,Smartphone,Electronics,55
+2026-02-10,P002,Smartphone,Electronics,70
+2026-02-11,P002,Smartphone,Electronics,64
+2026-02-12,P002,Smartphone,Electronics,59
+2026-02-13,P002,Smartphone,Electronics,82
+2026-02-14,P002,Smartphone,Electronics,96
+2026-02-15,P002,Smartphone,Electronics,93
+2026-02-16,P002,Smartphone,Electronics,70
+2026-02-17,P002,Smartphone,Electronics,79
+2026-02-18,P002,Smartphone,Electronics,68
+2026-02-19,P002,Smartphone,Electronics,70
+2026-02-20,P002,Smartphone,Electronics,60
+2026-02-21,P002,Smartphone,Electronics,85
+2026-02-22,P002,Smartphone,Electronics,82
+2026-02-23,P002,Smartphone,Electronics,58
+2026-02-24,P002,Smartphone,Electronics,67
+2026-02-25,P002,Smartphone,Electronics,67
+2026-02-26,P002,Smartphone,Electronics,82
+2026-02-27,P002,Smartphone,Electronics,75
+2026-02-28,P002,Smartphone,Electronics,81
+2026-03-01,P002,Smartphone,Electronics,83
+2026-03-02,P002,Smartphone,Electronics,68
+2026-03-03,P002,Smartphone,Electronics,66
+2026-03-04,P002,Smartphone,Electronics,59
+2026-03-05,P002,Smartphone,Electronics,66
+2026-03-06,P002,Smartphone,Electronics,61
+2026-03-07,P002,Smartphone,Electronics,71
+2026-03-08,P002,Smartphone,Electronics,85
+2026-03-09,P002,Smartphone,Electronics,70
+2026-03-10,P002,Smartphone,Electronics,53
+2026-03-11,P002,Smartphone,Electronics,66
+2026-03-12,P002,Smartphone,Electronics,75
+2026-03-13,P002,Smartphone,Electronics,75
+2026-03-14,P002,Smartphone,Electronics,89
+2026-03-15,P002,Smartphone,Electronics,81
+2026-03-16,P002,Smartphone,Electronics,60
+2026-03-17,P002,Smartphone,Electronics,59
+2026-03-18,P002,Smartphone,Electronics,70
+2026-03-19,P002,Smartphone,Electronics,70
+2026-03-20,P002,Smartphone,Electronics,77
+2026-03-21,P002,Smartphone,Electronics,89
+2026-03-22,P002,Smartphone,Electronics,80
+2026-03-23,P002,Smartphone,Electronics,57
+2026-03-24,P002,Smartphone,Electronics,65
+2026-03-25,P002,Smartphone,Electronics,69
+2026-03-26,P002,Smartphone,Electronics,66
+2026-03-27,P002,Smartphone,Electronics,63
+2026-03-28,P002,Smartphone,Electronics,83
+2026-03-29,P002,Smartphone,Electronics,77
+2026-03-30,P002,Smartphone,Electronics,62
+2026-03-31,P002,Smartphone,Electronics,70
+2026-04-01,P002,Smartphone,Electronics,64
+2026-04-02,P002,Smartphone,Electronics,69
+2026-04-03,P002,Smartphone,Electronics,70
+2026-04-04,P002,Smartphone,Electronics,72
+2026-04-05,P002,Smartphone,Electronics,77
+2026-04-06,P002,Smartphone,Electronics,79
+2026-04-07,P002,Smartphone,Electronics,59
+2026-04-08,P002,Smartphone,Electronics,51
+2026-04-09,P002,Smartphone,Electronics,53
+2026-04-10,P002,Smartphone,Electronics,68
+2026-04-11,P002,Smartphone,Electronics,82
+2026-04-12,P002,Smartphone,Electronics,81
+2026-04-13,P002,Smartphone,Electronics,78
+2026-04-14,P002,Smartphone,Electronics,48
+2026-04-15,P002,Smartphone,Electronics,72
+2026-04-16,P002,Smartphone,Electronics,81
+2026-04-17,P002,Smartphone,Electronics,60
+2026-04-18,P002,Smartphone,Electronics,80
+2026-04-19,P002,Smartphone,Electronics,77
+2026-04-20,P002,Smartphone,Electronics,62
+2026-04-21,P002,Smartphone,Electronics,67
+2026-04-22,P002,Smartphone,Electronics,80
+2026-04-23,P002,Smartphone,Electronics,84
+2026-04-24,P002,Smartphone,Electronics,67
+2026-04-25,P002,Smartphone,Electronics,99
+2026-04-26,P002,Smartphone,Electronics,84
+2026-04-27,P002,Smartphone,Electronics,84
+2026-04-28,P002,Smartphone,Electronics,69
+2026-04-29,P002,Smartphone,Electronics,71
+2026-04-30,P002,Smartphone,Electronics,73
+2026-05-01,P002,Smartphone,Electronics,95
+2026-05-02,P002,Smartphone,Electronics,92
+2026-05-03,P002,Smartphone,Electronics,80
+2026-05-04,P002,Smartphone,Electronics,79
+2026-05-05,P002,Smartphone,Electronics,68
+2026-05-06,P002,Smartphone,Electronics,68
+2026-05-07,P002,Smartphone,Electronics,79
+2026-05-08,P002,Smartphone,Electronics,72
+2026-05-09,P002,Smartphone,Electronics,89
+2026-05-10,P002,Smartphone,Electronics,87
+2026-05-11,P002,Smartphone,Electronics,75
+2026-05-12,P002,Smartphone,Electronics,76
+2026-05-13,P002,Smartphone,Electronics,58
+2026-05-14,P002,Smartphone,Electronics,78
+2026-05-15,P002,Smartphone,Electronics,65
+2026-05-16,P002,Smartphone,Electronics,77
+2026-05-17,P002,Smartphone,Electronics,88
+2026-05-18,P002,Smartphone,Electronics,74
+2026-05-19,P002,Smartphone,Electronics,68
+2026-05-20,P002,Smartphone,Electronics,81
+2026-05-21,P002,Smartphone,Electronics,64
+2026-05-22,P002,Smartphone,Electronics,71
+2026-05-23,P002,Smartphone,Electronics,85
+2026-05-24,P002,Smartphone,Electronics,90
+2026-05-25,P002,Smartphone,Electronics,77
+2026-05-26,P002,Smartphone,Electronics,68
+2026-05-27,P002,Smartphone,Electronics,81
+2026-05-28,P002,Smartphone,Electronics,76
+2026-05-29,P002,Smartphone,Electronics,61
+2026-05-30,P002,Smartphone,Electronics,76
+2026-05-31,P002,Smartphone,Electronics,92
+2026-06-01,P002,Smartphone,Electronics,75
+2026-06-02,P002,Smartphone,Electronics,76
+2026-06-03,P002,Smartphone,Electronics,77
+2026-06-04,P002,Smartphone,Electronics,79
+2026-06-05,P002,Smartphone,Electronics,85
+2026-06-06,P002,Smartphone,Electronics,85
+2026-06-07,P002,Smartphone,Electronics,85
+2026-06-08,P002,Smartphone,Electronics,70
+2026-06-09,P002,Smartphone,Electronics,81
+2026-06-10,P002,Smartphone,Electronics,89
+2026-06-11,P002,Smartphone,Electronics,76
+2026-06-12,P002,Smartphone,Electronics,60
+2026-06-13,P002,Smartphone,Electronics,82
+2026-06-14,P002,Smartphone,Electronics,90
+2026-06-15,P002,Smartphone,Electronics,76
+2026-06-16,P002,Smartphone,Electronics,77
+2026-06-17,P002,Smartphone,Electronics,81
+2026-06-18,P002,Smartphone,Electronics,79
+2026-06-19,P002,Smartphone,Electronics,90
+2026-06-20,P002,Smartphone,Electronics,93
+2026-06-21,P002,Smartphone,Electronics,91
+2026-06-22,P002,Smartphone,Electronics,86
+2026-06-23,P002,Smartphone,Electronics,70
+2026-06-24,P002,Smartphone,Electronics,86
+2026-06-25,P002,Smartphone,Electronics,84
+2026-06-26,P002,Smartphone,Electronics,82
+2026-06-27,P002,Smartphone,Electronics,113
+2026-06-28,P002,Smartphone,Electronics,96
+2026-06-29,P002,Smartphone,Electronics,100
+2026-06-30,P002,Smartphone,Electronics,82
+2026-07-01,P002,Smartphone,Electronics,75
+2026-07-02,P002,Smartphone,Electronics,85
+2026-07-03,P002,Smartphone,Electronics,77
+2026-07-04,P002,Smartphone,Electronics,97
+2026-07-05,P002,Smartphone,Electronics,106
+2026-07-06,P002,Smartphone,Electronics,90
+2026-07-07,P002,Smartphone,Electronics,81
+2026-07-08,P002,Smartphone,Electronics,94
+2026-07-09,P002,Smartphone,Electronics,96
+2026-07-10,P002,Smartphone,Electronics,98
+2026-07-11,P002,Smartphone,Electronics,109
+2026-07-12,P002,Smartphone,Electronics,116
+2026-07-13,P002,Smartphone,Electronics,73
+2026-07-14,P002,Smartphone,Electronics,86
+2026-07-15,P002,Smartphone,Electronics,82
+2026-07-16,P002,Smartphone,Electronics,89
+2026-07-17,P002,Smartphone,Electronics,84
+2026-07-18,P002,Smartphone,Electronics,106
+2026-07-19,P002,Smartphone,Electronics,122
+2026-07-20,P002,Smartphone,Electronics,88
+2026-07-21,P002,Smartphone,Electronics,93
+2026-07-22,P002,Smartphone,Electronics,88
+2026-07-23,P002,Smartphone,Electronics,91
+2026-07-24,P002,Smartphone,Electronics,91
+2026-07-25,P002,Smartphone,Electronics,113
+2026-07-26,P002,Smartphone,Electronics,118
+2026-07-27,P002,Smartphone,Electronics,104
+2026-07-28,P002,Smartphone,Electronics,94
+2026-07-29,P002,Smartphone,Electronics,96
+2026-07-30,P002,Smartphone,Electronics,83
+2026-07-31,P002,Smartphone,Electronics,92
+2026-08-01,P002,Smartphone,Electronics,118
+2026-08-02,P002,Smartphone,Electronics,118
+2026-08-03,P002,Smartphone,Electronics,95
+2026-08-04,P002,Smartphone,Electronics,100
+2026-08-05,P002,Smartphone,Electronics,97
+2026-08-06,P002,Smartphone,Electronics,103
+2026-08-07,P002,Smartphone,Electronics,96
+2026-08-08,P002,Smartphone,Electronics,110
+2026-08-09,P002,Smartphone,Electronics,116
+2026-08-10,P002,Smartphone,Electronics,72
+2026-08-11,P002,Smartphone,Electronics,98
+2026-08-12,P002,Smartphone,Electronics,67
+2026-08-13,P002,Smartphone,Electronics,82
+2026-08-14,P002,Smartphone,Electronics,99
+2026-08-15,P002,Smartphone,Electronics,119
+2026-08-16,P002,Smartphone,Electronics,106
+2026-08-17,P002,Smartphone,Electronics,91
+2026-08-18,P002,Smartphone,Electronics,107
+2026-08-19,P002,Smartphone,Electronics,93
+2026-08-20,P002,Smartphone,Electronics,114
+2026-08-21,P002,Smartphone,Electronics,97
+2026-08-22,P002,Smartphone,Electronics,120
+2026-08-23,P002,Smartphone,Electronics,130
+2026-08-24,P002,Smartphone,Electronics,99
+2026-08-25,P002,Smartphone,Electronics,90
+2026-08-26,P002,Smartphone,Electronics,97
+2026-08-27,P002,Smartphone,Electronics,98
+2026-08-28,P002,Smartphone,Electronics,88
+2026-08-29,P002,Smartphone,Electronics,116
+2026-08-30,P002,Smartphone,Electronics,113
+2026-08-31,P002,Smartphone,Electronics,106
+2026-09-01,P002,Smartphone,Electronics,99
+2026-09-02,P002,Smartphone,Electronics,97
+2026-09-03,P002,Smartphone,Electronics,98
+2026-09-04,P002,Smartphone,Electronics,101
+2026-09-05,P002,Smartphone,Electronics,124
+2026-09-06,P002,Smartphone,Electronics,112
+2026-09-07,P002,Smartphone,Electronics,92
+2026-09-08,P002,Smartphone,Electronics,109
+2026-09-09,P002,Smartphone,Electronics,97
+2026-09-10,P002,Smartphone,Electronics,89
+2026-09-11,P002,Smartphone,Electronics,104
+2026-09-12,P002,Smartphone,Electronics,124
+2026-09-13,P002,Smartphone,Electronics,109
+2026-09-14,P002,Smartphone,Electronics,103
+2026-09-15,P002,Smartphone,Electronics,107
+2026-09-16,P002,Smartphone,Electronics,104
+2026-09-17,P002,Smartphone,Electronics,106
+2026-09-18,P002,Smartphone,Electronics,90
+2026-09-19,P002,Smartphone,Electronics,124
+2026-09-20,P002,Smartphone,Electronics,119
+2026-09-21,P002,Smartphone,Electronics,98
+2026-09-22,P002,Smartphone,Electronics,108
+2026-09-23,P002,Smartphone,Electronics,113
+2026-09-24,P002,Smartphone,Electronics,116
+2026-09-25,P002,Smartphone,Electronics,112
+2026-09-26,P002,Smartphone,Electronics,121
+2026-09-27,P002,Smartphone,Electronics,125
+2026-09-28,P002,Smartphone,Electronics,108
+2026-09-29,P002,Smartphone,Electronics,103
+2026-09-30,P002,Smartphone,Electronics,103
+2026-10-01,P002,Smartphone,Electronics,109
+2026-10-02,P002,Smartphone,Electronics,102
+2026-10-03,P002,Smartphone,Electronics,117
+2026-10-04,P002,Smartphone,Electronics,120
+2026-10-05,P002,Smartphone,Electronics,107
+2026-10-06,P002,Smartphone,Electronics,102
+2026-10-07,P002,Smartphone,Electronics,105
+2026-10-08,P002,Smartphone,Electronics,108
+2026-10-09,P002,Smartphone,Electronics,100
+2026-10-10,P002,Smartphone,Electronics,129
+2026-10-11,P002,Smartphone,Electronics,126
+2026-10-12,P002,Smartphone,Electronics,93
+2026-10-13,P002,Smartphone,Electronics,114
+2026-10-14,P002,Smartphone,Electronics,99
+2026-10-15,P002,Smartphone,Electronics,90
+2026-10-16,P002,Smartphone,Electronics,94
+2026-10-17,P002,Smartphone,Electronics,115
+2026-10-18,P002,Smartphone,Electronics,123
+2026-10-19,P002,Smartphone,Electronics,100
+2026-10-20,P002,Smartphone,Electronics,100
+2026-10-21,P002,Smartphone,Electronics,107
+2026-10-22,P002,Smartphone,Electronics,105
+2026-10-23,P002,Smartphone,Electronics,105
+2026-10-24,P002,Smartphone,Electronics,126
+2026-10-25,P002,Smartphone,Electronics,127
+2026-10-26,P002,Smartphone,Electronics,86
+2026-10-27,P002,Smartphone,Electronics,99
+2026-10-28,P002,Smartphone,Electronics,85
+2026-10-29,P002,Smartphone,Electronics,102
+2026-10-30,P002,Smartphone,Electronics,102
+2026-10-31,P002,Smartphone,Electronics,130
+2026-11-01,P002,Smartphone,Electronics,131
+2026-11-02,P002,Smartphone,Electronics,103
+2026-11-03,P002,Smartphone,Electronics,98
+2026-11-04,P002,Smartphone,Electronics,105
+2026-11-05,P002,Smartphone,Electronics,97
+2026-11-06,P002,Smartphone,Electronics,101
+2026-11-07,P002,Smartphone,Electronics,129
+2026-11-08,P002,Smartphone,Electronics,117
+2026-11-09,P002,Smartphone,Electronics,107
+2026-11-10,P002,Smartphone,Electronics,106
+2026-11-11,P002,Smartphone,Electronics,94
+2026-11-12,P002,Smartphone,Electronics,108
+2026-11-13,P002,Smartphone,Electronics,106
+2026-11-14,P002,Smartphone,Electronics,122
+2026-11-15,P002,Smartphone,Electronics,115
+2026-11-16,P002,Smartphone,Electronics,94
+2026-11-17,P002,Smartphone,Electronics,96
+2026-11-18,P002,Smartphone,Electronics,104
+2026-11-19,P002,Smartphone,Electronics,93
+2026-11-20,P002,Smartphone,Electronics,103
+2026-11-21,P002,Smartphone,Electronics,110
+2026-11-22,P002,Smartphone,Electronics,118
+2026-11-23,P002,Smartphone,Electronics,100
+2026-11-24,P002,Smartphone,Electronics,118
+2026-11-25,P002,Smartphone,Electronics,88
+2026-11-26,P002,Smartphone,Electronics,111
+2026-11-27,P002,Smartphone,Electronics,100
+2026-11-28,P002,Smartphone,Electronics,122
+2026-11-29,P002,Smartphone,Electronics,119
+2026-11-30,P002,Smartphone,Electronics,102
+2026-12-01,P002,Smartphone,Electronics,97
+2026-12-02,P002,Smartphone,Electronics,110
+2026-12-03,P002,Smartphone,Electronics,94
+2026-12-04,P002,Smartphone,Electronics,107
+2026-12-05,P002,Smartphone,Electronics,112
+2026-12-06,P002,Smartphone,Electronics,117
+2026-12-07,P002,Smartphone,Electronics,89
+2026-12-08,P002,Smartphone,Electronics,101
+2026-12-09,P002,Smartphone,Electronics,108
+2026-12-10,P002,Smartphone,Electronics,96
+2026-12-11,P002,Smartphone,Electronics,95
+2026-12-12,P002,Smartphone,Electronics,107
+2026-12-13,P002,Smartphone,Electronics,114
+2026-12-14,P002,Smartphone,Electronics,84
+2026-12-15,P002,Smartphone,Electronics,89
+2026-12-16,P002,Smartphone,Electronics,98
+2026-12-17,P002,Smartphone,Electronics,106
+2026-12-18,P002,Smartphone,Electronics,117
+2026-12-19,P002,Smartphone,Electronics,110
+2026-12-20,P002,Smartphone,Electronics,125
+2025-06-29,P003,Headphones,Electronics,104
+2025-06-30,P003,Headphones,Electronics,84
+2025-07-01,P003,Headphones,Electronics,90
+2025-07-02,P003,Headphones,Electronics,86
+2025-07-03,P003,Headphones,Electronics,87
+2025-07-04,P003,Headphones,Electronics,82
+2025-07-05,P003,Headphones,Electronics,90
+2025-07-06,P003,Headphones,Electronics,89
+2025-07-07,P003,Headphones,Electronics,94
+2025-07-08,P003,Headphones,Electronics,85
+2025-07-09,P003,Headphones,Electronics,82
+2025-07-10,P003,Headphones,Electronics,88
+2025-07-11,P003,Headphones,Electronics,97
+2025-07-12,P003,Headphones,Electronics,108
+2025-07-13,P003,Headphones,Electronics,100
+2025-07-14,P003,Headphones,Electronics,102
+2025-07-15,P003,Headphones,Electronics,106
+2025-07-16,P003,Headphones,Electronics,95
+2025-07-17,P003,Headphones,Electronics,100
+2025-07-18,P003,Headphones,Electronics,103
+2025-07-19,P003,Headphones,Electronics,120
+2025-07-20,P003,Headphones,Electronics,115
+2025-07-21,P003,Headphones,Electronics,97
+2025-07-22,P003,Headphones,Electronics,97
+2025-07-23,P003,Headphones,Electronics,81
+2025-07-24,P003,Headphones,Electronics,99
+2025-07-25,P003,Headphones,Electronics,79
+2025-07-26,P003,Headphones,Electronics,103
+2025-07-27,P003,Headphones,Electronics,125
+2025-07-28,P003,Headphones,Electronics,102
+2025-07-29,P003,Headphones,Electronics,109
+2025-07-30,P003,Headphones,Electronics,91
+2025-07-31,P003,Headphones,Electronics,82
+2025-08-01,P003,Headphones,Electronics,92
+2025-08-02,P003,Headphones,Electronics,114
+2025-08-03,P003,Headphones,Electronics,115
+2025-08-04,P003,Headphones,Electronics,107
+2025-08-05,P003,Headphones,Electronics,92
+2025-08-06,P003,Headphones,Electronics,99
+2025-08-07,P003,Headphones,Electronics,86
+2025-08-08,P003,Headphones,Electronics,101
+2025-08-09,P003,Headphones,Electronics,116
+2025-08-10,P003,Headphones,Electronics,108
+2025-08-11,P003,Headphones,Electronics,94
+2025-08-12,P003,Headphones,Electronics,95
+2025-08-13,P003,Headphones,Electronics,95
+2025-08-14,P003,Headphones,Electronics,116
+2025-08-15,P003,Headphones,Electronics,97
+2025-08-16,P003,Headphones,Electronics,115
+2025-08-17,P003,Headphones,Electronics,96
+2025-08-18,P003,Headphones,Electronics,89
+2025-08-19,P003,Headphones,Electronics,96
+2025-08-20,P003,Headphones,Electronics,92
+2025-08-21,P003,Headphones,Electronics,113
+2025-08-22,P003,Headphones,Electronics,98
+2025-08-23,P003,Headphones,Electronics,133
+2025-08-24,P003,Headphones,Electronics,120
+2025-08-25,P003,Headphones,Electronics,100
+2025-08-26,P003,Headphones,Electronics,99
+2025-08-27,P003,Headphones,Electronics,100
+2025-08-28,P003,Headphones,Electronics,118
+2025-08-29,P003,Headphones,Electronics,77
+2025-08-30,P003,Headphones,Electronics,101
+2025-08-31,P003,Headphones,Electronics,116
+2025-09-01,P003,Headphones,Electronics,101
+2025-09-02,P003,Headphones,Electronics,109
+2025-09-03,P003,Headphones,Electronics,106
+2025-09-04,P003,Headphones,Electronics,98
+2025-09-05,P003,Headphones,Electronics,112
+2025-09-06,P003,Headphones,Electronics,133
+2025-09-07,P003,Headphones,Electronics,125
+2025-09-08,P003,Headphones,Electronics,112
+2025-09-09,P003,Headphones,Electronics,105
+2025-09-10,P003,Headphones,Electronics,97
+2025-09-11,P003,Headphones,Electronics,110
+2025-09-12,P003,Headphones,Electronics,104
+2025-09-13,P003,Headphones,Electronics,124
+2025-09-14,P003,Headphones,Electronics,139
+2025-09-15,P003,Headphones,Electronics,78
+2025-09-16,P003,Headphones,Electronics,89
+2025-09-17,P003,Headphones,Electronics,92
+2025-09-18,P003,Headphones,Electronics,100
+2025-09-19,P003,Headphones,Electronics,101
+2025-09-20,P003,Headphones,Electronics,110
+2025-09-21,P003,Headphones,Electronics,115
+2025-09-22,P003,Headphones,Electronics,96
+2025-09-23,P003,Headphones,Electronics,129
+2025-09-24,P003,Headphones,Electronics,123
+2025-09-25,P003,Headphones,Electronics,100
+2025-09-26,P003,Headphones,Electronics,101
+2025-09-27,P003,Headphones,Electronics,114
+2025-09-28,P003,Headphones,Electronics,106
+2025-09-29,P003,Headphones,Electronics,104
+2025-09-30,P003,Headphones,Electronics,95
+2025-10-01,P003,Headphones,Electronics,104
+2025-10-02,P003,Headphones,Electronics,89
+2025-10-03,P003,Headphones,Electronics,97
+2025-10-04,P003,Headphones,Electronics,128
+2025-10-05,P003,Headphones,Electronics,130
+2025-10-06,P003,Headphones,Electronics,110
+2025-10-07,P003,Headphones,Electronics,92
+2025-10-08,P003,Headphones,Electronics,114
+2025-10-09,P003,Headphones,Electronics,97
+2025-10-10,P003,Headphones,Electronics,112
+2025-10-11,P003,Headphones,Electronics,127
+2025-10-12,P003,Headphones,Electronics,113
+2025-10-13,P003,Headphones,Electronics,102
+2025-10-14,P003,Headphones,Electronics,109
+2025-10-15,P003,Headphones,Electronics,112
+2025-10-16,P003,Headphones,Electronics,104
+2025-10-17,P003,Headphones,Electronics,121
+2025-10-18,P003,Headphones,Electronics,137
+2025-10-19,P003,Headphones,Electronics,124
+2025-10-20,P003,Headphones,Electronics,113
+2025-10-21,P003,Headphones,Electronics,125
+2025-10-22,P003,Headphones,Electronics,126
+2025-10-23,P003,Headphones,Electronics,93
+2025-10-24,P003,Headphones,Electronics,96
+2025-10-25,P003,Headphones,Electronics,142
+2025-10-26,P003,Headphones,Electronics,116
+2025-10-27,P003,Headphones,Electronics,92
+2025-10-28,P003,Headphones,Electronics,100
+2025-10-29,P003,Headphones,Electronics,110
+2025-10-30,P003,Headphones,Electronics,104
+2025-10-31,P003,Headphones,Electronics,99
+2025-11-01,P003,Headphones,Electronics,119
+2025-11-02,P003,Headphones,Electronics,119
+2025-11-03,P003,Headphones,Electronics,96
+2025-11-04,P003,Headphones,Electronics,128
+2025-11-05,P003,Headphones,Electronics,108
+2025-11-06,P003,Headphones,Electronics,114
+2025-11-07,P003,Headphones,Electronics,100
+2025-11-08,P003,Headphones,Electronics,124
+2025-11-09,P003,Headphones,Electronics,118
+2025-11-10,P003,Headphones,Electronics,78
+2025-11-11,P003,Headphones,Electronics,90
+2025-11-12,P003,Headphones,Electronics,86
+2025-11-13,P003,Headphones,Electronics,81
+2025-11-14,P003,Headphones,Electronics,92
+2025-11-15,P003,Headphones,Electronics,138
+2025-11-16,P003,Headphones,Electronics,124
+2025-11-17,P003,Headphones,Electronics,117
+2025-11-18,P003,Headphones,Electronics,108
+2025-11-19,P003,Headphones,Electronics,112
+2025-11-20,P003,Headphones,Electronics,94
+2025-11-21,P003,Headphones,Electronics,109
+2025-11-22,P003,Headphones,Electronics,131
+2025-11-23,P003,Headphones,Electronics,118
+2025-11-24,P003,Headphones,Electronics,109
+2025-11-25,P003,Headphones,Electronics,109
+2025-11-26,P003,Headphones,Electronics,97
+2025-11-27,P003,Headphones,Electronics,91
+2025-11-28,P003,Headphones,Electronics,90
+2025-11-29,P003,Headphones,Electronics,124
+2025-11-30,P003,Headphones,Electronics,126
+2025-12-01,P003,Headphones,Electronics,94
+2025-12-02,P003,Headphones,Electronics,102
+2025-12-03,P003,Headphones,Electronics,108
+2025-12-04,P003,Headphones,Electronics,108
+2025-12-05,P003,Headphones,Electronics,117
+2025-12-06,P003,Headphones,Electronics,135
+2025-12-07,P003,Headphones,Electronics,111
+2025-12-08,P003,Headphones,Electronics,118
+2025-12-09,P003,Headphones,Electronics,95
+2025-12-10,P003,Headphones,Electronics,111
+2025-12-11,P003,Headphones,Electronics,101
+2025-12-12,P003,Headphones,Electronics,96
+2025-12-13,P003,Headphones,Electronics,102
+2025-12-14,P003,Headphones,Electronics,118
+2025-12-15,P003,Headphones,Electronics,84
+2025-12-16,P003,Headphones,Electronics,110
+2025-12-17,P003,Headphones,Electronics,115
+2025-12-18,P003,Headphones,Electronics,91
+2025-12-19,P003,Headphones,Electronics,102
+2025-12-20,P003,Headphones,Electronics,111
+2025-12-21,P003,Headphones,Electronics,112
+2025-12-22,P003,Headphones,Electronics,106
+2025-12-23,P003,Headphones,Electronics,98
+2025-12-24,P003,Headphones,Electronics,116
+2025-12-25,P003,Headphones,Electronics,93
+2025-12-26,P003,Headphones,Electronics,108
+2025-12-27,P003,Headphones,Electronics,118
+2025-12-28,P003,Headphones,Electronics,125
+2025-12-29,P003,Headphones,Electronics,93
+2025-12-30,P003,Headphones,Electronics,97
+2025-12-31,P003,Headphones,Electronics,96
+2026-01-01,P003,Headphones,Electronics,88
+2026-01-02,P003,Headphones,Electronics,103
+2026-01-03,P003,Headphones,Electronics,122
+2026-01-04,P003,Headphones,Electronics,122
+2026-01-05,P003,Headphones,Electronics,112
+2026-01-06,P003,Headphones,Electronics,111
+2026-01-07,P003,Headphones,Electronics,92
+2026-01-08,P003,Headphones,Electronics,99
+2026-01-09,P003,Headphones,Electronics,89
+2026-01-10,P003,Headphones,Electronics,114
+2026-01-11,P003,Headphones,Electronics,108
+2026-01-12,P003,Headphones,Electronics,111
+2026-01-13,P003,Headphones,Electronics,98
+2026-01-14,P003,Headphones,Electronics,92
+2026-01-15,P003,Headphones,Electronics,106
+2026-01-16,P003,Headphones,Electronics,72
+2026-01-17,P003,Headphones,Electronics,92
+2026-01-18,P003,Headphones,Electronics,121
+2026-01-19,P003,Headphones,Electronics,94
+2026-01-20,P003,Headphones,Electronics,96
+2026-01-21,P003,Headphones,Electronics,80
+2026-01-22,P003,Headphones,Electronics,93
+2026-01-23,P003,Headphones,Electronics,113
+2026-01-24,P003,Headphones,Electronics,120
+2026-01-25,P003,Headphones,Electronics,113
+2026-01-26,P003,Headphones,Electronics,88
+2026-01-27,P003,Headphones,Electronics,88
+2026-01-28,P003,Headphones,Electronics,70
+2026-01-29,P003,Headphones,Electronics,94
+2026-01-30,P003,Headphones,Electronics,100
+2026-01-31,P003,Headphones,Electronics,94
+2026-02-01,P003,Headphones,Electronics,103
+2026-02-02,P003,Headphones,Electronics,79
+2026-02-03,P003,Headphones,Electronics,81
+2026-02-04,P003,Headphones,Electronics,91
+2026-02-05,P003,Headphones,Electronics,70
+2026-02-06,P003,Headphones,Electronics,97
+2026-02-07,P003,Headphones,Electronics,116
+2026-02-08,P003,Headphones,Electronics,106
+2026-02-09,P003,Headphones,Electronics,65
+2026-02-10,P003,Headphones,Electronics,80
+2026-02-11,P003,Headphones,Electronics,103
+2026-02-12,P003,Headphones,Electronics,62
+2026-02-13,P003,Headphones,Electronics,86
+2026-02-14,P003,Headphones,Electronics,96
+2026-02-15,P003,Headphones,Electronics,116
+2026-02-16,P003,Headphones,Electronics,83
+2026-02-17,P003,Headphones,Electronics,93
+2026-02-18,P003,Headphones,Electronics,95
+2026-02-19,P003,Headphones,Electronics,108
+2026-02-20,P003,Headphones,Electronics,87
+2026-02-21,P003,Headphones,Electronics,110
+2026-02-22,P003,Headphones,Electronics,91
+2026-02-23,P003,Headphones,Electronics,101
+2026-02-24,P003,Headphones,Electronics,81
+2026-02-25,P003,Headphones,Electronics,83
+2026-02-26,P003,Headphones,Electronics,88
+2026-02-27,P003,Headphones,Electronics,72
+2026-02-28,P003,Headphones,Electronics,108
+2026-03-01,P003,Headphones,Electronics,116
+2026-03-02,P003,Headphones,Electronics,91
+2026-03-03,P003,Headphones,Electronics,72
+2026-03-04,P003,Headphones,Electronics,87
+2026-03-05,P003,Headphones,Electronics,96
+2026-03-06,P003,Headphones,Electronics,69
+2026-03-07,P003,Headphones,Electronics,95
+2026-03-08,P003,Headphones,Electronics,114
+2026-03-09,P003,Headphones,Electronics,91
+2026-03-10,P003,Headphones,Electronics,92
+2026-03-11,P003,Headphones,Electronics,107
+2026-03-12,P003,Headphones,Electronics,93
+2026-03-13,P003,Headphones,Electronics,94
+2026-03-14,P003,Headphones,Electronics,133
+2026-03-15,P003,Headphones,Electronics,103
+2026-03-16,P003,Headphones,Electronics,80
+2026-03-17,P003,Headphones,Electronics,92
+2026-03-18,P003,Headphones,Electronics,92
+2026-03-19,P003,Headphones,Electronics,82
+2026-03-20,P003,Headphones,Electronics,77
+2026-03-21,P003,Headphones,Electronics,129
+2026-03-22,P003,Headphones,Electronics,109
+2026-03-23,P003,Headphones,Electronics,80
+2026-03-24,P003,Headphones,Electronics,97
+2026-03-25,P003,Headphones,Electronics,87
+2026-03-26,P003,Headphones,Electronics,85
+2026-03-27,P003,Headphones,Electronics,94
+2026-03-28,P003,Headphones,Electronics,92
+2026-03-29,P003,Headphones,Electronics,109
+2026-03-30,P003,Headphones,Electronics,108
+2026-03-31,P003,Headphones,Electronics,93
+2026-04-01,P003,Headphones,Electronics,84
+2026-04-02,P003,Headphones,Electronics,83
+2026-04-03,P003,Headphones,Electronics,84
+2026-04-04,P003,Headphones,Electronics,104
+2026-04-05,P003,Headphones,Electronics,102
+2026-04-06,P003,Headphones,Electronics,98
+2026-04-07,P003,Headphones,Electronics,71
+2026-04-08,P003,Headphones,Electronics,98
+2026-04-09,P003,Headphones,Electronics,85
+2026-04-10,P003,Headphones,Electronics,93
+2026-04-11,P003,Headphones,Electronics,95
+2026-04-12,P003,Headphones,Electronics,121
+2026-04-13,P003,Headphones,Electronics,102
+2026-04-14,P003,Headphones,Electronics,99
+2026-04-15,P003,Headphones,Electronics,74
+2026-04-16,P003,Headphones,Electronics,98
+2026-04-17,P003,Headphones,Electronics,94
+2026-04-18,P003,Headphones,Electronics,92
+2026-04-19,P003,Headphones,Electronics,108
+2026-04-20,P003,Headphones,Electronics,94
+2026-04-21,P003,Headphones,Electronics,96
+2026-04-22,P003,Headphones,Electronics,92
+2026-04-23,P003,Headphones,Electronics,94
+2026-04-24,P003,Headphones,Electronics,106
+2026-04-25,P003,Headphones,Electronics,122
+2026-04-26,P003,Headphones,Electronics,80
+2026-04-27,P003,Headphones,Electronics,88
+2026-04-28,P003,Headphones,Electronics,90
+2026-04-29,P003,Headphones,Electronics,74
+2026-04-30,P003,Headphones,Electronics,93
+2026-05-01,P003,Headphones,Electronics,105
+2026-05-02,P003,Headphones,Electronics,100
+2026-05-03,P003,Headphones,Electronics,115
+2026-05-04,P003,Headphones,Electronics,84
+2026-05-05,P003,Headphones,Electronics,86
+2026-05-06,P003,Headphones,Electronics,108
+2026-05-07,P003,Headphones,Electronics,88
+2026-05-08,P003,Headphones,Electronics,99
+2026-05-09,P003,Headphones,Electronics,94
+2026-05-10,P003,Headphones,Electronics,132
+2026-05-11,P003,Headphones,Electronics,101
+2026-05-12,P003,Headphones,Electronics,93
+2026-05-13,P003,Headphones,Electronics,101
+2026-05-14,P003,Headphones,Electronics,81
+2026-05-15,P003,Headphones,Electronics,108
+2026-05-16,P003,Headphones,Electronics,112
+2026-05-17,P003,Headphones,Electronics,113
+2026-05-18,P003,Headphones,Electronics,91
+2026-05-19,P003,Headphones,Electronics,91
+2026-05-20,P003,Headphones,Electronics,104
+2026-05-21,P003,Headphones,Electronics,100
+2026-05-22,P003,Headphones,Electronics,104
+2026-05-23,P003,Headphones,Electronics,117
+2026-05-24,P003,Headphones,Electronics,123
+2026-05-25,P003,Headphones,Electronics,94
+2026-05-26,P003,Headphones,Electronics,121
+2026-05-27,P003,Headphones,Electronics,83
+2026-05-28,P003,Headphones,Electronics,112
+2026-05-29,P003,Headphones,Electronics,113
+2026-05-30,P003,Headphones,Electronics,111
+2026-05-31,P003,Headphones,Electronics,143
+2026-06-01,P003,Headphones,Electronics,111
+2026-06-02,P003,Headphones,Electronics,111
+2026-06-03,P003,Headphones,Electronics,101
+2026-06-04,P003,Headphones,Electronics,99
+2026-06-05,P003,Headphones,Electronics,100
+2026-06-06,P003,Headphones,Electronics,126
+2026-06-07,P003,Headphones,Electronics,137
+2026-06-08,P003,Headphones,Electronics,104
+2026-06-09,P003,Headphones,Electronics,94
+2026-06-10,P003,Headphones,Electronics,112
+2026-06-11,P003,Headphones,Electronics,113
+2026-06-12,P003,Headphones,Electronics,111
+2026-06-13,P003,Headphones,Electronics,133
+2026-06-14,P003,Headphones,Electronics,123
+2026-06-15,P003,Headphones,Electronics,95
+2026-06-16,P003,Headphones,Electronics,96
+2026-06-17,P003,Headphones,Electronics,89
+2026-06-18,P003,Headphones,Electronics,108
+2026-06-19,P003,Headphones,Electronics,105
+2026-06-20,P003,Headphones,Electronics,124
+2026-06-21,P003,Headphones,Electronics,98
+2026-06-22,P003,Headphones,Electronics,95
+2026-06-23,P003,Headphones,Electronics,119
+2026-06-24,P003,Headphones,Electronics,101
+2026-06-25,P003,Headphones,Electronics,112
+2026-06-26,P003,Headphones,Electronics,95
+2026-06-27,P003,Headphones,Electronics,146
+2026-06-28,P003,Headphones,Electronics,130
+2026-06-29,P003,Headphones,Electronics,113
+2026-06-30,P003,Headphones,Electronics,134
+2026-07-01,P003,Headphones,Electronics,126
+2026-07-02,P003,Headphones,Electronics,108
+2026-07-03,P003,Headphones,Electronics,105
+2026-07-04,P003,Headphones,Electronics,131
+2026-07-05,P003,Headphones,Electronics,140
+2026-07-06,P003,Headphones,Electronics,111
+2026-07-07,P003,Headphones,Electronics,109
+2026-07-08,P003,Headphones,Electronics,128
+2026-07-09,P003,Headphones,Electronics,112
+2026-07-10,P003,Headphones,Electronics,137
+2026-07-11,P003,Headphones,Electronics,138
+2026-07-12,P003,Headphones,Electronics,155
+2026-07-13,P003,Headphones,Electronics,118
+2026-07-14,P003,Headphones,Electronics,125
+2026-07-15,P003,Headphones,Electronics,108
+2026-07-16,P003,Headphones,Electronics,107
+2026-07-17,P003,Headphones,Electronics,121
+2026-07-18,P003,Headphones,Electronics,150
+2026-07-19,P003,Headphones,Electronics,141
+2026-07-20,P003,Headphones,Electronics,104
+2026-07-21,P003,Headphones,Electronics,104
+2026-07-22,P003,Headphones,Electronics,103
+2026-07-23,P003,Headphones,Electronics,100
+2026-07-24,P003,Headphones,Electronics,120
+2026-07-25,P003,Headphones,Electronics,154
+2026-07-26,P003,Headphones,Electronics,143
+2026-07-27,P003,Headphones,Electronics,96
+2026-07-28,P003,Headphones,Electronics,118
+2026-07-29,P003,Headphones,Electronics,118
+2026-07-30,P003,Headphones,Electronics,142
+2026-07-31,P003,Headphones,Electronics,106
+2026-08-01,P003,Headphones,Electronics,141
+2026-08-02,P003,Headphones,Electronics,163
+2026-08-03,P003,Headphones,Electronics,126
+2026-08-04,P003,Headphones,Electronics,128
+2026-08-05,P003,Headphones,Electronics,124
+2026-08-06,P003,Headphones,Electronics,126
+2026-08-07,P003,Headphones,Electronics,131
+2026-08-08,P003,Headphones,Electronics,140
+2026-08-09,P003,Headphones,Electronics,157
+2026-08-10,P003,Headphones,Electronics,110
+2026-08-11,P003,Headphones,Electronics,127
+2026-08-12,P003,Headphones,Electronics,126
+2026-08-13,P003,Headphones,Electronics,118
+2026-08-14,P003,Headphones,Electronics,125
+2026-08-15,P003,Headphones,Electronics,144
+2026-08-16,P003,Headphones,Electronics,140
+2026-08-17,P003,Headphones,Electronics,122
+2026-08-18,P003,Headphones,Electronics,115
+2026-08-19,P003,Headphones,Electronics,130
+2026-08-20,P003,Headphones,Electronics,115
+2026-08-21,P003,Headphones,Electronics,134
+2026-08-22,P003,Headphones,Electronics,141
+2026-08-23,P003,Headphones,Electronics,147
+2026-08-24,P003,Headphones,Electronics,121
+2026-08-25,P003,Headphones,Electronics,141
+2026-08-26,P003,Headphones,Electronics,131
+2026-08-27,P003,Headphones,Electronics,126
+2026-08-28,P003,Headphones,Electronics,134
+2026-08-29,P003,Headphones,Electronics,133
+2026-08-30,P003,Headphones,Electronics,154
+2026-08-31,P003,Headphones,Electronics,150
+2026-09-01,P003,Headphones,Electronics,131
+2026-09-02,P003,Headphones,Electronics,130
+2026-09-03,P003,Headphones,Electronics,135
+2026-09-04,P003,Headphones,Electronics,139
+2026-09-05,P003,Headphones,Electronics,136
+2026-09-06,P003,Headphones,Electronics,139
+2026-09-07,P003,Headphones,Electronics,133
+2026-09-08,P003,Headphones,Electronics,124
+2026-09-09,P003,Headphones,Electronics,144
+2026-09-10,P003,Headphones,Electronics,128
+2026-09-11,P003,Headphones,Electronics,112
+2026-09-12,P003,Headphones,Electronics,145
+2026-09-13,P003,Headphones,Electronics,130
+2026-09-14,P003,Headphones,Electronics,129
+2026-09-15,P003,Headphones,Electronics,130
+2026-09-16,P003,Headphones,Electronics,128
+2026-09-17,P003,Headphones,Electronics,143
+2026-09-18,P003,Headphones,Electronics,145
+2026-09-19,P003,Headphones,Electronics,157
+2026-09-20,P003,Headphones,Electronics,137
+2026-09-21,P003,Headphones,Electronics,139
+2026-09-22,P003,Headphones,Electronics,139
+2026-09-23,P003,Headphones,Electronics,136
+2026-09-24,P003,Headphones,Electronics,143
+2026-09-25,P003,Headphones,Electronics,121
+2026-09-26,P003,Headphones,Electronics,180
+2026-09-27,P003,Headphones,Electronics,150
+2026-09-28,P003,Headphones,Electronics,141
+2026-09-29,P003,Headphones,Electronics,116
+2026-09-30,P003,Headphones,Electronics,124
+2026-10-01,P003,Headphones,Electronics,149
+2026-10-02,P003,Headphones,Electronics,131
+2026-10-03,P003,Headphones,Electronics,169
+2026-10-04,P003,Headphones,Electronics,163
+2026-10-05,P003,Headphones,Electronics,133
+2026-10-06,P003,Headphones,Electronics,148
+2026-10-07,P003,Headphones,Electronics,132
+2026-10-08,P003,Headphones,Electronics,116
+2026-10-09,P003,Headphones,Electronics,126
+2026-10-10,P003,Headphones,Electronics,166
+2026-10-11,P003,Headphones,Electronics,165
+2026-10-12,P003,Headphones,Electronics,118
+2026-10-13,P003,Headphones,Electronics,127
+2026-10-14,P003,Headphones,Electronics,128
+2026-10-15,P003,Headphones,Electronics,130
+2026-10-16,P003,Headphones,Electronics,120
+2026-10-17,P003,Headphones,Electronics,154
+2026-10-18,P003,Headphones,Electronics,153
+2026-10-19,P003,Headphones,Electronics,142
+2026-10-20,P003,Headphones,Electronics,142
+2026-10-21,P003,Headphones,Electronics,132
+2026-10-22,P003,Headphones,Electronics,130
+2026-10-23,P003,Headphones,Electronics,135
+2026-10-24,P003,Headphones,Electronics,152
+2026-10-25,P003,Headphones,Electronics,149
+2026-10-26,P003,Headphones,Electronics,124
+2026-10-27,P003,Headphones,Electronics,127
+2026-10-28,P003,Headphones,Electronics,122
+2026-10-29,P003,Headphones,Electronics,135
+2026-10-30,P003,Headphones,Electronics,141
+2026-10-31,P003,Headphones,Electronics,144
+2026-11-01,P003,Headphones,Electronics,160
+2026-11-02,P003,Headphones,Electronics,131
+2026-11-03,P003,Headphones,Electronics,136
+2026-11-04,P003,Headphones,Electronics,133
+2026-11-05,P003,Headphones,Electronics,118
+2026-11-06,P003,Headphones,Electronics,120
+2026-11-07,P003,Headphones,Electronics,159
+2026-11-08,P003,Headphones,Electronics,169
+2026-11-09,P003,Headphones,Electronics,110
+2026-11-10,P003,Headphones,Electronics,136
+2026-11-11,P003,Headphones,Electronics,144
+2026-11-12,P003,Headphones,Electronics,130
+2026-11-13,P003,Headphones,Electronics,137
+2026-11-14,P003,Headphones,Electronics,151
+2026-11-15,P003,Headphones,Electronics,157
+2026-11-16,P003,Headphones,Electronics,115
+2026-11-17,P003,Headphones,Electronics,107
+2026-11-18,P003,Headphones,Electronics,141
+2026-11-19,P003,Headphones,Electronics,121
+2026-11-20,P003,Headphones,Electronics,126
+2026-11-21,P003,Headphones,Electronics,142
+2026-11-22,P003,Headphones,Electronics,142
+2026-11-23,P003,Headphones,Electronics,128
+2026-11-24,P003,Headphones,Electronics,123
+2026-11-25,P003,Headphones,Electronics,134
+2026-11-26,P003,Headphones,Electronics,134
+2026-11-27,P003,Headphones,Electronics,133
+2026-11-28,P003,Headphones,Electronics,157
+2026-11-29,P003,Headphones,Electronics,171
+2026-11-30,P003,Headphones,Electronics,118
+2026-12-01,P003,Headphones,Electronics,128
+2026-12-02,P003,Headphones,Electronics,140
+2026-12-03,P003,Headphones,Electronics,141
+2026-12-04,P003,Headphones,Electronics,113
+2026-12-05,P003,Headphones,Electronics,150
+2026-12-06,P003,Headphones,Electronics,167
+2026-12-07,P003,Headphones,Electronics,133
+2026-12-08,P003,Headphones,Electronics,129
+2026-12-09,P003,Headphones,Electronics,125
+2026-12-10,P003,Headphones,Electronics,123
+2026-12-11,P003,Headphones,Electronics,129
+2026-12-12,P003,Headphones,Electronics,149
+2026-12-13,P003,Headphones,Electronics,151
+2026-12-14,P003,Headphones,Electronics,127
+2026-12-15,P003,Headphones,Electronics,119
+2026-12-16,P003,Headphones,Electronics,131
+2026-12-17,P003,Headphones,Electronics,155
+2026-12-18,P003,Headphones,Electronics,107
+2026-12-19,P003,Headphones,Electronics,153
+2026-12-20,P003,Headphones,Electronics,141
+2025-06-29,P004,Running Shoes,Fashion,70
+2025-06-30,P004,Running Shoes,Fashion,55
+2025-07-01,P004,Running Shoes,Fashion,60
+2025-07-02,P004,Running Shoes,Fashion,63
+2025-07-03,P004,Running Shoes,Fashion,57
+2025-07-04,P004,Running Shoes,Fashion,63
+2025-07-05,P004,Running Shoes,Fashion,52
+2025-07-06,P004,Running Shoes,Fashion,78
+2025-07-07,P004,Running Shoes,Fashion,59
+2025-07-08,P004,Running Shoes,Fashion,64
+2025-07-09,P004,Running Shoes,Fashion,49
+2025-07-10,P004,Running Shoes,Fashion,52
+2025-07-11,P004,Running Shoes,Fashion,58
+2025-07-12,P004,Running Shoes,Fashion,69
+2025-07-13,P004,Running Shoes,Fashion,71
+2025-07-14,P004,Running Shoes,Fashion,65
+2025-07-15,P004,Running Shoes,Fashion,46
+2025-07-16,P004,Running Shoes,Fashion,65
+2025-07-17,P004,Running Shoes,Fashion,58
+2025-07-18,P004,Running Shoes,Fashion,57
+2025-07-19,P004,Running Shoes,Fashion,61
+2025-07-20,P004,Running Shoes,Fashion,74
+2025-07-21,P004,Running Shoes,Fashion,43
+2025-07-22,P004,Running Shoes,Fashion,64
+2025-07-23,P004,Running Shoes,Fashion,50
+2025-07-24,P004,Running Shoes,Fashion,60
+2025-07-25,P004,Running Shoes,Fashion,59
+2025-07-26,P004,Running Shoes,Fashion,80
+2025-07-27,P004,Running Shoes,Fashion,71
+2025-07-28,P004,Running Shoes,Fashion,56
+2025-07-29,P004,Running Shoes,Fashion,57
+2025-07-30,P004,Running Shoes,Fashion,69
+2025-07-31,P004,Running Shoes,Fashion,64
+2025-08-01,P004,Running Shoes,Fashion,58
+2025-08-02,P004,Running Shoes,Fashion,72
+2025-08-03,P004,Running Shoes,Fashion,63
+2025-08-04,P004,Running Shoes,Fashion,64
+2025-08-05,P004,Running Shoes,Fashion,50
+2025-08-06,P004,Running Shoes,Fashion,67
+2025-08-07,P004,Running Shoes,Fashion,63
+2025-08-08,P004,Running Shoes,Fashion,78
+2025-08-09,P004,Running Shoes,Fashion,68
+2025-08-10,P004,Running Shoes,Fashion,74
+2025-08-11,P004,Running Shoes,Fashion,75
+2025-08-12,P004,Running Shoes,Fashion,71
+2025-08-13,P004,Running Shoes,Fashion,58
+2025-08-14,P004,Running Shoes,Fashion,65
+2025-08-15,P004,Running Shoes,Fashion,63
+2025-08-16,P004,Running Shoes,Fashion,78
+2025-08-17,P004,Running Shoes,Fashion,72
+2025-08-18,P004,Running Shoes,Fashion,63
+2025-08-19,P004,Running Shoes,Fashion,53
+2025-08-20,P004,Running Shoes,Fashion,65
+2025-08-21,P004,Running Shoes,Fashion,67
+2025-08-22,P004,Running Shoes,Fashion,63
+2025-08-23,P004,Running Shoes,Fashion,67
+2025-08-24,P004,Running Shoes,Fashion,84
+2025-08-25,P004,Running Shoes,Fashion,67
+2025-08-26,P004,Running Shoes,Fashion,60
+2025-08-27,P004,Running Shoes,Fashion,63
+2025-08-28,P004,Running Shoes,Fashion,55
+2025-08-29,P004,Running Shoes,Fashion,58
+2025-08-30,P004,Running Shoes,Fashion,75
+2025-08-31,P004,Running Shoes,Fashion,87
+2025-09-01,P004,Running Shoes,Fashion,61
+2025-09-02,P004,Running Shoes,Fashion,70
+2025-09-03,P004,Running Shoes,Fashion,62
+2025-09-04,P004,Running Shoes,Fashion,68
+2025-09-05,P004,Running Shoes,Fashion,65
+2025-09-06,P004,Running Shoes,Fashion,85
+2025-09-07,P004,Running Shoes,Fashion,76
+2025-09-08,P004,Running Shoes,Fashion,56
+2025-09-09,P004,Running Shoes,Fashion,57
+2025-09-10,P004,Running Shoes,Fashion,63
+2025-09-11,P004,Running Shoes,Fashion,58
+2025-09-12,P004,Running Shoes,Fashion,69
+2025-09-13,P004,Running Shoes,Fashion,77
+2025-09-14,P004,Running Shoes,Fashion,96
+2025-09-15,P004,Running Shoes,Fashion,56
+2025-09-16,P004,Running Shoes,Fashion,68
+2025-09-17,P004,Running Shoes,Fashion,60
+2025-09-18,P004,Running Shoes,Fashion,64
+2025-09-19,P004,Running Shoes,Fashion,68
+2025-09-20,P004,Running Shoes,Fashion,65
+2025-09-21,P004,Running Shoes,Fashion,82
+2025-09-22,P004,Running Shoes,Fashion,80
+2025-09-23,P004,Running Shoes,Fashion,65
+2025-09-24,P004,Running Shoes,Fashion,69
+2025-09-25,P004,Running Shoes,Fashion,74
+2025-09-26,P004,Running Shoes,Fashion,67
+2025-09-27,P004,Running Shoes,Fashion,78
+2025-09-28,P004,Running Shoes,Fashion,66
+2025-09-29,P004,Running Shoes,Fashion,72
+2025-09-30,P004,Running Shoes,Fashion,67
+2025-10-01,P004,Running Shoes,Fashion,61
+2025-10-02,P004,Running Shoes,Fashion,69
+2025-10-03,P004,Running Shoes,Fashion,64
+2025-10-04,P004,Running Shoes,Fashion,78
+2025-10-05,P004,Running Shoes,Fashion,86
+2025-10-06,P004,Running Shoes,Fashion,59
+2025-10-07,P004,Running Shoes,Fashion,75
+2025-10-08,P004,Running Shoes,Fashion,59
+2025-10-09,P004,Running Shoes,Fashion,64
+2025-10-10,P004,Running Shoes,Fashion,81
+2025-10-11,P004,Running Shoes,Fashion,89
+2025-10-12,P004,Running Shoes,Fashion,83
+2025-10-13,P004,Running Shoes,Fashion,62
+2025-10-14,P004,Running Shoes,Fashion,65
+2025-10-15,P004,Running Shoes,Fashion,69
+2025-10-16,P004,Running Shoes,Fashion,69
+2025-10-17,P004,Running Shoes,Fashion,68
+2025-10-18,P004,Running Shoes,Fashion,82
+2025-10-19,P004,Running Shoes,Fashion,81
+2025-10-20,P004,Running Shoes,Fashion,59
+2025-10-21,P004,Running Shoes,Fashion,65
+2025-10-22,P004,Running Shoes,Fashion,74
+2025-10-23,P004,Running Shoes,Fashion,59
+2025-10-24,P004,Running Shoes,Fashion,67
+2025-10-25,P004,Running Shoes,Fashion,77
+2025-10-26,P004,Running Shoes,Fashion,83
+2025-10-27,P004,Running Shoes,Fashion,66
+2025-10-28,P004,Running Shoes,Fashion,78
+2025-10-29,P004,Running Shoes,Fashion,72
+2025-10-30,P004,Running Shoes,Fashion,59
+2025-10-31,P004,Running Shoes,Fashion,73
+2025-11-01,P004,Running Shoes,Fashion,77
+2025-11-02,P004,Running Shoes,Fashion,78
+2025-11-03,P004,Running Shoes,Fashion,70
+2025-11-04,P004,Running Shoes,Fashion,65
+2025-11-05,P004,Running Shoes,Fashion,74
+2025-11-06,P004,Running Shoes,Fashion,63
+2025-11-07,P004,Running Shoes,Fashion,64
+2025-11-08,P004,Running Shoes,Fashion,77
+2025-11-09,P004,Running Shoes,Fashion,78
+2025-11-10,P004,Running Shoes,Fashion,75
+2025-11-11,P004,Running Shoes,Fashion,72
+2025-11-12,P004,Running Shoes,Fashion,79
+2025-11-13,P004,Running Shoes,Fashion,82
+2025-11-14,P004,Running Shoes,Fashion,61
+2025-11-15,P004,Running Shoes,Fashion,81
+2025-11-16,P004,Running Shoes,Fashion,73
+2025-11-17,P004,Running Shoes,Fashion,62
+2025-11-18,P004,Running Shoes,Fashion,63
+2025-11-19,P004,Running Shoes,Fashion,60
+2025-11-20,P004,Running Shoes,Fashion,60
+2025-11-21,P004,Running Shoes,Fashion,66
+2025-11-22,P004,Running Shoes,Fashion,72
+2025-11-23,P004,Running Shoes,Fashion,86
+2025-11-24,P004,Running Shoes,Fashion,61
+2025-11-25,P004,Running Shoes,Fashion,85
+2025-11-26,P004,Running Shoes,Fashion,64
+2025-11-27,P004,Running Shoes,Fashion,67
+2025-11-28,P004,Running Shoes,Fashion,58
+2025-11-29,P004,Running Shoes,Fashion,91
+2025-11-30,P004,Running Shoes,Fashion,87
+2025-12-01,P004,Running Shoes,Fashion,68
+2025-12-02,P004,Running Shoes,Fashion,57
+2025-12-03,P004,Running Shoes,Fashion,67
+2025-12-04,P004,Running Shoes,Fashion,58
+2025-12-05,P004,Running Shoes,Fashion,75
+2025-12-06,P004,Running Shoes,Fashion,84
+2025-12-07,P004,Running Shoes,Fashion,79
+2025-12-08,P004,Running Shoes,Fashion,49
+2025-12-09,P004,Running Shoes,Fashion,59
+2025-12-10,P004,Running Shoes,Fashion,70
+2025-12-11,P004,Running Shoes,Fashion,73
+2025-12-12,P004,Running Shoes,Fashion,72
+2025-12-13,P004,Running Shoes,Fashion,67
+2025-12-14,P004,Running Shoes,Fashion,80
+2025-12-15,P004,Running Shoes,Fashion,71
+2025-12-16,P004,Running Shoes,Fashion,54
+2025-12-17,P004,Running Shoes,Fashion,64
+2025-12-18,P004,Running Shoes,Fashion,66
+2025-12-19,P004,Running Shoes,Fashion,62
+2025-12-20,P004,Running Shoes,Fashion,65
+2025-12-21,P004,Running Shoes,Fashion,75
+2025-12-22,P004,Running Shoes,Fashion,62
+2025-12-23,P004,Running Shoes,Fashion,63
+2025-12-24,P004,Running Shoes,Fashion,60
+2025-12-25,P004,Running Shoes,Fashion,61
+2025-12-26,P004,Running Shoes,Fashion,63
+2025-12-27,P004,Running Shoes,Fashion,79
+2025-12-28,P004,Running Shoes,Fashion,74
+2025-12-29,P004,Running Shoes,Fashion,60
+2025-12-30,P004,Running Shoes,Fashion,63
+2025-12-31,P004,Running Shoes,Fashion,50
+2026-01-01,P004,Running Shoes,Fashion,66
+2026-01-02,P004,Running Shoes,Fashion,62
+2026-01-03,P004,Running Shoes,Fashion,75
+2026-01-04,P004,Running Shoes,Fashion,81
+2026-01-05,P004,Running Shoes,Fashion,49
+2026-01-06,P004,Running Shoes,Fashion,49
+2026-01-07,P004,Running Shoes,Fashion,64
+2026-01-08,P004,Running Shoes,Fashion,62
+2026-01-09,P004,Running Shoes,Fashion,63
+2026-01-10,P004,Running Shoes,Fashion,71
+2026-01-11,P004,Running Shoes,Fashion,78
+2026-01-12,P004,Running Shoes,Fashion,67
+2026-01-13,P004,Running Shoes,Fashion,64
+2026-01-14,P004,Running Shoes,Fashion,59
+2026-01-15,P004,Running Shoes,Fashion,47
+2026-01-16,P004,Running Shoes,Fashion,66
+2026-01-17,P004,Running Shoes,Fashion,81
+2026-01-18,P004,Running Shoes,Fashion,77
+2026-01-19,P004,Running Shoes,Fashion,55
+2026-01-20,P004,Running Shoes,Fashion,65
+2026-01-21,P004,Running Shoes,Fashion,66
+2026-01-22,P004,Running Shoes,Fashion,70
+2026-01-23,P004,Running Shoes,Fashion,54
+2026-01-24,P004,Running Shoes,Fashion,70
+2026-01-25,P004,Running Shoes,Fashion,77
+2026-01-26,P004,Running Shoes,Fashion,60
+2026-01-27,P004,Running Shoes,Fashion,52
+2026-01-28,P004,Running Shoes,Fashion,62
+2026-01-29,P004,Running Shoes,Fashion,63
+2026-01-30,P004,Running Shoes,Fashion,60
+2026-01-31,P004,Running Shoes,Fashion,73
+2026-02-01,P004,Running Shoes,Fashion,69
+2026-02-02,P004,Running Shoes,Fashion,69
+2026-02-03,P004,Running Shoes,Fashion,53
+2026-02-04,P004,Running Shoes,Fashion,55
+2026-02-05,P004,Running Shoes,Fashion,59
+2026-02-06,P004,Running Shoes,Fashion,64
+2026-02-07,P004,Running Shoes,Fashion,60
+2026-02-08,P004,Running Shoes,Fashion,62
+2026-02-09,P004,Running Shoes,Fashion,45
+2026-02-10,P004,Running Shoes,Fashion,59
+2026-02-11,P004,Running Shoes,Fashion,51
+2026-02-12,P004,Running Shoes,Fashion,56
+2026-02-13,P004,Running Shoes,Fashion,62
+2026-02-14,P004,Running Shoes,Fashion,65
+2026-02-15,P004,Running Shoes,Fashion,71
+2026-02-16,P004,Running Shoes,Fashion,56
+2026-02-17,P004,Running Shoes,Fashion,62
+2026-02-18,P004,Running Shoes,Fashion,61
+2026-02-19,P004,Running Shoes,Fashion,53
+2026-02-20,P004,Running Shoes,Fashion,56
+2026-02-21,P004,Running Shoes,Fashion,76
+2026-02-22,P004,Running Shoes,Fashion,72
+2026-02-23,P004,Running Shoes,Fashion,48
+2026-02-24,P004,Running Shoes,Fashion,62
+2026-02-25,P004,Running Shoes,Fashion,50
+2026-02-26,P004,Running Shoes,Fashion,67
+2026-02-27,P004,Running Shoes,Fashion,64
+2026-02-28,P004,Running Shoes,Fashion,70
+2026-03-01,P004,Running Shoes,Fashion,70
+2026-03-02,P004,Running Shoes,Fashion,56
+2026-03-03,P004,Running Shoes,Fashion,61
+2026-03-04,P004,Running Shoes,Fashion,55
+2026-03-05,P004,Running Shoes,Fashion,59
+2026-03-06,P004,Running Shoes,Fashion,63
+2026-03-07,P004,Running Shoes,Fashion,65
+2026-03-08,P004,Running Shoes,Fashion,64
+2026-03-09,P004,Running Shoes,Fashion,49
+2026-03-10,P004,Running Shoes,Fashion,50
+2026-03-11,P004,Running Shoes,Fashion,45
+2026-03-12,P004,Running Shoes,Fashion,62
+2026-03-13,P004,Running Shoes,Fashion,69
+2026-03-14,P004,Running Shoes,Fashion,78
+2026-03-15,P004,Running Shoes,Fashion,57
+2026-03-16,P004,Running Shoes,Fashion,62
+2026-03-17,P004,Running Shoes,Fashion,66
+2026-03-18,P004,Running Shoes,Fashion,54
+2026-03-19,P004,Running Shoes,Fashion,57
+2026-03-20,P004,Running Shoes,Fashion,44
+2026-03-21,P004,Running Shoes,Fashion,70
+2026-03-22,P004,Running Shoes,Fashion,61
+2026-03-23,P004,Running Shoes,Fashion,58
+2026-03-24,P004,Running Shoes,Fashion,47
+2026-03-25,P004,Running Shoes,Fashion,60
+2026-03-26,P004,Running Shoes,Fashion,64
+2026-03-27,P004,Running Shoes,Fashion,52
+2026-03-28,P004,Running Shoes,Fashion,61
+2026-03-29,P004,Running Shoes,Fashion,54
+2026-03-30,P004,Running Shoes,Fashion,55
+2026-03-31,P004,Running Shoes,Fashion,53
+2026-04-01,P004,Running Shoes,Fashion,47
+2026-04-02,P004,Running Shoes,Fashion,60
+2026-04-03,P004,Running Shoes,Fashion,54
+2026-04-04,P004,Running Shoes,Fashion,62
+2026-04-05,P004,Running Shoes,Fashion,65
+2026-04-06,P004,Running Shoes,Fashion,64
+2026-04-07,P004,Running Shoes,Fashion,61
+2026-04-08,P004,Running Shoes,Fashion,57
+2026-04-09,P004,Running Shoes,Fashion,62
+2026-04-10,P004,Running Shoes,Fashion,50
+2026-04-11,P004,Running Shoes,Fashion,69
+2026-04-12,P004,Running Shoes,Fashion,70
+2026-04-13,P004,Running Shoes,Fashion,55
+2026-04-14,P004,Running Shoes,Fashion,61
+2026-04-15,P004,Running Shoes,Fashion,53
+2026-04-16,P004,Running Shoes,Fashion,61
+2026-04-17,P004,Running Shoes,Fashion,62
+2026-04-18,P004,Running Shoes,Fashion,51
+2026-04-19,P004,Running Shoes,Fashion,78
+2026-04-20,P004,Running Shoes,Fashion,38
+2026-04-21,P004,Running Shoes,Fashion,54
+2026-04-22,P004,Running Shoes,Fashion,65
+2026-04-23,P004,Running Shoes,Fashion,57
+2026-04-24,P004,Running Shoes,Fashion,49
+2026-04-25,P004,Running Shoes,Fashion,64
+2026-04-26,P004,Running Shoes,Fashion,78
+2026-04-27,P004,Running Shoes,Fashion,47
+2026-04-28,P004,Running Shoes,Fashion,67
+2026-04-29,P004,Running Shoes,Fashion,59
+2026-04-30,P004,Running Shoes,Fashion,52
+2026-05-01,P004,Running Shoes,Fashion,56
+2026-05-02,P004,Running Shoes,Fashion,65
+2026-05-03,P004,Running Shoes,Fashion,78
+2026-05-04,P004,Running Shoes,Fashion,65
+2026-05-05,P004,Running Shoes,Fashion,49
+2026-05-06,P004,Running Shoes,Fashion,58
+2026-05-07,P004,Running Shoes,Fashion,55
+2026-05-08,P004,Running Shoes,Fashion,69
+2026-05-09,P004,Running Shoes,Fashion,64
+2026-05-10,P004,Running Shoes,Fashion,84
+2026-05-11,P004,Running Shoes,Fashion,61
+2026-05-12,P004,Running Shoes,Fashion,54
+2026-05-13,P004,Running Shoes,Fashion,57
+2026-05-14,P004,Running Shoes,Fashion,56
+2026-05-15,P004,Running Shoes,Fashion,53
+2026-05-16,P004,Running Shoes,Fashion,75
+2026-05-17,P004,Running Shoes,Fashion,67
+2026-05-18,P004,Running Shoes,Fashion,48
+2026-05-19,P004,Running Shoes,Fashion,60
+2026-05-20,P004,Running Shoes,Fashion,51
+2026-05-21,P004,Running Shoes,Fashion,58
+2026-05-22,P004,Running Shoes,Fashion,57
+2026-05-23,P004,Running Shoes,Fashion,70
+2026-05-24,P004,Running Shoes,Fashion,89
+2026-05-25,P004,Running Shoes,Fashion,64
+2026-05-26,P004,Running Shoes,Fashion,65
+2026-05-27,P004,Running Shoes,Fashion,52
+2026-05-28,P004,Running Shoes,Fashion,60
+2026-05-29,P004,Running Shoes,Fashion,66
+2026-05-30,P004,Running Shoes,Fashion,71
+2026-05-31,P004,Running Shoes,Fashion,84
+2026-06-01,P004,Running Shoes,Fashion,57
+2026-06-02,P004,Running Shoes,Fashion,63
+2026-06-03,P004,Running Shoes,Fashion,62
+2026-06-04,P004,Running Shoes,Fashion,67
+2026-06-05,P004,Running Shoes,Fashion,62
+2026-06-06,P004,Running Shoes,Fashion,77
+2026-06-07,P004,Running Shoes,Fashion,78
+2026-06-08,P004,Running Shoes,Fashion,62
+2026-06-09,P004,Running Shoes,Fashion,70
+2026-06-10,P004,Running Shoes,Fashion,68
+2026-06-11,P004,Running Shoes,Fashion,66
+2026-06-12,P004,Running Shoes,Fashion,64
+2026-06-13,P004,Running Shoes,Fashion,86
+2026-06-14,P004,Running Shoes,Fashion,80
+2026-06-15,P004,Running Shoes,Fashion,66
+2026-06-16,P004,Running Shoes,Fashion,69
+2026-06-17,P004,Running Shoes,Fashion,80
+2026-06-18,P004,Running Shoes,Fashion,60
+2026-06-19,P004,Running Shoes,Fashion,74
+2026-06-20,P004,Running Shoes,Fashion,70
+2026-06-21,P004,Running Shoes,Fashion,85
+2026-06-22,P004,Running Shoes,Fashion,80
+2026-06-23,P004,Running Shoes,Fashion,73
+2026-06-24,P004,Running Shoes,Fashion,71
+2026-06-25,P004,Running Shoes,Fashion,66
+2026-06-26,P004,Running Shoes,Fashion,71
+2026-06-27,P004,Running Shoes,Fashion,83
+2026-06-28,P004,Running Shoes,Fashion,80
+2026-06-29,P004,Running Shoes,Fashion,69
+2026-06-30,P004,Running Shoes,Fashion,73
+2026-07-01,P004,Running Shoes,Fashion,66
+2026-07-02,P004,Running Shoes,Fashion,66
+2026-07-03,P004,Running Shoes,Fashion,63
+2026-07-04,P004,Running Shoes,Fashion,89
+2026-07-05,P004,Running Shoes,Fashion,91
+2026-07-06,P004,Running Shoes,Fashion,74
+2026-07-07,P004,Running Shoes,Fashion,79
+2026-07-08,P004,Running Shoes,Fashion,74
+2026-07-09,P004,Running Shoes,Fashion,76
+2026-07-10,P004,Running Shoes,Fashion,76
+2026-07-11,P004,Running Shoes,Fashion,88
+2026-07-12,P004,Running Shoes,Fashion,85
+2026-07-13,P004,Running Shoes,Fashion,89
+2026-07-14,P004,Running Shoes,Fashion,71
+2026-07-15,P004,Running Shoes,Fashion,70
+2026-07-16,P004,Running Shoes,Fashion,78
+2026-07-17,P004,Running Shoes,Fashion,77
+2026-07-18,P004,Running Shoes,Fashion,81
+2026-07-19,P004,Running Shoes,Fashion,98
+2026-07-20,P004,Running Shoes,Fashion,75
+2026-07-21,P004,Running Shoes,Fashion,69
+2026-07-22,P004,Running Shoes,Fashion,84
+2026-07-23,P004,Running Shoes,Fashion,81
+2026-07-24,P004,Running Shoes,Fashion,68
+2026-07-25,P004,Running Shoes,Fashion,104
+2026-07-26,P004,Running Shoes,Fashion,97
+2026-07-27,P004,Running Shoes,Fashion,77
+2026-07-28,P004,Running Shoes,Fashion,88
+2026-07-29,P004,Running Shoes,Fashion,79
+2026-07-30,P004,Running Shoes,Fashion,78
+2026-07-31,P004,Running Shoes,Fashion,74
+2026-08-01,P004,Running Shoes,Fashion,98
+2026-08-02,P004,Running Shoes,Fashion,97
+2026-08-03,P004,Running Shoes,Fashion,79
+2026-08-04,P004,Running Shoes,Fashion,74
+2026-08-05,P004,Running Shoes,Fashion,80
+2026-08-06,P004,Running Shoes,Fashion,79
+2026-08-07,P004,Running Shoes,Fashion,71
+2026-08-08,P004,Running Shoes,Fashion,86
+2026-08-09,P004,Running Shoes,Fashion,100
+2026-08-10,P004,Running Shoes,Fashion,63
+2026-08-11,P004,Running Shoes,Fashion,82
+2026-08-12,P004,Running Shoes,Fashion,77
+2026-08-13,P004,Running Shoes,Fashion,89
+2026-08-14,P004,Running Shoes,Fashion,78
+2026-08-15,P004,Running Shoes,Fashion,102
+2026-08-16,P004,Running Shoes,Fashion,95
+2026-08-17,P004,Running Shoes,Fashion,82
+2026-08-18,P004,Running Shoes,Fashion,86
+2026-08-19,P004,Running Shoes,Fashion,79
+2026-08-20,P004,Running Shoes,Fashion,89
+2026-08-21,P004,Running Shoes,Fashion,76
+2026-08-22,P004,Running Shoes,Fashion,101
+2026-08-23,P004,Running Shoes,Fashion,105
+2026-08-24,P004,Running Shoes,Fashion,87
+2026-08-25,P004,Running Shoes,Fashion,95
+2026-08-26,P004,Running Shoes,Fashion,78
+2026-08-27,P004,Running Shoes,Fashion,74
+2026-08-28,P004,Running Shoes,Fashion,77
+2026-08-29,P004,Running Shoes,Fashion,104
+2026-08-30,P004,Running Shoes,Fashion,103
+2026-08-31,P004,Running Shoes,Fashion,84
+2026-09-01,P004,Running Shoes,Fashion,76
+2026-09-02,P004,Running Shoes,Fashion,89
+2026-09-03,P004,Running Shoes,Fashion,76
+2026-09-04,P004,Running Shoes,Fashion,92
+2026-09-05,P004,Running Shoes,Fashion,120
+2026-09-06,P004,Running Shoes,Fashion,104
+2026-09-07,P004,Running Shoes,Fashion,88
+2026-09-08,P004,Running Shoes,Fashion,81
+2026-09-09,P004,Running Shoes,Fashion,73
+2026-09-10,P004,Running Shoes,Fashion,81
+2026-09-11,P004,Running Shoes,Fashion,78
+2026-09-12,P004,Running Shoes,Fashion,93
+2026-09-13,P004,Running Shoes,Fashion,114
+2026-09-14,P004,Running Shoes,Fashion,87
+2026-09-15,P004,Running Shoes,Fashion,88
+2026-09-16,P004,Running Shoes,Fashion,83
+2026-09-17,P004,Running Shoes,Fashion,84
+2026-09-18,P004,Running Shoes,Fashion,92
+2026-09-19,P004,Running Shoes,Fashion,103
+2026-09-20,P004,Running Shoes,Fashion,106
+2026-09-21,P004,Running Shoes,Fashion,85
+2026-09-22,P004,Running Shoes,Fashion,84
+2026-09-23,P004,Running Shoes,Fashion,77
+2026-09-24,P004,Running Shoes,Fashion,73
+2026-09-25,P004,Running Shoes,Fashion,84
+2026-09-26,P004,Running Shoes,Fashion,104
+2026-09-27,P004,Running Shoes,Fashion,95
+2026-09-28,P004,Running Shoes,Fashion,86
+2026-09-29,P004,Running Shoes,Fashion,87
+2026-09-30,P004,Running Shoes,Fashion,72
+2026-10-01,P004,Running Shoes,Fashion,80
+2026-10-02,P004,Running Shoes,Fashion,89
+2026-10-03,P004,Running Shoes,Fashion,106
+2026-10-04,P004,Running Shoes,Fashion,96
+2026-10-05,P004,Running Shoes,Fashion,88
+2026-10-06,P004,Running Shoes,Fashion,93
+2026-10-07,P004,Running Shoes,Fashion,92
+2026-10-08,P004,Running Shoes,Fashion,86
+2026-10-09,P004,Running Shoes,Fashion,84
+2026-10-10,P004,Running Shoes,Fashion,100
+2026-10-11,P004,Running Shoes,Fashion,107
+2026-10-12,P004,Running Shoes,Fashion,88
+2026-10-13,P004,Running Shoes,Fashion,91
+2026-10-14,P004,Running Shoes,Fashion,88
+2026-10-15,P004,Running Shoes,Fashion,92
+2026-10-16,P004,Running Shoes,Fashion,87
+2026-10-17,P004,Running Shoes,Fashion,109
+2026-10-18,P004,Running Shoes,Fashion,110
+2026-10-19,P004,Running Shoes,Fashion,81
+2026-10-20,P004,Running Shoes,Fashion,75
+2026-10-21,P004,Running Shoes,Fashion,97
+2026-10-22,P004,Running Shoes,Fashion,88
+2026-10-23,P004,Running Shoes,Fashion,75
+2026-10-24,P004,Running Shoes,Fashion,99
+2026-10-25,P004,Running Shoes,Fashion,109
+2026-10-26,P004,Running Shoes,Fashion,85
+2026-10-27,P004,Running Shoes,Fashion,83
+2026-10-28,P004,Running Shoes,Fashion,96
+2026-10-29,P004,Running Shoes,Fashion,79
+2026-10-30,P004,Running Shoes,Fashion,81
+2026-10-31,P004,Running Shoes,Fashion,105
+2026-11-01,P004,Running Shoes,Fashion,106
+2026-11-02,P004,Running Shoes,Fashion,89
+2026-11-03,P004,Running Shoes,Fashion,92
+2026-11-04,P004,Running Shoes,Fashion,87
+2026-11-05,P004,Running Shoes,Fashion,89
+2026-11-06,P004,Running Shoes,Fashion,84
+2026-11-07,P004,Running Shoes,Fashion,103
+2026-11-08,P004,Running Shoes,Fashion,104
+2026-11-09,P004,Running Shoes,Fashion,87
+2026-11-10,P004,Running Shoes,Fashion,91
+2026-11-11,P004,Running Shoes,Fashion,89
+2026-11-12,P004,Running Shoes,Fashion,86
+2026-11-13,P004,Running Shoes,Fashion,80
+2026-11-14,P004,Running Shoes,Fashion,103
+2026-11-15,P004,Running Shoes,Fashion,102
+2026-11-16,P004,Running Shoes,Fashion,86
+2026-11-17,P004,Running Shoes,Fashion,99
+2026-11-18,P004,Running Shoes,Fashion,81
+2026-11-19,P004,Running Shoes,Fashion,87
+2026-11-20,P004,Running Shoes,Fashion,92
+2026-11-21,P004,Running Shoes,Fashion,102
+2026-11-22,P004,Running Shoes,Fashion,117
+2026-11-23,P004,Running Shoes,Fashion,82
+2026-11-24,P004,Running Shoes,Fashion,86
+2026-11-25,P004,Running Shoes,Fashion,79
+2026-11-26,P004,Running Shoes,Fashion,82
+2026-11-27,P004,Running Shoes,Fashion,85
+2026-11-28,P004,Running Shoes,Fashion,106
+2026-11-29,P004,Running Shoes,Fashion,102
+2026-11-30,P004,Running Shoes,Fashion,92
+2026-12-01,P004,Running Shoes,Fashion,83
+2026-12-02,P004,Running Shoes,Fashion,81
+2026-12-03,P004,Running Shoes,Fashion,101
+2026-12-04,P004,Running Shoes,Fashion,85
+2026-12-05,P004,Running Shoes,Fashion,94
+2026-12-06,P004,Running Shoes,Fashion,94
+2026-12-07,P004,Running Shoes,Fashion,76
+2026-12-08,P004,Running Shoes,Fashion,88
+2026-12-09,P004,Running Shoes,Fashion,80
+2026-12-10,P004,Running Shoes,Fashion,83
+2026-12-11,P004,Running Shoes,Fashion,81
+2026-12-12,P004,Running Shoes,Fashion,103
+2026-12-13,P004,Running Shoes,Fashion,92
+2026-12-14,P004,Running Shoes,Fashion,74
+2026-12-15,P004,Running Shoes,Fashion,83
+2026-12-16,P004,Running Shoes,Fashion,85
+2026-12-17,P004,Running Shoes,Fashion,83
+2026-12-18,P004,Running Shoes,Fashion,75
+2026-12-19,P004,Running Shoes,Fashion,101
+2026-12-20,P004,Running Shoes,Fashion,92
+2025-06-29,P005,T-Shirt,Fashion,125
+2025-06-30,P005,T-Shirt,Fashion,98
+2025-07-01,P005,T-Shirt,Fashion,128
+2025-07-02,P005,T-Shirt,Fashion,119
+2025-07-03,P005,T-Shirt,Fashion,119
+2025-07-04,P005,T-Shirt,Fashion,128
+2025-07-05,P005,T-Shirt,Fashion,172
+2025-07-06,P005,T-Shirt,Fashion,113
+2025-07-07,P005,T-Shirt,Fashion,103
+2025-07-08,P005,T-Shirt,Fashion,105
+2025-07-09,P005,T-Shirt,Fashion,102
+2025-07-10,P005,T-Shirt,Fashion,100
+2025-07-11,P005,T-Shirt,Fashion,111
+2025-07-12,P005,T-Shirt,Fashion,122
+2025-07-13,P005,T-Shirt,Fashion,143
+2025-07-14,P005,T-Shirt,Fashion,116
+2025-07-15,P005,T-Shirt,Fashion,122
+2025-07-16,P005,T-Shirt,Fashion,123
+2025-07-17,P005,T-Shirt,Fashion,125
+2025-07-18,P005,T-Shirt,Fashion,112
+2025-07-19,P005,T-Shirt,Fashion,169
+2025-07-20,P005,T-Shirt,Fashion,144
+2025-07-21,P005,T-Shirt,Fashion,94
+2025-07-22,P005,T-Shirt,Fashion,105
+2025-07-23,P005,T-Shirt,Fashion,96
+2025-07-24,P005,T-Shirt,Fashion,119
+2025-07-25,P005,T-Shirt,Fashion,118
+2025-07-26,P005,T-Shirt,Fashion,138
+2025-07-27,P005,T-Shirt,Fashion,171
+2025-07-28,P005,T-Shirt,Fashion,128
+2025-07-29,P005,T-Shirt,Fashion,131
+2025-07-30,P005,T-Shirt,Fashion,109
+2025-07-31,P005,T-Shirt,Fashion,108
+2025-08-01,P005,T-Shirt,Fashion,123
+2025-08-02,P005,T-Shirt,Fashion,149
+2025-08-03,P005,T-Shirt,Fashion,123
+2025-08-04,P005,T-Shirt,Fashion,121
+2025-08-05,P005,T-Shirt,Fashion,124
+2025-08-06,P005,T-Shirt,Fashion,121
+2025-08-07,P005,T-Shirt,Fashion,113
+2025-08-08,P005,T-Shirt,Fashion,117
+2025-08-09,P005,T-Shirt,Fashion,147
+2025-08-10,P005,T-Shirt,Fashion,151
+2025-08-11,P005,T-Shirt,Fashion,133
+2025-08-12,P005,T-Shirt,Fashion,140
+2025-08-13,P005,T-Shirt,Fashion,122
+2025-08-14,P005,T-Shirt,Fashion,120
+2025-08-15,P005,T-Shirt,Fashion,132
+2025-08-16,P005,T-Shirt,Fashion,160
+2025-08-17,P005,T-Shirt,Fashion,147
+2025-08-18,P005,T-Shirt,Fashion,138
+2025-08-19,P005,T-Shirt,Fashion,141
+2025-08-20,P005,T-Shirt,Fashion,145
+2025-08-21,P005,T-Shirt,Fashion,152
+2025-08-22,P005,T-Shirt,Fashion,117
+2025-08-23,P005,T-Shirt,Fashion,155
+2025-08-24,P005,T-Shirt,Fashion,155
+2025-08-25,P005,T-Shirt,Fashion,128
+2025-08-26,P005,T-Shirt,Fashion,121
+2025-08-27,P005,T-Shirt,Fashion,110
+2025-08-28,P005,T-Shirt,Fashion,131
+2025-08-29,P005,T-Shirt,Fashion,120
+2025-08-30,P005,T-Shirt,Fashion,158
+2025-08-31,P005,T-Shirt,Fashion,147
+2025-09-01,P005,T-Shirt,Fashion,117
+2025-09-02,P005,T-Shirt,Fashion,134
+2025-09-03,P005,T-Shirt,Fashion,134
+2025-09-04,P005,T-Shirt,Fashion,139
+2025-09-05,P005,T-Shirt,Fashion,161
+2025-09-06,P005,T-Shirt,Fashion,162
+2025-09-07,P005,T-Shirt,Fashion,165
+2025-09-08,P005,T-Shirt,Fashion,118
+2025-09-09,P005,T-Shirt,Fashion,116
+2025-09-10,P005,T-Shirt,Fashion,154
+2025-09-11,P005,T-Shirt,Fashion,121
+2025-09-12,P005,T-Shirt,Fashion,120
+2025-09-13,P005,T-Shirt,Fashion,160
+2025-09-14,P005,T-Shirt,Fashion,159
+2025-09-15,P005,T-Shirt,Fashion,122
+2025-09-16,P005,T-Shirt,Fashion,130
+2025-09-17,P005,T-Shirt,Fashion,150
+2025-09-18,P005,T-Shirt,Fashion,124
+2025-09-19,P005,T-Shirt,Fashion,116
+2025-09-20,P005,T-Shirt,Fashion,174
+2025-09-21,P005,T-Shirt,Fashion,168
+2025-09-22,P005,T-Shirt,Fashion,127
+2025-09-23,P005,T-Shirt,Fashion,114
+2025-09-24,P005,T-Shirt,Fashion,125
+2025-09-25,P005,T-Shirt,Fashion,135
+2025-09-26,P005,T-Shirt,Fashion,151
+2025-09-27,P005,T-Shirt,Fashion,149
+2025-09-28,P005,T-Shirt,Fashion,162
+2025-09-29,P005,T-Shirt,Fashion,145
+2025-09-30,P005,T-Shirt,Fashion,104
+2025-10-01,P005,T-Shirt,Fashion,150
+2025-10-02,P005,T-Shirt,Fashion,120
+2025-10-03,P005,T-Shirt,Fashion,141
+2025-10-04,P005,T-Shirt,Fashion,167
+2025-10-05,P005,T-Shirt,Fashion,178
+2025-10-06,P005,T-Shirt,Fashion,144
+2025-10-07,P005,T-Shirt,Fashion,105
+2025-10-08,P005,T-Shirt,Fashion,126
+2025-10-09,P005,T-Shirt,Fashion,138
+2025-10-10,P005,T-Shirt,Fashion,134
+2025-10-11,P005,T-Shirt,Fashion,170
+2025-10-12,P005,T-Shirt,Fashion,174
+2025-10-13,P005,T-Shirt,Fashion,145
+2025-10-14,P005,T-Shirt,Fashion,134
+2025-10-15,P005,T-Shirt,Fashion,112
+2025-10-16,P005,T-Shirt,Fashion,131
+2025-10-17,P005,T-Shirt,Fashion,142
+2025-10-18,P005,T-Shirt,Fashion,150
+2025-10-19,P005,T-Shirt,Fashion,172
+2025-10-20,P005,T-Shirt,Fashion,149
+2025-10-21,P005,T-Shirt,Fashion,138
+2025-10-22,P005,T-Shirt,Fashion,96
+2025-10-23,P005,T-Shirt,Fashion,120
+2025-10-24,P005,T-Shirt,Fashion,161
+2025-10-25,P005,T-Shirt,Fashion,157
+2025-10-26,P005,T-Shirt,Fashion,138
+2025-10-27,P005,T-Shirt,Fashion,153
+2025-10-28,P005,T-Shirt,Fashion,137
+2025-10-29,P005,T-Shirt,Fashion,151
+2025-10-30,P005,T-Shirt,Fashion,140
+2025-10-31,P005,T-Shirt,Fashion,142
+2025-11-01,P005,T-Shirt,Fashion,168
+2025-11-02,P005,T-Shirt,Fashion,173
+2025-11-03,P005,T-Shirt,Fashion,166
+2025-11-04,P005,T-Shirt,Fashion,149
+2025-11-05,P005,T-Shirt,Fashion,115
+2025-11-06,P005,T-Shirt,Fashion,142
+2025-11-07,P005,T-Shirt,Fashion,151
+2025-11-08,P005,T-Shirt,Fashion,179
+2025-11-09,P005,T-Shirt,Fashion,157
+2025-11-10,P005,T-Shirt,Fashion,151
+2025-11-11,P005,T-Shirt,Fashion,147
+2025-11-12,P005,T-Shirt,Fashion,169
+2025-11-13,P005,T-Shirt,Fashion,125
+2025-11-14,P005,T-Shirt,Fashion,128
+2025-11-15,P005,T-Shirt,Fashion,158
+2025-11-16,P005,T-Shirt,Fashion,155
+2025-11-17,P005,T-Shirt,Fashion,123
+2025-11-18,P005,T-Shirt,Fashion,98
+2025-11-19,P005,T-Shirt,Fashion,128
+2025-11-20,P005,T-Shirt,Fashion,139
+2025-11-21,P005,T-Shirt,Fashion,127
+2025-11-22,P005,T-Shirt,Fashion,186
+2025-11-23,P005,T-Shirt,Fashion,160
+2025-11-24,P005,T-Shirt,Fashion,150
+2025-11-25,P005,T-Shirt,Fashion,137
+2025-11-26,P005,T-Shirt,Fashion,144
+2025-11-27,P005,T-Shirt,Fashion,137
+2025-11-28,P005,T-Shirt,Fashion,151
+2025-11-29,P005,T-Shirt,Fashion,160
+2025-11-30,P005,T-Shirt,Fashion,165
+2025-12-01,P005,T-Shirt,Fashion,137
+2025-12-02,P005,T-Shirt,Fashion,128
+2025-12-03,P005,T-Shirt,Fashion,137
+2025-12-04,P005,T-Shirt,Fashion,161
+2025-12-05,P005,T-Shirt,Fashion,128
+2025-12-06,P005,T-Shirt,Fashion,163
+2025-12-07,P005,T-Shirt,Fashion,174
+2025-12-08,P005,T-Shirt,Fashion,146
+2025-12-09,P005,T-Shirt,Fashion,131
+2025-12-10,P005,T-Shirt,Fashion,99
+2025-12-11,P005,T-Shirt,Fashion,137
+2025-12-12,P005,T-Shirt,Fashion,101
+2025-12-13,P005,T-Shirt,Fashion,175
+2025-12-14,P005,T-Shirt,Fashion,158
+2025-12-15,P005,T-Shirt,Fashion,142
+2025-12-16,P005,T-Shirt,Fashion,117
+2025-12-17,P005,T-Shirt,Fashion,108
+2025-12-18,P005,T-Shirt,Fashion,132
+2025-12-19,P005,T-Shirt,Fashion,128
+2025-12-20,P005,T-Shirt,Fashion,147
+2025-12-21,P005,T-Shirt,Fashion,155
+2025-12-22,P005,T-Shirt,Fashion,164
+2025-12-23,P005,T-Shirt,Fashion,138
+2025-12-24,P005,T-Shirt,Fashion,141
+2025-12-25,P005,T-Shirt,Fashion,138
+2025-12-26,P005,T-Shirt,Fashion,146
+2025-12-27,P005,T-Shirt,Fashion,149
+2025-12-28,P005,T-Shirt,Fashion,124
+2025-12-29,P005,T-Shirt,Fashion,123
+2025-12-30,P005,T-Shirt,Fashion,136
+2025-12-31,P005,T-Shirt,Fashion,113
+2026-01-01,P005,T-Shirt,Fashion,123
+2026-01-02,P005,T-Shirt,Fashion,116
+2026-01-03,P005,T-Shirt,Fashion,170
+2026-01-04,P005,T-Shirt,Fashion,159
+2026-01-05,P005,T-Shirt,Fashion,133
+2026-01-06,P005,T-Shirt,Fashion,132
+2026-01-07,P005,T-Shirt,Fashion,123
+2026-01-08,P005,T-Shirt,Fashion,126
+2026-01-09,P005,T-Shirt,Fashion,108
+2026-01-10,P005,T-Shirt,Fashion,119
+2026-01-11,P005,T-Shirt,Fashion,149
+2026-01-12,P005,T-Shirt,Fashion,127
+2026-01-13,P005,T-Shirt,Fashion,138
+2026-01-14,P005,T-Shirt,Fashion,143
+2026-01-15,P005,T-Shirt,Fashion,143
+2026-01-16,P005,T-Shirt,Fashion,109
+2026-01-17,P005,T-Shirt,Fashion,141
+2026-01-18,P005,T-Shirt,Fashion,152
+2026-01-19,P005,T-Shirt,Fashion,154
+2026-01-20,P005,T-Shirt,Fashion,140
+2026-01-21,P005,T-Shirt,Fashion,135
+2026-01-22,P005,T-Shirt,Fashion,115
+2026-01-23,P005,T-Shirt,Fashion,108
+2026-01-24,P005,T-Shirt,Fashion,154
+2026-01-25,P005,T-Shirt,Fashion,129
+2026-01-26,P005,T-Shirt,Fashion,116
+2026-01-27,P005,T-Shirt,Fashion,118
+2026-01-28,P005,T-Shirt,Fashion,140
+2026-01-29,P005,T-Shirt,Fashion,114
+2026-01-30,P005,T-Shirt,Fashion,86
+2026-01-31,P005,T-Shirt,Fashion,149
+2026-02-01,P005,T-Shirt,Fashion,133
+2026-02-02,P005,T-Shirt,Fashion,119
+2026-02-03,P005,T-Shirt,Fashion,117
+2026-02-04,P005,T-Shirt,Fashion,114
+2026-02-05,P005,T-Shirt,Fashion,128
+2026-02-06,P005,T-Shirt,Fashion,97
+2026-02-07,P005,T-Shirt,Fashion,134
+2026-02-08,P005,T-Shirt,Fashion,149
+2026-02-09,P005,T-Shirt,Fashion,109
+2026-02-10,P005,T-Shirt,Fashion,95
+2026-02-11,P005,T-Shirt,Fashion,125
+2026-02-12,P005,T-Shirt,Fashion,131
+2026-02-13,P005,T-Shirt,Fashion,116
+2026-02-14,P005,T-Shirt,Fashion,113
+2026-02-15,P005,T-Shirt,Fashion,148
+2026-02-16,P005,T-Shirt,Fashion,94
+2026-02-17,P005,T-Shirt,Fashion,120
+2026-02-18,P005,T-Shirt,Fashion,104
+2026-02-19,P005,T-Shirt,Fashion,100
+2026-02-20,P005,T-Shirt,Fashion,109
+2026-02-21,P005,T-Shirt,Fashion,136
+2026-02-22,P005,T-Shirt,Fashion,129
+2026-02-23,P005,T-Shirt,Fashion,123
+2026-02-24,P005,T-Shirt,Fashion,109
+2026-02-25,P005,T-Shirt,Fashion,128
+2026-02-26,P005,T-Shirt,Fashion,118
+2026-02-27,P005,T-Shirt,Fashion,105
+2026-02-28,P005,T-Shirt,Fashion,126
+2026-03-01,P005,T-Shirt,Fashion,115
+2026-03-02,P005,T-Shirt,Fashion,118
+2026-03-03,P005,T-Shirt,Fashion,109
+2026-03-04,P005,T-Shirt,Fashion,83
+2026-03-05,P005,T-Shirt,Fashion,107
+2026-03-06,P005,T-Shirt,Fashion,102
+2026-03-07,P005,T-Shirt,Fashion,157
+2026-03-08,P005,T-Shirt,Fashion,114
+2026-03-09,P005,T-Shirt,Fashion,95
+2026-03-10,P005,T-Shirt,Fashion,128
+2026-03-11,P005,T-Shirt,Fashion,132
+2026-03-12,P005,T-Shirt,Fashion,104
+2026-03-13,P005,T-Shirt,Fashion,105
+2026-03-14,P005,T-Shirt,Fashion,144
+2026-03-15,P005,T-Shirt,Fashion,105
+2026-03-16,P005,T-Shirt,Fashion,89
+2026-03-17,P005,T-Shirt,Fashion,110
+2026-03-18,P005,T-Shirt,Fashion,134
+2026-03-19,P005,T-Shirt,Fashion,108
+2026-03-20,P005,T-Shirt,Fashion,115
+2026-03-21,P005,T-Shirt,Fashion,151
+2026-03-22,P005,T-Shirt,Fashion,164
+2026-03-23,P005,T-Shirt,Fashion,106
+2026-03-24,P005,T-Shirt,Fashion,113
+2026-03-25,P005,T-Shirt,Fashion,138
+2026-03-26,P005,T-Shirt,Fashion,94
+2026-03-27,P005,T-Shirt,Fashion,127
+2026-03-28,P005,T-Shirt,Fashion,123
+2026-03-29,P005,T-Shirt,Fashion,138
+2026-03-30,P005,T-Shirt,Fashion,111
+2026-03-31,P005,T-Shirt,Fashion,101
+2026-04-01,P005,T-Shirt,Fashion,101
+2026-04-02,P005,T-Shirt,Fashion,118
+2026-04-03,P005,T-Shirt,Fashion,127
+2026-04-04,P005,T-Shirt,Fashion,136
+2026-04-05,P005,T-Shirt,Fashion,138
+2026-04-06,P005,T-Shirt,Fashion,122
+2026-04-07,P005,T-Shirt,Fashion,102
+2026-04-08,P005,T-Shirt,Fashion,125
+2026-04-09,P005,T-Shirt,Fashion,126
+2026-04-10,P005,T-Shirt,Fashion,150
+2026-04-11,P005,T-Shirt,Fashion,133
+2026-04-12,P005,T-Shirt,Fashion,133
+2026-04-13,P005,T-Shirt,Fashion,126
+2026-04-14,P005,T-Shirt,Fashion,127
+2026-04-15,P005,T-Shirt,Fashion,109
+2026-04-16,P005,T-Shirt,Fashion,111
+2026-04-17,P005,T-Shirt,Fashion,123
+2026-04-18,P005,T-Shirt,Fashion,129
+2026-04-19,P005,T-Shirt,Fashion,135
+2026-04-20,P005,T-Shirt,Fashion,118
+2026-04-21,P005,T-Shirt,Fashion,130
+2026-04-22,P005,T-Shirt,Fashion,109
+2026-04-23,P005,T-Shirt,Fashion,93
+2026-04-24,P005,T-Shirt,Fashion,92
+2026-04-25,P005,T-Shirt,Fashion,125
+2026-04-26,P005,T-Shirt,Fashion,125
+2026-04-27,P005,T-Shirt,Fashion,116
+2026-04-28,P005,T-Shirt,Fashion,103
+2026-04-29,P005,T-Shirt,Fashion,110
+2026-04-30,P005,T-Shirt,Fashion,109
+2026-05-01,P005,T-Shirt,Fashion,114
+2026-05-02,P005,T-Shirt,Fashion,161
+2026-05-03,P005,T-Shirt,Fashion,153
+2026-05-04,P005,T-Shirt,Fashion,120
+2026-05-05,P005,T-Shirt,Fashion,114
+2026-05-06,P005,T-Shirt,Fashion,115
+2026-05-07,P005,T-Shirt,Fashion,125
+2026-05-08,P005,T-Shirt,Fashion,129
+2026-05-09,P005,T-Shirt,Fashion,134
+2026-05-10,P005,T-Shirt,Fashion,147
+2026-05-11,P005,T-Shirt,Fashion,96
+2026-05-12,P005,T-Shirt,Fashion,125
+2026-05-13,P005,T-Shirt,Fashion,133
+2026-05-14,P005,T-Shirt,Fashion,120
+2026-05-15,P005,T-Shirt,Fashion,148
+2026-05-16,P005,T-Shirt,Fashion,137
+2026-05-17,P005,T-Shirt,Fashion,152
+2026-05-18,P005,T-Shirt,Fashion,124
+2026-05-19,P005,T-Shirt,Fashion,124
+2026-05-20,P005,T-Shirt,Fashion,124
+2026-05-21,P005,T-Shirt,Fashion,127
+2026-05-22,P005,T-Shirt,Fashion,137
+2026-05-23,P005,T-Shirt,Fashion,170
+2026-05-24,P005,T-Shirt,Fashion,152
+2026-05-25,P005,T-Shirt,Fashion,138
+2026-05-26,P005,T-Shirt,Fashion,118
+2026-05-27,P005,T-Shirt,Fashion,138
+2026-05-28,P005,T-Shirt,Fashion,118
+2026-05-29,P005,T-Shirt,Fashion,143
+2026-05-30,P005,T-Shirt,Fashion,184
+2026-05-31,P005,T-Shirt,Fashion,154
+2026-06-01,P005,T-Shirt,Fashion,101
+2026-06-02,P005,T-Shirt,Fashion,123
+2026-06-03,P005,T-Shirt,Fashion,147
+2026-06-04,P005,T-Shirt,Fashion,138
+2026-06-05,P005,T-Shirt,Fashion,135
+2026-06-06,P005,T-Shirt,Fashion,172
+2026-06-07,P005,T-Shirt,Fashion,165
+2026-06-08,P005,T-Shirt,Fashion,149
+2026-06-09,P005,T-Shirt,Fashion,145
+2026-06-10,P005,T-Shirt,Fashion,154
+2026-06-11,P005,T-Shirt,Fashion,139
+2026-06-12,P005,T-Shirt,Fashion,146
+2026-06-13,P005,T-Shirt,Fashion,158
+2026-06-14,P005,T-Shirt,Fashion,155
+2026-06-15,P005,T-Shirt,Fashion,158
+2026-06-16,P005,T-Shirt,Fashion,139
+2026-06-17,P005,T-Shirt,Fashion,147
+2026-06-18,P005,T-Shirt,Fashion,139
+2026-06-19,P005,T-Shirt,Fashion,130
+2026-06-20,P005,T-Shirt,Fashion,166
+2026-06-21,P005,T-Shirt,Fashion,185
+2026-06-22,P005,T-Shirt,Fashion,146
+2026-06-23,P005,T-Shirt,Fashion,117
+2026-06-24,P005,T-Shirt,Fashion,137
+2026-06-25,P005,T-Shirt,Fashion,164
+2026-06-26,P005,T-Shirt,Fashion,138
+2026-06-27,P005,T-Shirt,Fashion,146
+2026-06-28,P005,T-Shirt,Fashion,195
+2026-06-29,P005,T-Shirt,Fashion,151
+2026-06-30,P005,T-Shirt,Fashion,142
+2026-07-01,P005,T-Shirt,Fashion,138
+2026-07-02,P005,T-Shirt,Fashion,158
+2026-07-03,P005,T-Shirt,Fashion,137
+2026-07-04,P005,T-Shirt,Fashion,188
+2026-07-05,P005,T-Shirt,Fashion,181
+2026-07-06,P005,T-Shirt,Fashion,149
+2026-07-07,P005,T-Shirt,Fashion,148
+2026-07-08,P005,T-Shirt,Fashion,144
+2026-07-09,P005,T-Shirt,Fashion,160
+2026-07-10,P005,T-Shirt,Fashion,136
+2026-07-11,P005,T-Shirt,Fashion,156
+2026-07-12,P005,T-Shirt,Fashion,186
+2026-07-13,P005,T-Shirt,Fashion,157
+2026-07-14,P005,T-Shirt,Fashion,155
+2026-07-15,P005,T-Shirt,Fashion,155
+2026-07-16,P005,T-Shirt,Fashion,146
+2026-07-17,P005,T-Shirt,Fashion,161
+2026-07-18,P005,T-Shirt,Fashion,180
+2026-07-19,P005,T-Shirt,Fashion,175
+2026-07-20,P005,T-Shirt,Fashion,147
+2026-07-21,P005,T-Shirt,Fashion,179
+2026-07-22,P005,T-Shirt,Fashion,130
+2026-07-23,P005,T-Shirt,Fashion,160
+2026-07-24,P005,T-Shirt,Fashion,131
+2026-07-25,P005,T-Shirt,Fashion,183
+2026-07-26,P005,T-Shirt,Fashion,179
+2026-07-27,P005,T-Shirt,Fashion,127
+2026-07-28,P005,T-Shirt,Fashion,160
+2026-07-29,P005,T-Shirt,Fashion,150
+2026-07-30,P005,T-Shirt,Fashion,128
+2026-07-31,P005,T-Shirt,Fashion,167
+2026-08-01,P005,T-Shirt,Fashion,207
+2026-08-02,P005,T-Shirt,Fashion,208
+2026-08-03,P005,T-Shirt,Fashion,162
+2026-08-04,P005,T-Shirt,Fashion,159
+2026-08-05,P005,T-Shirt,Fashion,176
+2026-08-06,P005,T-Shirt,Fashion,181
+2026-08-07,P005,T-Shirt,Fashion,174
+2026-08-08,P005,T-Shirt,Fashion,179
+2026-08-09,P005,T-Shirt,Fashion,195
+2026-08-10,P005,T-Shirt,Fashion,166
+2026-08-11,P005,T-Shirt,Fashion,137
+2026-08-12,P005,T-Shirt,Fashion,167
+2026-08-13,P005,T-Shirt,Fashion,191
+2026-08-14,P005,T-Shirt,Fashion,170
+2026-08-15,P005,T-Shirt,Fashion,214
+2026-08-16,P005,T-Shirt,Fashion,197
+2026-08-17,P005,T-Shirt,Fashion,162
+2026-08-18,P005,T-Shirt,Fashion,168
+2026-08-19,P005,T-Shirt,Fashion,153
+2026-08-20,P005,T-Shirt,Fashion,151
+2026-08-21,P005,T-Shirt,Fashion,181
+2026-08-22,P005,T-Shirt,Fashion,216
+2026-08-23,P005,T-Shirt,Fashion,185
+2026-08-24,P005,T-Shirt,Fashion,178
+2026-08-25,P005,T-Shirt,Fashion,164
+2026-08-26,P005,T-Shirt,Fashion,170
+2026-08-27,P005,T-Shirt,Fashion,172
+2026-08-28,P005,T-Shirt,Fashion,180
+2026-08-29,P005,T-Shirt,Fashion,201
+2026-08-30,P005,T-Shirt,Fashion,219
+2026-08-31,P005,T-Shirt,Fashion,171
+2026-09-01,P005,T-Shirt,Fashion,176
+2026-09-02,P005,T-Shirt,Fashion,157
+2026-09-03,P005,T-Shirt,Fashion,197
+2026-09-04,P005,T-Shirt,Fashion,175
+2026-09-05,P005,T-Shirt,Fashion,212
+2026-09-06,P005,T-Shirt,Fashion,181
+2026-09-07,P005,T-Shirt,Fashion,158
+2026-09-08,P005,T-Shirt,Fashion,186
+2026-09-09,P005,T-Shirt,Fashion,173
+2026-09-10,P005,T-Shirt,Fashion,144
+2026-09-11,P005,T-Shirt,Fashion,184
+2026-09-12,P005,T-Shirt,Fashion,197
+2026-09-13,P005,T-Shirt,Fashion,223
+2026-09-14,P005,T-Shirt,Fashion,169
+2026-09-15,P005,T-Shirt,Fashion,173
+2026-09-16,P005,T-Shirt,Fashion,186
+2026-09-17,P005,T-Shirt,Fashion,159
+2026-09-18,P005,T-Shirt,Fashion,158
+2026-09-19,P005,T-Shirt,Fashion,203
+2026-09-20,P005,T-Shirt,Fashion,217
+2026-09-21,P005,T-Shirt,Fashion,154
+2026-09-22,P005,T-Shirt,Fashion,150
+2026-09-23,P005,T-Shirt,Fashion,183
+2026-09-24,P005,T-Shirt,Fashion,164
+2026-09-25,P005,T-Shirt,Fashion,167
+2026-09-26,P005,T-Shirt,Fashion,182
+2026-09-27,P005,T-Shirt,Fashion,198
+2026-09-28,P005,T-Shirt,Fashion,173
+2026-09-29,P005,T-Shirt,Fashion,185
+2026-09-30,P005,T-Shirt,Fashion,163
+2026-10-01,P005,T-Shirt,Fashion,195
+2026-10-02,P005,T-Shirt,Fashion,164
+2026-10-03,P005,T-Shirt,Fashion,199
+2026-10-04,P005,T-Shirt,Fashion,228
+2026-10-05,P005,T-Shirt,Fashion,176
+2026-10-06,P005,T-Shirt,Fashion,166
+2026-10-07,P005,T-Shirt,Fashion,171
+2026-10-08,P005,T-Shirt,Fashion,191
+2026-10-09,P005,T-Shirt,Fashion,193
+2026-10-10,P005,T-Shirt,Fashion,197
+2026-10-11,P005,T-Shirt,Fashion,208
+2026-10-12,P005,T-Shirt,Fashion,175
+2026-10-13,P005,T-Shirt,Fashion,160
+2026-10-14,P005,T-Shirt,Fashion,173
+2026-10-15,P005,T-Shirt,Fashion,173
+2026-10-16,P005,T-Shirt,Fashion,188
+2026-10-17,P005,T-Shirt,Fashion,224
+2026-10-18,P005,T-Shirt,Fashion,204
+2026-10-19,P005,T-Shirt,Fashion,171
+2026-10-20,P005,T-Shirt,Fashion,182
+2026-10-21,P005,T-Shirt,Fashion,166
+2026-10-22,P005,T-Shirt,Fashion,181
+2026-10-23,P005,T-Shirt,Fashion,172
+2026-10-24,P005,T-Shirt,Fashion,195
+2026-10-25,P005,T-Shirt,Fashion,195
+2026-10-26,P005,T-Shirt,Fashion,192
+2026-10-27,P005,T-Shirt,Fashion,171
+2026-10-28,P005,T-Shirt,Fashion,194
+2026-10-29,P005,T-Shirt,Fashion,166
+2026-10-30,P005,T-Shirt,Fashion,176
+2026-10-31,P005,T-Shirt,Fashion,239
+2026-11-01,P005,T-Shirt,Fashion,193
+2026-11-02,P005,T-Shirt,Fashion,147
+2026-11-03,P005,T-Shirt,Fashion,189
+2026-11-04,P005,T-Shirt,Fashion,161
+2026-11-05,P005,T-Shirt,Fashion,172
+2026-11-06,P005,T-Shirt,Fashion,164
+2026-11-07,P005,T-Shirt,Fashion,209
+2026-11-08,P005,T-Shirt,Fashion,193
+2026-11-09,P005,T-Shirt,Fashion,169
+2026-11-10,P005,T-Shirt,Fashion,177
+2026-11-11,P005,T-Shirt,Fashion,158
+2026-11-12,P005,T-Shirt,Fashion,161
+2026-11-13,P005,T-Shirt,Fashion,166
+2026-11-14,P005,T-Shirt,Fashion,186
+2026-11-15,P005,T-Shirt,Fashion,199
+2026-11-16,P005,T-Shirt,Fashion,171
+2026-11-17,P005,T-Shirt,Fashion,164
+2026-11-18,P005,T-Shirt,Fashion,166
+2026-11-19,P005,T-Shirt,Fashion,169
+2026-11-20,P005,T-Shirt,Fashion,160
+2026-11-21,P005,T-Shirt,Fashion,212
+2026-11-22,P005,T-Shirt,Fashion,221
+2026-11-23,P005,T-Shirt,Fashion,162
+2026-11-24,P005,T-Shirt,Fashion,175
+2026-11-25,P005,T-Shirt,Fashion,165
+2026-11-26,P005,T-Shirt,Fashion,173
+2026-11-27,P005,T-Shirt,Fashion,188
+2026-11-28,P005,T-Shirt,Fashion,207
+2026-11-29,P005,T-Shirt,Fashion,177
+2026-11-30,P005,T-Shirt,Fashion,173
+2026-12-01,P005,T-Shirt,Fashion,183
+2026-12-02,P005,T-Shirt,Fashion,163
+2026-12-03,P005,T-Shirt,Fashion,179
+2026-12-04,P005,T-Shirt,Fashion,156
+2026-12-05,P005,T-Shirt,Fashion,179
+2026-12-06,P005,T-Shirt,Fashion,200
+2026-12-07,P005,T-Shirt,Fashion,142
+2026-12-08,P005,T-Shirt,Fashion,161
+2026-12-09,P005,T-Shirt,Fashion,181
+2026-12-10,P005,T-Shirt,Fashion,139
+2026-12-11,P005,T-Shirt,Fashion,147
+2026-12-12,P005,T-Shirt,Fashion,182
+2026-12-13,P005,T-Shirt,Fashion,195
+2026-12-14,P005,T-Shirt,Fashion,158
+2026-12-15,P005,T-Shirt,Fashion,181
+2026-12-16,P005,T-Shirt,Fashion,175
+2026-12-17,P005,T-Shirt,Fashion,168
+2026-12-18,P005,T-Shirt,Fashion,163
+2026-12-19,P005,T-Shirt,Fashion,199
+2026-12-20,P005,T-Shirt,Fashion,182
+2025-06-29,P006,Coffee,Grocery,182
+2025-06-30,P006,Coffee,Grocery,122
+2025-07-01,P006,Coffee,Grocery,155
+2025-07-02,P006,Coffee,Grocery,161
+2025-07-03,P006,Coffee,Grocery,145
+2025-07-04,P006,Coffee,Grocery,139
+2025-07-05,P006,Coffee,Grocery,178
+2025-07-06,P006,Coffee,Grocery,124
+2025-07-07,P006,Coffee,Grocery,149
+2025-07-08,P006,Coffee,Grocery,142
+2025-07-09,P006,Coffee,Grocery,144
+2025-07-10,P006,Coffee,Grocery,157
+2025-07-11,P006,Coffee,Grocery,144
+2025-07-12,P006,Coffee,Grocery,156
+2025-07-13,P006,Coffee,Grocery,174
+2025-07-14,P006,Coffee,Grocery,148
+2025-07-15,P006,Coffee,Grocery,150
+2025-07-16,P006,Coffee,Grocery,151
+2025-07-17,P006,Coffee,Grocery,166
+2025-07-18,P006,Coffee,Grocery,131
+2025-07-19,P006,Coffee,Grocery,182
+2025-07-20,P006,Coffee,Grocery,202
+2025-07-21,P006,Coffee,Grocery,121
+2025-07-22,P006,Coffee,Grocery,154
+2025-07-23,P006,Coffee,Grocery,141
+2025-07-24,P006,Coffee,Grocery,146
+2025-07-25,P006,Coffee,Grocery,137
+2025-07-26,P006,Coffee,Grocery,180
+2025-07-27,P006,Coffee,Grocery,215
+2025-07-28,P006,Coffee,Grocery,132
+2025-07-29,P006,Coffee,Grocery,134
+2025-07-30,P006,Coffee,Grocery,133
+2025-07-31,P006,Coffee,Grocery,184
+2025-08-01,P006,Coffee,Grocery,148
+2025-08-02,P006,Coffee,Grocery,186
+2025-08-03,P006,Coffee,Grocery,181
+2025-08-04,P006,Coffee,Grocery,141
+2025-08-05,P006,Coffee,Grocery,153
+2025-08-06,P006,Coffee,Grocery,199
+2025-08-07,P006,Coffee,Grocery,181
+2025-08-08,P006,Coffee,Grocery,144
+2025-08-09,P006,Coffee,Grocery,201
+2025-08-10,P006,Coffee,Grocery,177
+2025-08-11,P006,Coffee,Grocery,130
+2025-08-12,P006,Coffee,Grocery,177
+2025-08-13,P006,Coffee,Grocery,180
+2025-08-14,P006,Coffee,Grocery,178
+2025-08-15,P006,Coffee,Grocery,153
+2025-08-16,P006,Coffee,Grocery,191
+2025-08-17,P006,Coffee,Grocery,207
+2025-08-18,P006,Coffee,Grocery,169
+2025-08-19,P006,Coffee,Grocery,156
+2025-08-20,P006,Coffee,Grocery,136
+2025-08-21,P006,Coffee,Grocery,165
+2025-08-22,P006,Coffee,Grocery,182
+2025-08-23,P006,Coffee,Grocery,177
+2025-08-24,P006,Coffee,Grocery,208
+2025-08-25,P006,Coffee,Grocery,170
+2025-08-26,P006,Coffee,Grocery,178
+2025-08-27,P006,Coffee,Grocery,180
+2025-08-28,P006,Coffee,Grocery,154
+2025-08-29,P006,Coffee,Grocery,139
+2025-08-30,P006,Coffee,Grocery,191
+2025-08-31,P006,Coffee,Grocery,215
+2025-09-01,P006,Coffee,Grocery,158
+2025-09-02,P006,Coffee,Grocery,155
+2025-09-03,P006,Coffee,Grocery,137
+2025-09-04,P006,Coffee,Grocery,197
+2025-09-05,P006,Coffee,Grocery,182
+2025-09-06,P006,Coffee,Grocery,215
+2025-09-07,P006,Coffee,Grocery,219
+2025-09-08,P006,Coffee,Grocery,178
+2025-09-09,P006,Coffee,Grocery,165
+2025-09-10,P006,Coffee,Grocery,167
+2025-09-11,P006,Coffee,Grocery,162
+2025-09-12,P006,Coffee,Grocery,214
+2025-09-13,P006,Coffee,Grocery,213
+2025-09-14,P006,Coffee,Grocery,197
+2025-09-15,P006,Coffee,Grocery,178
+2025-09-16,P006,Coffee,Grocery,154
+2025-09-17,P006,Coffee,Grocery,196
+2025-09-18,P006,Coffee,Grocery,160
+2025-09-19,P006,Coffee,Grocery,180
+2025-09-20,P006,Coffee,Grocery,224
+2025-09-21,P006,Coffee,Grocery,212
+2025-09-22,P006,Coffee,Grocery,173
+2025-09-23,P006,Coffee,Grocery,172
+2025-09-24,P006,Coffee,Grocery,171
+2025-09-25,P006,Coffee,Grocery,163
+2025-09-26,P006,Coffee,Grocery,165
+2025-09-27,P006,Coffee,Grocery,232
+2025-09-28,P006,Coffee,Grocery,205
+2025-09-29,P006,Coffee,Grocery,160
+2025-09-30,P006,Coffee,Grocery,164
+2025-10-01,P006,Coffee,Grocery,192
+2025-10-02,P006,Coffee,Grocery,185
+2025-10-03,P006,Coffee,Grocery,183
+2025-10-04,P006,Coffee,Grocery,204
+2025-10-05,P006,Coffee,Grocery,218
+2025-10-06,P006,Coffee,Grocery,163
+2025-10-07,P006,Coffee,Grocery,169
+2025-10-08,P006,Coffee,Grocery,190
+2025-10-09,P006,Coffee,Grocery,188
+2025-10-10,P006,Coffee,Grocery,157
+2025-10-11,P006,Coffee,Grocery,194
+2025-10-12,P006,Coffee,Grocery,210
+2025-10-13,P006,Coffee,Grocery,203
+2025-10-14,P006,Coffee,Grocery,142
+2025-10-15,P006,Coffee,Grocery,179
+2025-10-16,P006,Coffee,Grocery,151
+2025-10-17,P006,Coffee,Grocery,163
+2025-10-18,P006,Coffee,Grocery,203
+2025-10-19,P006,Coffee,Grocery,202
+2025-10-20,P006,Coffee,Grocery,165
+2025-10-21,P006,Coffee,Grocery,174
+2025-10-22,P006,Coffee,Grocery,165
+2025-10-23,P006,Coffee,Grocery,149
+2025-10-24,P006,Coffee,Grocery,187
+2025-10-25,P006,Coffee,Grocery,221
+2025-10-26,P006,Coffee,Grocery,223
+2025-10-27,P006,Coffee,Grocery,148
+2025-10-28,P006,Coffee,Grocery,179
+2025-10-29,P006,Coffee,Grocery,185
+2025-10-30,P006,Coffee,Grocery,156
+2025-10-31,P006,Coffee,Grocery,174
+2025-11-01,P006,Coffee,Grocery,206
+2025-11-02,P006,Coffee,Grocery,239
+2025-11-03,P006,Coffee,Grocery,205
+2025-11-04,P006,Coffee,Grocery,145
+2025-11-05,P006,Coffee,Grocery,215
+2025-11-06,P006,Coffee,Grocery,157
+2025-11-07,P006,Coffee,Grocery,189
+2025-11-08,P006,Coffee,Grocery,223
+2025-11-09,P006,Coffee,Grocery,190
+2025-11-10,P006,Coffee,Grocery,181
+2025-11-11,P006,Coffee,Grocery,170
+2025-11-12,P006,Coffee,Grocery,181
+2025-11-13,P006,Coffee,Grocery,176
+2025-11-14,P006,Coffee,Grocery,192
+2025-11-15,P006,Coffee,Grocery,207
+2025-11-16,P006,Coffee,Grocery,203
+2025-11-17,P006,Coffee,Grocery,190
+2025-11-18,P006,Coffee,Grocery,181
+2025-11-19,P006,Coffee,Grocery,183
+2025-11-20,P006,Coffee,Grocery,159
+2025-11-21,P006,Coffee,Grocery,153
+2025-11-22,P006,Coffee,Grocery,195
+2025-11-23,P006,Coffee,Grocery,193
+2025-11-24,P006,Coffee,Grocery,183
+2025-11-25,P006,Coffee,Grocery,186
+2025-11-26,P006,Coffee,Grocery,167
+2025-11-27,P006,Coffee,Grocery,193
+2025-11-28,P006,Coffee,Grocery,192
+2025-11-29,P006,Coffee,Grocery,206
+2025-11-30,P006,Coffee,Grocery,188
+2025-12-01,P006,Coffee,Grocery,195
+2025-12-02,P006,Coffee,Grocery,167
+2025-12-03,P006,Coffee,Grocery,170
+2025-12-04,P006,Coffee,Grocery,162
+2025-12-05,P006,Coffee,Grocery,152
+2025-12-06,P006,Coffee,Grocery,176
+2025-12-07,P006,Coffee,Grocery,211
+2025-12-08,P006,Coffee,Grocery,153
+2025-12-09,P006,Coffee,Grocery,217
+2025-12-10,P006,Coffee,Grocery,148
+2025-12-11,P006,Coffee,Grocery,144
+2025-12-12,P006,Coffee,Grocery,174
+2025-12-13,P006,Coffee,Grocery,224
+2025-12-14,P006,Coffee,Grocery,199
+2025-12-15,P006,Coffee,Grocery,174
+2025-12-16,P006,Coffee,Grocery,133
+2025-12-17,P006,Coffee,Grocery,152
+2025-12-18,P006,Coffee,Grocery,146
+2025-12-19,P006,Coffee,Grocery,131
+2025-12-20,P006,Coffee,Grocery,198
+2025-12-21,P006,Coffee,Grocery,158
+2025-12-22,P006,Coffee,Grocery,140
+2025-12-23,P006,Coffee,Grocery,153
+2025-12-24,P006,Coffee,Grocery,148
+2025-12-25,P006,Coffee,Grocery,168
+2025-12-26,P006,Coffee,Grocery,166
+2025-12-27,P006,Coffee,Grocery,208
+2025-12-28,P006,Coffee,Grocery,205
+2025-12-29,P006,Coffee,Grocery,179
+2025-12-30,P006,Coffee,Grocery,160
+2025-12-31,P006,Coffee,Grocery,165
+2026-01-01,P006,Coffee,Grocery,168
+2026-01-02,P006,Coffee,Grocery,161
+2026-01-03,P006,Coffee,Grocery,184
+2026-01-04,P006,Coffee,Grocery,185
+2026-01-05,P006,Coffee,Grocery,144
+2026-01-06,P006,Coffee,Grocery,165
+2026-01-07,P006,Coffee,Grocery,156
+2026-01-08,P006,Coffee,Grocery,146
+2026-01-09,P006,Coffee,Grocery,146
+2026-01-10,P006,Coffee,Grocery,168
+2026-01-11,P006,Coffee,Grocery,204
+2026-01-12,P006,Coffee,Grocery,157
+2026-01-13,P006,Coffee,Grocery,141
+2026-01-14,P006,Coffee,Grocery,169
+2026-01-15,P006,Coffee,Grocery,146
+2026-01-16,P006,Coffee,Grocery,131
+2026-01-17,P006,Coffee,Grocery,203
+2026-01-18,P006,Coffee,Grocery,176
+2026-01-19,P006,Coffee,Grocery,147
+2026-01-20,P006,Coffee,Grocery,154
+2026-01-21,P006,Coffee,Grocery,173
+2026-01-22,P006,Coffee,Grocery,154
+2026-01-23,P006,Coffee,Grocery,133
+2026-01-24,P006,Coffee,Grocery,192
+2026-01-25,P006,Coffee,Grocery,175
+2026-01-26,P006,Coffee,Grocery,184
+2026-01-27,P006,Coffee,Grocery,152
+2026-01-28,P006,Coffee,Grocery,114
+2026-01-29,P006,Coffee,Grocery,157
+2026-01-30,P006,Coffee,Grocery,184
+2026-01-31,P006,Coffee,Grocery,207
+2026-02-01,P006,Coffee,Grocery,211
+2026-02-02,P006,Coffee,Grocery,133
+2026-02-03,P006,Coffee,Grocery,165
+2026-02-04,P006,Coffee,Grocery,138
+2026-02-05,P006,Coffee,Grocery,153
+2026-02-06,P006,Coffee,Grocery,128
+2026-02-07,P006,Coffee,Grocery,168
+2026-02-08,P006,Coffee,Grocery,167
+2026-02-09,P006,Coffee,Grocery,164
+2026-02-10,P006,Coffee,Grocery,162
+2026-02-11,P006,Coffee,Grocery,153
+2026-02-12,P006,Coffee,Grocery,125
+2026-02-13,P006,Coffee,Grocery,143
+2026-02-14,P006,Coffee,Grocery,165
+2026-02-15,P006,Coffee,Grocery,192
+2026-02-16,P006,Coffee,Grocery,167
+2026-02-17,P006,Coffee,Grocery,165
+2026-02-18,P006,Coffee,Grocery,134
+2026-02-19,P006,Coffee,Grocery,101
+2026-02-20,P006,Coffee,Grocery,117
+2026-02-21,P006,Coffee,Grocery,200
+2026-02-22,P006,Coffee,Grocery,169
+2026-02-23,P006,Coffee,Grocery,133
+2026-02-24,P006,Coffee,Grocery,174
+2026-02-25,P006,Coffee,Grocery,167
+2026-02-26,P006,Coffee,Grocery,146
+2026-02-27,P006,Coffee,Grocery,141
+2026-02-28,P006,Coffee,Grocery,172
+2026-03-01,P006,Coffee,Grocery,178
+2026-03-02,P006,Coffee,Grocery,172
+2026-03-03,P006,Coffee,Grocery,152
+2026-03-04,P006,Coffee,Grocery,157
+2026-03-05,P006,Coffee,Grocery,165
+2026-03-06,P006,Coffee,Grocery,125
+2026-03-07,P006,Coffee,Grocery,186
+2026-03-08,P006,Coffee,Grocery,169
+2026-03-09,P006,Coffee,Grocery,102
+2026-03-10,P006,Coffee,Grocery,109
+2026-03-11,P006,Coffee,Grocery,127
+2026-03-12,P006,Coffee,Grocery,153
+2026-03-13,P006,Coffee,Grocery,146
+2026-03-14,P006,Coffee,Grocery,176
+2026-03-15,P006,Coffee,Grocery,206
+2026-03-16,P006,Coffee,Grocery,123
+2026-03-17,P006,Coffee,Grocery,144
+2026-03-18,P006,Coffee,Grocery,150
+2026-03-19,P006,Coffee,Grocery,132
+2026-03-20,P006,Coffee,Grocery,145
+2026-03-21,P006,Coffee,Grocery,147
+2026-03-22,P006,Coffee,Grocery,197
+2026-03-23,P006,Coffee,Grocery,133
+2026-03-24,P006,Coffee,Grocery,179
+2026-03-25,P006,Coffee,Grocery,144
+2026-03-26,P006,Coffee,Grocery,162
+2026-03-27,P006,Coffee,Grocery,144
+2026-03-28,P006,Coffee,Grocery,173
+2026-03-29,P006,Coffee,Grocery,164
+2026-03-30,P006,Coffee,Grocery,147
+2026-03-31,P006,Coffee,Grocery,151
+2026-04-01,P006,Coffee,Grocery,132
+2026-04-02,P006,Coffee,Grocery,143
+2026-04-03,P006,Coffee,Grocery,135
+2026-04-04,P006,Coffee,Grocery,213
+2026-04-05,P006,Coffee,Grocery,173
+2026-04-06,P006,Coffee,Grocery,172
+2026-04-07,P006,Coffee,Grocery,143
+2026-04-08,P006,Coffee,Grocery,151
+2026-04-09,P006,Coffee,Grocery,124
+2026-04-10,P006,Coffee,Grocery,139
+2026-04-11,P006,Coffee,Grocery,180
+2026-04-12,P006,Coffee,Grocery,203
+2026-04-13,P006,Coffee,Grocery,151
+2026-04-14,P006,Coffee,Grocery,171
+2026-04-15,P006,Coffee,Grocery,158
+2026-04-16,P006,Coffee,Grocery,175
+2026-04-17,P006,Coffee,Grocery,147
+2026-04-18,P006,Coffee,Grocery,218
+2026-04-19,P006,Coffee,Grocery,170
+2026-04-20,P006,Coffee,Grocery,136
+2026-04-21,P006,Coffee,Grocery,129
+2026-04-22,P006,Coffee,Grocery,188
+2026-04-23,P006,Coffee,Grocery,163
+2026-04-24,P006,Coffee,Grocery,144
+2026-04-25,P006,Coffee,Grocery,201
+2026-04-26,P006,Coffee,Grocery,192
+2026-04-27,P006,Coffee,Grocery,184
+2026-04-28,P006,Coffee,Grocery,125
+2026-04-29,P006,Coffee,Grocery,147
+2026-04-30,P006,Coffee,Grocery,144
+2026-05-01,P006,Coffee,Grocery,119
+2026-05-02,P006,Coffee,Grocery,201
+2026-05-03,P006,Coffee,Grocery,179
+2026-05-04,P006,Coffee,Grocery,166
+2026-05-05,P006,Coffee,Grocery,193
+2026-05-06,P006,Coffee,Grocery,148
+2026-05-07,P006,Coffee,Grocery,147
+2026-05-08,P006,Coffee,Grocery,157
+2026-05-09,P006,Coffee,Grocery,203
+2026-05-10,P006,Coffee,Grocery,177
+2026-05-11,P006,Coffee,Grocery,145
+2026-05-12,P006,Coffee,Grocery,174
+2026-05-13,P006,Coffee,Grocery,163
+2026-05-14,P006,Coffee,Grocery,123
+2026-05-15,P006,Coffee,Grocery,137
+2026-05-16,P006,Coffee,Grocery,215
+2026-05-17,P006,Coffee,Grocery,197
+2026-05-18,P006,Coffee,Grocery,146
+2026-05-19,P006,Coffee,Grocery,156
+2026-05-20,P006,Coffee,Grocery,160
+2026-05-21,P006,Coffee,Grocery,172
+2026-05-22,P006,Coffee,Grocery,138
+2026-05-23,P006,Coffee,Grocery,179
+2026-05-24,P006,Coffee,Grocery,198
+2026-05-25,P006,Coffee,Grocery,160
+2026-05-26,P006,Coffee,Grocery,172
+2026-05-27,P006,Coffee,Grocery,142
+2026-05-28,P006,Coffee,Grocery,169
+2026-05-29,P006,Coffee,Grocery,182
+2026-05-30,P006,Coffee,Grocery,205
+2026-05-31,P006,Coffee,Grocery,200
+2026-06-01,P006,Coffee,Grocery,164
+2026-06-02,P006,Coffee,Grocery,152
+2026-06-03,P006,Coffee,Grocery,165
+2026-06-04,P006,Coffee,Grocery,188
+2026-06-05,P006,Coffee,Grocery,165
+2026-06-06,P006,Coffee,Grocery,187
+2026-06-07,P006,Coffee,Grocery,194
+2026-06-08,P006,Coffee,Grocery,172
+2026-06-09,P006,Coffee,Grocery,163
+2026-06-10,P006,Coffee,Grocery,178
+2026-06-11,P006,Coffee,Grocery,179
+2026-06-12,P006,Coffee,Grocery,186
+2026-06-13,P006,Coffee,Grocery,230
+2026-06-14,P006,Coffee,Grocery,224
+2026-06-15,P006,Coffee,Grocery,157
+2026-06-16,P006,Coffee,Grocery,158
+2026-06-17,P006,Coffee,Grocery,173
+2026-06-18,P006,Coffee,Grocery,167
+2026-06-19,P006,Coffee,Grocery,156
+2026-06-20,P006,Coffee,Grocery,203
+2026-06-21,P006,Coffee,Grocery,204
+2026-06-22,P006,Coffee,Grocery,166
+2026-06-23,P006,Coffee,Grocery,172
+2026-06-24,P006,Coffee,Grocery,198
+2026-06-25,P006,Coffee,Grocery,182
+2026-06-26,P006,Coffee,Grocery,221
+2026-06-27,P006,Coffee,Grocery,219
+2026-06-28,P006,Coffee,Grocery,211
+2026-06-29,P006,Coffee,Grocery,181
+2026-06-30,P006,Coffee,Grocery,186
+2026-07-01,P006,Coffee,Grocery,189
+2026-07-02,P006,Coffee,Grocery,218
+2026-07-03,P006,Coffee,Grocery,169
+2026-07-04,P006,Coffee,Grocery,235
+2026-07-05,P006,Coffee,Grocery,225
+2026-07-06,P006,Coffee,Grocery,159
+2026-07-07,P006,Coffee,Grocery,198
+2026-07-08,P006,Coffee,Grocery,207
+2026-07-09,P006,Coffee,Grocery,172
+2026-07-10,P006,Coffee,Grocery,187
+2026-07-11,P006,Coffee,Grocery,196
+2026-07-12,P006,Coffee,Grocery,205
+2026-07-13,P006,Coffee,Grocery,207
+2026-07-14,P006,Coffee,Grocery,182
+2026-07-15,P006,Coffee,Grocery,171
+2026-07-16,P006,Coffee,Grocery,195
+2026-07-17,P006,Coffee,Grocery,182
+2026-07-18,P006,Coffee,Grocery,222
+2026-07-19,P006,Coffee,Grocery,243
+2026-07-20,P006,Coffee,Grocery,173
+2026-07-21,P006,Coffee,Grocery,178
+2026-07-22,P006,Coffee,Grocery,197
+2026-07-23,P006,Coffee,Grocery,211
+2026-07-24,P006,Coffee,Grocery,216
+2026-07-25,P006,Coffee,Grocery,224
+2026-07-26,P006,Coffee,Grocery,251
+2026-07-27,P006,Coffee,Grocery,184
+2026-07-28,P006,Coffee,Grocery,228
+2026-07-29,P006,Coffee,Grocery,179
+2026-07-30,P006,Coffee,Grocery,221
+2026-07-31,P006,Coffee,Grocery,188
+2026-08-01,P006,Coffee,Grocery,273
+2026-08-02,P006,Coffee,Grocery,250
+2026-08-03,P006,Coffee,Grocery,183
+2026-08-04,P006,Coffee,Grocery,192
+2026-08-05,P006,Coffee,Grocery,215
+2026-08-06,P006,Coffee,Grocery,220
+2026-08-07,P006,Coffee,Grocery,201
+2026-08-08,P006,Coffee,Grocery,244
+2026-08-09,P006,Coffee,Grocery,257
+2026-08-10,P006,Coffee,Grocery,206
+2026-08-11,P006,Coffee,Grocery,183
+2026-08-12,P006,Coffee,Grocery,191
+2026-08-13,P006,Coffee,Grocery,209
+2026-08-14,P006,Coffee,Grocery,226
+2026-08-15,P006,Coffee,Grocery,275
+2026-08-16,P006,Coffee,Grocery,261
+2026-08-17,P006,Coffee,Grocery,212
+2026-08-18,P006,Coffee,Grocery,220
+2026-08-19,P006,Coffee,Grocery,197
+2026-08-20,P006,Coffee,Grocery,206
+2026-08-21,P006,Coffee,Grocery,195
+2026-08-22,P006,Coffee,Grocery,230
+2026-08-23,P006,Coffee,Grocery,257
+2026-08-24,P006,Coffee,Grocery,213
+2026-08-25,P006,Coffee,Grocery,222
+2026-08-26,P006,Coffee,Grocery,220
+2026-08-27,P006,Coffee,Grocery,215
+2026-08-28,P006,Coffee,Grocery,221
+2026-08-29,P006,Coffee,Grocery,254
+2026-08-30,P006,Coffee,Grocery,262
+2026-08-31,P006,Coffee,Grocery,201
+2026-09-01,P006,Coffee,Grocery,219
+2026-09-02,P006,Coffee,Grocery,225
+2026-09-03,P006,Coffee,Grocery,203
+2026-09-04,P006,Coffee,Grocery,215
+2026-09-05,P006,Coffee,Grocery,247
+2026-09-06,P006,Coffee,Grocery,249
+2026-09-07,P006,Coffee,Grocery,196
+2026-09-08,P006,Coffee,Grocery,237
+2026-09-09,P006,Coffee,Grocery,234
+2026-09-10,P006,Coffee,Grocery,225
+2026-09-11,P006,Coffee,Grocery,249
+2026-09-12,P006,Coffee,Grocery,257
+2026-09-13,P006,Coffee,Grocery,311
+2026-09-14,P006,Coffee,Grocery,213
+2026-09-15,P006,Coffee,Grocery,222
+2026-09-16,P006,Coffee,Grocery,211
+2026-09-17,P006,Coffee,Grocery,224
+2026-09-18,P006,Coffee,Grocery,232
+2026-09-19,P006,Coffee,Grocery,260
+2026-09-20,P006,Coffee,Grocery,292
+2026-09-21,P006,Coffee,Grocery,223
+2026-09-22,P006,Coffee,Grocery,223
+2026-09-23,P006,Coffee,Grocery,204
+2026-09-24,P006,Coffee,Grocery,226
+2026-09-25,P006,Coffee,Grocery,217
+2026-09-26,P006,Coffee,Grocery,253
+2026-09-27,P006,Coffee,Grocery,250
+2026-09-28,P006,Coffee,Grocery,265
+2026-09-29,P006,Coffee,Grocery,215
+2026-09-30,P006,Coffee,Grocery,196
+2026-10-01,P006,Coffee,Grocery,208
+2026-10-02,P006,Coffee,Grocery,219
+2026-10-03,P006,Coffee,Grocery,274
+2026-10-04,P006,Coffee,Grocery,274
+2026-10-05,P006,Coffee,Grocery,232
+2026-10-06,P006,Coffee,Grocery,210
+2026-10-07,P006,Coffee,Grocery,226
+2026-10-08,P006,Coffee,Grocery,206
+2026-10-09,P006,Coffee,Grocery,210
+2026-10-10,P006,Coffee,Grocery,249
+2026-10-11,P006,Coffee,Grocery,245
+2026-10-12,P006,Coffee,Grocery,239
+2026-10-13,P006,Coffee,Grocery,232
+2026-10-14,P006,Coffee,Grocery,237
+2026-10-15,P006,Coffee,Grocery,221
+2026-10-16,P006,Coffee,Grocery,234
+2026-10-17,P006,Coffee,Grocery,235
+2026-10-18,P006,Coffee,Grocery,279
+2026-10-19,P006,Coffee,Grocery,224
+2026-10-20,P006,Coffee,Grocery,231
+2026-10-21,P006,Coffee,Grocery,227
+2026-10-22,P006,Coffee,Grocery,204
+2026-10-23,P006,Coffee,Grocery,195
+2026-10-24,P006,Coffee,Grocery,252
+2026-10-25,P006,Coffee,Grocery,274
+2026-10-26,P006,Coffee,Grocery,232
+2026-10-27,P006,Coffee,Grocery,197
+2026-10-28,P006,Coffee,Grocery,203
+2026-10-29,P006,Coffee,Grocery,208
+2026-10-30,P006,Coffee,Grocery,214
+2026-10-31,P006,Coffee,Grocery,240
+2026-11-01,P006,Coffee,Grocery,239
+2026-11-02,P006,Coffee,Grocery,205
+2026-11-03,P006,Coffee,Grocery,220
+2026-11-04,P006,Coffee,Grocery,199
+2026-11-05,P006,Coffee,Grocery,217
+2026-11-06,P006,Coffee,Grocery,236
+2026-11-07,P006,Coffee,Grocery,240
+2026-11-08,P006,Coffee,Grocery,258
+2026-11-09,P006,Coffee,Grocery,235
+2026-11-10,P006,Coffee,Grocery,211
+2026-11-11,P006,Coffee,Grocery,208
+2026-11-12,P006,Coffee,Grocery,237
+2026-11-13,P006,Coffee,Grocery,212
+2026-11-14,P006,Coffee,Grocery,279
+2026-11-15,P006,Coffee,Grocery,267
+2026-11-16,P006,Coffee,Grocery,210
+2026-11-17,P006,Coffee,Grocery,224
+2026-11-18,P006,Coffee,Grocery,221
+2026-11-19,P006,Coffee,Grocery,233
+2026-11-20,P006,Coffee,Grocery,206
+2026-11-21,P006,Coffee,Grocery,259
+2026-11-22,P006,Coffee,Grocery,257
+2026-11-23,P006,Coffee,Grocery,226
+2026-11-24,P006,Coffee,Grocery,197
+2026-11-25,P006,Coffee,Grocery,231
+2026-11-26,P006,Coffee,Grocery,221
+2026-11-27,P006,Coffee,Grocery,191
+2026-11-28,P006,Coffee,Grocery,276
+2026-11-29,P006,Coffee,Grocery,292
+2026-11-30,P006,Coffee,Grocery,229
+2026-12-01,P006,Coffee,Grocery,236
+2026-12-02,P006,Coffee,Grocery,213
+2026-12-03,P006,Coffee,Grocery,183
+2026-12-04,P006,Coffee,Grocery,180
+2026-12-05,P006,Coffee,Grocery,257
+2026-12-06,P006,Coffee,Grocery,242
+2026-12-07,P006,Coffee,Grocery,194
+2026-12-08,P006,Coffee,Grocery,208
+2026-12-09,P006,Coffee,Grocery,219
+2026-12-10,P006,Coffee,Grocery,184
+2026-12-11,P006,Coffee,Grocery,201
+2026-12-12,P006,Coffee,Grocery,275
+2026-12-13,P006,Coffee,Grocery,231
+2026-12-14,P006,Coffee,Grocery,222
+2026-12-15,P006,Coffee,Grocery,199
+2026-12-16,P006,Coffee,Grocery,215
+2026-12-17,P006,Coffee,Grocery,224
+2026-12-18,P006,Coffee,Grocery,218
+2026-12-19,P006,Coffee,Grocery,261
+2026-12-20,P006,Coffee,Grocery,226
+2025-06-29,P007,Rice,Grocery,240
+2025-06-30,P007,Rice,Grocery,162
+2025-07-01,P007,Rice,Grocery,187
+2025-07-02,P007,Rice,Grocery,187
+2025-07-03,P007,Rice,Grocery,193
+2025-07-04,P007,Rice,Grocery,190
+2025-07-05,P007,Rice,Grocery,202
+2025-07-06,P007,Rice,Grocery,192
+2025-07-07,P007,Rice,Grocery,204
+2025-07-08,P007,Rice,Grocery,190
+2025-07-09,P007,Rice,Grocery,211
+2025-07-10,P007,Rice,Grocery,186
+2025-07-11,P007,Rice,Grocery,157
+2025-07-12,P007,Rice,Grocery,246
+2025-07-13,P007,Rice,Grocery,218
+2025-07-14,P007,Rice,Grocery,197
+2025-07-15,P007,Rice,Grocery,176
+2025-07-16,P007,Rice,Grocery,226
+2025-07-17,P007,Rice,Grocery,172
+2025-07-18,P007,Rice,Grocery,184
+2025-07-19,P007,Rice,Grocery,233
+2025-07-20,P007,Rice,Grocery,208
+2025-07-21,P007,Rice,Grocery,200
+2025-07-22,P007,Rice,Grocery,229
+2025-07-23,P007,Rice,Grocery,184
+2025-07-24,P007,Rice,Grocery,204
+2025-07-25,P007,Rice,Grocery,136
+2025-07-26,P007,Rice,Grocery,235
+2025-07-27,P007,Rice,Grocery,229
+2025-07-28,P007,Rice,Grocery,180
+2025-07-29,P007,Rice,Grocery,221
+2025-07-30,P007,Rice,Grocery,191
+2025-07-31,P007,Rice,Grocery,195
+2025-08-01,P007,Rice,Grocery,192
+2025-08-02,P007,Rice,Grocery,199
+2025-08-03,P007,Rice,Grocery,216
+2025-08-04,P007,Rice,Grocery,222
+2025-08-05,P007,Rice,Grocery,156
+2025-08-06,P007,Rice,Grocery,186
+2025-08-07,P007,Rice,Grocery,194
+2025-08-08,P007,Rice,Grocery,241
+2025-08-09,P007,Rice,Grocery,261
+2025-08-10,P007,Rice,Grocery,233
+2025-08-11,P007,Rice,Grocery,233
+2025-08-12,P007,Rice,Grocery,190
+2025-08-13,P007,Rice,Grocery,228
+2025-08-14,P007,Rice,Grocery,177
+2025-08-15,P007,Rice,Grocery,230
+2025-08-16,P007,Rice,Grocery,240
+2025-08-17,P007,Rice,Grocery,227
+2025-08-18,P007,Rice,Grocery,204
+2025-08-19,P007,Rice,Grocery,215
+2025-08-20,P007,Rice,Grocery,199
+2025-08-21,P007,Rice,Grocery,222
+2025-08-22,P007,Rice,Grocery,198
+2025-08-23,P007,Rice,Grocery,266
+2025-08-24,P007,Rice,Grocery,263
+2025-08-25,P007,Rice,Grocery,210
+2025-08-26,P007,Rice,Grocery,203
+2025-08-27,P007,Rice,Grocery,216
+2025-08-28,P007,Rice,Grocery,225
+2025-08-29,P007,Rice,Grocery,258
+2025-08-30,P007,Rice,Grocery,277
+2025-08-31,P007,Rice,Grocery,278
+2025-09-01,P007,Rice,Grocery,281
+2025-09-02,P007,Rice,Grocery,226
+2025-09-03,P007,Rice,Grocery,226
+2025-09-04,P007,Rice,Grocery,231
+2025-09-05,P007,Rice,Grocery,194
+2025-09-06,P007,Rice,Grocery,250
+2025-09-07,P007,Rice,Grocery,249
+2025-09-08,P007,Rice,Grocery,231
+2025-09-09,P007,Rice,Grocery,214
+2025-09-10,P007,Rice,Grocery,221
+2025-09-11,P007,Rice,Grocery,241
+2025-09-12,P007,Rice,Grocery,237
+2025-09-13,P007,Rice,Grocery,259
+2025-09-14,P007,Rice,Grocery,248
+2025-09-15,P007,Rice,Grocery,244
+2025-09-16,P007,Rice,Grocery,236
+2025-09-17,P007,Rice,Grocery,185
+2025-09-18,P007,Rice,Grocery,213
+2025-09-19,P007,Rice,Grocery,224
+2025-09-20,P007,Rice,Grocery,281
+2025-09-21,P007,Rice,Grocery,284
+2025-09-22,P007,Rice,Grocery,227
+2025-09-23,P007,Rice,Grocery,234
+2025-09-24,P007,Rice,Grocery,223
+2025-09-25,P007,Rice,Grocery,207
+2025-09-26,P007,Rice,Grocery,216
+2025-09-27,P007,Rice,Grocery,267
+2025-09-28,P007,Rice,Grocery,266
+2025-09-29,P007,Rice,Grocery,182
+2025-09-30,P007,Rice,Grocery,214
+2025-10-01,P007,Rice,Grocery,224
+2025-10-02,P007,Rice,Grocery,217
+2025-10-03,P007,Rice,Grocery,217
+2025-10-04,P007,Rice,Grocery,278
+2025-10-05,P007,Rice,Grocery,244
+2025-10-06,P007,Rice,Grocery,188
+2025-10-07,P007,Rice,Grocery,216
+2025-10-08,P007,Rice,Grocery,240
+2025-10-09,P007,Rice,Grocery,260
+2025-10-10,P007,Rice,Grocery,240
+2025-10-11,P007,Rice,Grocery,237
+2025-10-12,P007,Rice,Grocery,263
+2025-10-13,P007,Rice,Grocery,229
+2025-10-14,P007,Rice,Grocery,227
+2025-10-15,P007,Rice,Grocery,235
+2025-10-16,P007,Rice,Grocery,204
+2025-10-17,P007,Rice,Grocery,225
+2025-10-18,P007,Rice,Grocery,278
+2025-10-19,P007,Rice,Grocery,286
+2025-10-20,P007,Rice,Grocery,206
+2025-10-21,P007,Rice,Grocery,216
+2025-10-22,P007,Rice,Grocery,165
+2025-10-23,P007,Rice,Grocery,210
+2025-10-24,P007,Rice,Grocery,212
+2025-10-25,P007,Rice,Grocery,246
+2025-10-26,P007,Rice,Grocery,272
+2025-10-27,P007,Rice,Grocery,222
+2025-10-28,P007,Rice,Grocery,174
+2025-10-29,P007,Rice,Grocery,228
+2025-10-30,P007,Rice,Grocery,203
+2025-10-31,P007,Rice,Grocery,233
+2025-11-01,P007,Rice,Grocery,240
+2025-11-02,P007,Rice,Grocery,268
+2025-11-03,P007,Rice,Grocery,216
+2025-11-04,P007,Rice,Grocery,229
+2025-11-05,P007,Rice,Grocery,225
+2025-11-06,P007,Rice,Grocery,217
+2025-11-07,P007,Rice,Grocery,189
+2025-11-08,P007,Rice,Grocery,234
+2025-11-09,P007,Rice,Grocery,253
+2025-11-10,P007,Rice,Grocery,221
+2025-11-11,P007,Rice,Grocery,208
+2025-11-12,P007,Rice,Grocery,235
+2025-11-13,P007,Rice,Grocery,215
+2025-11-14,P007,Rice,Grocery,200
+2025-11-15,P007,Rice,Grocery,259
+2025-11-16,P007,Rice,Grocery,269
+2025-11-17,P007,Rice,Grocery,227
+2025-11-18,P007,Rice,Grocery,260
+2025-11-19,P007,Rice,Grocery,205
+2025-11-20,P007,Rice,Grocery,218
+2025-11-21,P007,Rice,Grocery,228
+2025-11-22,P007,Rice,Grocery,262
+2025-11-23,P007,Rice,Grocery,251
+2025-11-24,P007,Rice,Grocery,185
+2025-11-25,P007,Rice,Grocery,207
+2025-11-26,P007,Rice,Grocery,194
+2025-11-27,P007,Rice,Grocery,180
+2025-11-28,P007,Rice,Grocery,200
+2025-11-29,P007,Rice,Grocery,238
+2025-11-30,P007,Rice,Grocery,272
+2025-12-01,P007,Rice,Grocery,229
+2025-12-02,P007,Rice,Grocery,196
+2025-12-03,P007,Rice,Grocery,210
+2025-12-04,P007,Rice,Grocery,175
+2025-12-05,P007,Rice,Grocery,204
+2025-12-06,P007,Rice,Grocery,266
+2025-12-07,P007,Rice,Grocery,275
+2025-12-08,P007,Rice,Grocery,198
+2025-12-09,P007,Rice,Grocery,236
+2025-12-10,P007,Rice,Grocery,180
+2025-12-11,P007,Rice,Grocery,186
+2025-12-12,P007,Rice,Grocery,228
+2025-12-13,P007,Rice,Grocery,291
+2025-12-14,P007,Rice,Grocery,265
+2025-12-15,P007,Rice,Grocery,211
+2025-12-16,P007,Rice,Grocery,164
+2025-12-17,P007,Rice,Grocery,167
+2025-12-18,P007,Rice,Grocery,213
+2025-12-19,P007,Rice,Grocery,202
+2025-12-20,P007,Rice,Grocery,228
+2025-12-21,P007,Rice,Grocery,252
+2025-12-22,P007,Rice,Grocery,211
+2025-12-23,P007,Rice,Grocery,229
+2025-12-24,P007,Rice,Grocery,211
+2025-12-25,P007,Rice,Grocery,234
+2025-12-26,P007,Rice,Grocery,207
+2025-12-27,P007,Rice,Grocery,246
+2025-12-28,P007,Rice,Grocery,271
+2025-12-29,P007,Rice,Grocery,185
+2025-12-30,P007,Rice,Grocery,266
+2025-12-31,P007,Rice,Grocery,213
+2026-01-01,P007,Rice,Grocery,213
+2026-01-02,P007,Rice,Grocery,216
+2026-01-03,P007,Rice,Grocery,286
+2026-01-04,P007,Rice,Grocery,262
+2026-01-05,P007,Rice,Grocery,169
+2026-01-06,P007,Rice,Grocery,233
+2026-01-07,P007,Rice,Grocery,195
+2026-01-08,P007,Rice,Grocery,205
+2026-01-09,P007,Rice,Grocery,174
+2026-01-10,P007,Rice,Grocery,253
+2026-01-11,P007,Rice,Grocery,227
+2026-01-12,P007,Rice,Grocery,203
+2026-01-13,P007,Rice,Grocery,194
+2026-01-14,P007,Rice,Grocery,241
+2026-01-15,P007,Rice,Grocery,242
+2026-01-16,P007,Rice,Grocery,200
+2026-01-17,P007,Rice,Grocery,240
+2026-01-18,P007,Rice,Grocery,230
+2026-01-19,P007,Rice,Grocery,222
+2026-01-20,P007,Rice,Grocery,191
+2026-01-21,P007,Rice,Grocery,188
+2026-01-22,P007,Rice,Grocery,218
+2026-01-23,P007,Rice,Grocery,185
+2026-01-24,P007,Rice,Grocery,235
+2026-01-25,P007,Rice,Grocery,201
+2026-01-26,P007,Rice,Grocery,211
+2026-01-27,P007,Rice,Grocery,237
+2026-01-28,P007,Rice,Grocery,210
+2026-01-29,P007,Rice,Grocery,226
+2026-01-30,P007,Rice,Grocery,176
+2026-01-31,P007,Rice,Grocery,238
+2026-02-01,P007,Rice,Grocery,212
+2026-02-02,P007,Rice,Grocery,188
+2026-02-03,P007,Rice,Grocery,210
+2026-02-04,P007,Rice,Grocery,195
+2026-02-05,P007,Rice,Grocery,162
+2026-02-06,P007,Rice,Grocery,164
+2026-02-07,P007,Rice,Grocery,200
+2026-02-08,P007,Rice,Grocery,240
+2026-02-09,P007,Rice,Grocery,236
+2026-02-10,P007,Rice,Grocery,220
+2026-02-11,P007,Rice,Grocery,150
+2026-02-12,P007,Rice,Grocery,221
+2026-02-13,P007,Rice,Grocery,210
+2026-02-14,P007,Rice,Grocery,194
+2026-02-15,P007,Rice,Grocery,221
+2026-02-16,P007,Rice,Grocery,213
+2026-02-17,P007,Rice,Grocery,201
+2026-02-18,P007,Rice,Grocery,161
+2026-02-19,P007,Rice,Grocery,202
+2026-02-20,P007,Rice,Grocery,142
+2026-02-21,P007,Rice,Grocery,221
+2026-02-22,P007,Rice,Grocery,250
+2026-02-23,P007,Rice,Grocery,188
+2026-02-24,P007,Rice,Grocery,177
+2026-02-25,P007,Rice,Grocery,207
+2026-02-26,P007,Rice,Grocery,208
+2026-02-27,P007,Rice,Grocery,215
+2026-02-28,P007,Rice,Grocery,243
+2026-03-01,P007,Rice,Grocery,248
+2026-03-02,P007,Rice,Grocery,203
+2026-03-03,P007,Rice,Grocery,192
+2026-03-04,P007,Rice,Grocery,188
+2026-03-05,P007,Rice,Grocery,181
+2026-03-06,P007,Rice,Grocery,160
+2026-03-07,P007,Rice,Grocery,203
+2026-03-08,P007,Rice,Grocery,217
+2026-03-09,P007,Rice,Grocery,191
+2026-03-10,P007,Rice,Grocery,217
+2026-03-11,P007,Rice,Grocery,185
+2026-03-12,P007,Rice,Grocery,208
+2026-03-13,P007,Rice,Grocery,209
+2026-03-14,P007,Rice,Grocery,218
+2026-03-15,P007,Rice,Grocery,236
+2026-03-16,P007,Rice,Grocery,180
+2026-03-17,P007,Rice,Grocery,214
+2026-03-18,P007,Rice,Grocery,199
+2026-03-19,P007,Rice,Grocery,160
+2026-03-20,P007,Rice,Grocery,189
+2026-03-21,P007,Rice,Grocery,259
+2026-03-22,P007,Rice,Grocery,219
+2026-03-23,P007,Rice,Grocery,196
+2026-03-24,P007,Rice,Grocery,198
+2026-03-25,P007,Rice,Grocery,164
+2026-03-26,P007,Rice,Grocery,197
+2026-03-27,P007,Rice,Grocery,156
+2026-03-28,P007,Rice,Grocery,210
+2026-03-29,P007,Rice,Grocery,247
+2026-03-30,P007,Rice,Grocery,194
+2026-03-31,P007,Rice,Grocery,180
+2026-04-01,P007,Rice,Grocery,196
+2026-04-02,P007,Rice,Grocery,186
+2026-04-03,P007,Rice,Grocery,187
+2026-04-04,P007,Rice,Grocery,239
+2026-04-05,P007,Rice,Grocery,209
+2026-04-06,P007,Rice,Grocery,189
+2026-04-07,P007,Rice,Grocery,181
+2026-04-08,P007,Rice,Grocery,154
+2026-04-09,P007,Rice,Grocery,168
+2026-04-10,P007,Rice,Grocery,222
+2026-04-11,P007,Rice,Grocery,235
+2026-04-12,P007,Rice,Grocery,198
+2026-04-13,P007,Rice,Grocery,156
+2026-04-14,P007,Rice,Grocery,187
+2026-04-15,P007,Rice,Grocery,224
+2026-04-16,P007,Rice,Grocery,186
+2026-04-17,P007,Rice,Grocery,219
+2026-04-18,P007,Rice,Grocery,236
+2026-04-19,P007,Rice,Grocery,239
+2026-04-20,P007,Rice,Grocery,162
+2026-04-21,P007,Rice,Grocery,212
+2026-04-22,P007,Rice,Grocery,185
+2026-04-23,P007,Rice,Grocery,211
+2026-04-24,P007,Rice,Grocery,175
+2026-04-25,P007,Rice,Grocery,236
+2026-04-26,P007,Rice,Grocery,240
+2026-04-27,P007,Rice,Grocery,191
+2026-04-28,P007,Rice,Grocery,203
+2026-04-29,P007,Rice,Grocery,189
+2026-04-30,P007,Rice,Grocery,181
+2026-05-01,P007,Rice,Grocery,230
+2026-05-02,P007,Rice,Grocery,258
+2026-05-03,P007,Rice,Grocery,219
+2026-05-04,P007,Rice,Grocery,209
+2026-05-05,P007,Rice,Grocery,181
+2026-05-06,P007,Rice,Grocery,172
+2026-05-07,P007,Rice,Grocery,221
+2026-05-08,P007,Rice,Grocery,162
+2026-05-09,P007,Rice,Grocery,259
+2026-05-10,P007,Rice,Grocery,234
+2026-05-11,P007,Rice,Grocery,196
+2026-05-12,P007,Rice,Grocery,210
+2026-05-13,P007,Rice,Grocery,214
+2026-05-14,P007,Rice,Grocery,184
+2026-05-15,P007,Rice,Grocery,218
+2026-05-16,P007,Rice,Grocery,246
+2026-05-17,P007,Rice,Grocery,217
+2026-05-18,P007,Rice,Grocery,200
+2026-05-19,P007,Rice,Grocery,234
+2026-05-20,P007,Rice,Grocery,241
+2026-05-21,P007,Rice,Grocery,221
+2026-05-22,P007,Rice,Grocery,181
+2026-05-23,P007,Rice,Grocery,259
+2026-05-24,P007,Rice,Grocery,267
+2026-05-25,P007,Rice,Grocery,224
+2026-05-26,P007,Rice,Grocery,226
+2026-05-27,P007,Rice,Grocery,217
+2026-05-28,P007,Rice,Grocery,208
+2026-05-29,P007,Rice,Grocery,198
+2026-05-30,P007,Rice,Grocery,213
+2026-05-31,P007,Rice,Grocery,262
+2026-06-01,P007,Rice,Grocery,217
+2026-06-02,P007,Rice,Grocery,225
+2026-06-03,P007,Rice,Grocery,185
+2026-06-04,P007,Rice,Grocery,229
+2026-06-05,P007,Rice,Grocery,260
+2026-06-06,P007,Rice,Grocery,261
+2026-06-07,P007,Rice,Grocery,259
+2026-06-08,P007,Rice,Grocery,224
+2026-06-09,P007,Rice,Grocery,262
+2026-06-10,P007,Rice,Grocery,197
+2026-06-11,P007,Rice,Grocery,224
+2026-06-12,P007,Rice,Grocery,203
+2026-06-13,P007,Rice,Grocery,253
+2026-06-14,P007,Rice,Grocery,265
+2026-06-15,P007,Rice,Grocery,251
+2026-06-16,P007,Rice,Grocery,262
+2026-06-17,P007,Rice,Grocery,233
+2026-06-18,P007,Rice,Grocery,216
+2026-06-19,P007,Rice,Grocery,279
+2026-06-20,P007,Rice,Grocery,262
+2026-06-21,P007,Rice,Grocery,260
+2026-06-22,P007,Rice,Grocery,189
+2026-06-23,P007,Rice,Grocery,258
+2026-06-24,P007,Rice,Grocery,250
+2026-06-25,P007,Rice,Grocery,282
+2026-06-26,P007,Rice,Grocery,200
+2026-06-27,P007,Rice,Grocery,309
+2026-06-28,P007,Rice,Grocery,280
+2026-06-29,P007,Rice,Grocery,250
+2026-06-30,P007,Rice,Grocery,198
+2026-07-01,P007,Rice,Grocery,266
+2026-07-02,P007,Rice,Grocery,252
+2026-07-03,P007,Rice,Grocery,235
+2026-07-04,P007,Rice,Grocery,297
+2026-07-05,P007,Rice,Grocery,268
+2026-07-06,P007,Rice,Grocery,225
+2026-07-07,P007,Rice,Grocery,229
+2026-07-08,P007,Rice,Grocery,199
+2026-07-09,P007,Rice,Grocery,259
+2026-07-10,P007,Rice,Grocery,266
+2026-07-11,P007,Rice,Grocery,275
+2026-07-12,P007,Rice,Grocery,298
+2026-07-13,P007,Rice,Grocery,237
+2026-07-14,P007,Rice,Grocery,251
+2026-07-15,P007,Rice,Grocery,231
+2026-07-16,P007,Rice,Grocery,226
+2026-07-17,P007,Rice,Grocery,269
+2026-07-18,P007,Rice,Grocery,295
+2026-07-19,P007,Rice,Grocery,341
+2026-07-20,P007,Rice,Grocery,249
+2026-07-21,P007,Rice,Grocery,229
+2026-07-22,P007,Rice,Grocery,276
+2026-07-23,P007,Rice,Grocery,264
+2026-07-24,P007,Rice,Grocery,267
+2026-07-25,P007,Rice,Grocery,328
+2026-07-26,P007,Rice,Grocery,289
+2026-07-27,P007,Rice,Grocery,250
+2026-07-28,P007,Rice,Grocery,250
+2026-07-29,P007,Rice,Grocery,227
+2026-07-30,P007,Rice,Grocery,249
+2026-07-31,P007,Rice,Grocery,285
+2026-08-01,P007,Rice,Grocery,313
+2026-08-02,P007,Rice,Grocery,279
+2026-08-03,P007,Rice,Grocery,224
+2026-08-04,P007,Rice,Grocery,294
+2026-08-05,P007,Rice,Grocery,257
+2026-08-06,P007,Rice,Grocery,246
+2026-08-07,P007,Rice,Grocery,254
+2026-08-08,P007,Rice,Grocery,281
+2026-08-09,P007,Rice,Grocery,345
+2026-08-10,P007,Rice,Grocery,254
+2026-08-11,P007,Rice,Grocery,292
+2026-08-12,P007,Rice,Grocery,265
+2026-08-13,P007,Rice,Grocery,295
+2026-08-14,P007,Rice,Grocery,270
+2026-08-15,P007,Rice,Grocery,337
+2026-08-16,P007,Rice,Grocery,335
+2026-08-17,P007,Rice,Grocery,280
+2026-08-18,P007,Rice,Grocery,275
+2026-08-19,P007,Rice,Grocery,263
+2026-08-20,P007,Rice,Grocery,310
+2026-08-21,P007,Rice,Grocery,249
+2026-08-22,P007,Rice,Grocery,323
+2026-08-23,P007,Rice,Grocery,324
+2026-08-24,P007,Rice,Grocery,279
+2026-08-25,P007,Rice,Grocery,262
+2026-08-26,P007,Rice,Grocery,278
+2026-08-27,P007,Rice,Grocery,268
+2026-08-28,P007,Rice,Grocery,238
+2026-08-29,P007,Rice,Grocery,328
+2026-08-30,P007,Rice,Grocery,304
+2026-08-31,P007,Rice,Grocery,236
+2026-09-01,P007,Rice,Grocery,277
+2026-09-02,P007,Rice,Grocery,285
+2026-09-03,P007,Rice,Grocery,286
+2026-09-04,P007,Rice,Grocery,288
+2026-09-05,P007,Rice,Grocery,289
+2026-09-06,P007,Rice,Grocery,302
+2026-09-07,P007,Rice,Grocery,319
+2026-09-08,P007,Rice,Grocery,254
+2026-09-09,P007,Rice,Grocery,291
+2026-09-10,P007,Rice,Grocery,263
+2026-09-11,P007,Rice,Grocery,280
+2026-09-12,P007,Rice,Grocery,320
+2026-09-13,P007,Rice,Grocery,347
+2026-09-14,P007,Rice,Grocery,282
+2026-09-15,P007,Rice,Grocery,270
+2026-09-16,P007,Rice,Grocery,257
+2026-09-17,P007,Rice,Grocery,286
+2026-09-18,P007,Rice,Grocery,254
+2026-09-19,P007,Rice,Grocery,346
+2026-09-20,P007,Rice,Grocery,394
+2026-09-21,P007,Rice,Grocery,310
+2026-09-22,P007,Rice,Grocery,297
+2026-09-23,P007,Rice,Grocery,280
+2026-09-24,P007,Rice,Grocery,240
+2026-09-25,P007,Rice,Grocery,253
+2026-09-26,P007,Rice,Grocery,366
+2026-09-27,P007,Rice,Grocery,322
+2026-09-28,P007,Rice,Grocery,267
+2026-09-29,P007,Rice,Grocery,279
+2026-09-30,P007,Rice,Grocery,260
+2026-10-01,P007,Rice,Grocery,256
+2026-10-02,P007,Rice,Grocery,282
+2026-10-03,P007,Rice,Grocery,321
+2026-10-04,P007,Rice,Grocery,324
+2026-10-05,P007,Rice,Grocery,267
+2026-10-06,P007,Rice,Grocery,295
+2026-10-07,P007,Rice,Grocery,279
+2026-10-08,P007,Rice,Grocery,280
+2026-10-09,P007,Rice,Grocery,297
+2026-10-10,P007,Rice,Grocery,337
+2026-10-11,P007,Rice,Grocery,335
+2026-10-12,P007,Rice,Grocery,294
+2026-10-13,P007,Rice,Grocery,298
+2026-10-14,P007,Rice,Grocery,281
+2026-10-15,P007,Rice,Grocery,286
+2026-10-16,P007,Rice,Grocery,267
+2026-10-17,P007,Rice,Grocery,322
+2026-10-18,P007,Rice,Grocery,357
+2026-10-19,P007,Rice,Grocery,293
+2026-10-20,P007,Rice,Grocery,293
+2026-10-21,P007,Rice,Grocery,290
+2026-10-22,P007,Rice,Grocery,284
+2026-10-23,P007,Rice,Grocery,298
+2026-10-24,P007,Rice,Grocery,360
+2026-10-25,P007,Rice,Grocery,359
+2026-10-26,P007,Rice,Grocery,281
+2026-10-27,P007,Rice,Grocery,313
+2026-10-28,P007,Rice,Grocery,288
+2026-10-29,P007,Rice,Grocery,296
+2026-10-30,P007,Rice,Grocery,288
+2026-10-31,P007,Rice,Grocery,344
+2026-11-01,P007,Rice,Grocery,322
+2026-11-02,P007,Rice,Grocery,297
+2026-11-03,P007,Rice,Grocery,343
+2026-11-04,P007,Rice,Grocery,273
+2026-11-05,P007,Rice,Grocery,283
+2026-11-06,P007,Rice,Grocery,271
+2026-11-07,P007,Rice,Grocery,326
+2026-11-08,P007,Rice,Grocery,370
+2026-11-09,P007,Rice,Grocery,266
+2026-11-10,P007,Rice,Grocery,270
+2026-11-11,P007,Rice,Grocery,245
+2026-11-12,P007,Rice,Grocery,263
+2026-11-13,P007,Rice,Grocery,242
+2026-11-14,P007,Rice,Grocery,348
+2026-11-15,P007,Rice,Grocery,395
+2026-11-16,P007,Rice,Grocery,270
+2026-11-17,P007,Rice,Grocery,242
+2026-11-18,P007,Rice,Grocery,297
+2026-11-19,P007,Rice,Grocery,261
+2026-11-20,P007,Rice,Grocery,305
+2026-11-21,P007,Rice,Grocery,325
+2026-11-22,P007,Rice,Grocery,317
+2026-11-23,P007,Rice,Grocery,272
+2026-11-24,P007,Rice,Grocery,292
+2026-11-25,P007,Rice,Grocery,270
+2026-11-26,P007,Rice,Grocery,264
+2026-11-27,P007,Rice,Grocery,270
+2026-11-28,P007,Rice,Grocery,301
+2026-11-29,P007,Rice,Grocery,336
+2026-11-30,P007,Rice,Grocery,234
+2026-12-01,P007,Rice,Grocery,263
+2026-12-02,P007,Rice,Grocery,288
+2026-12-03,P007,Rice,Grocery,278
+2026-12-04,P007,Rice,Grocery,284
+2026-12-05,P007,Rice,Grocery,323
+2026-12-06,P007,Rice,Grocery,349
+2026-12-07,P007,Rice,Grocery,290
+2026-12-08,P007,Rice,Grocery,279
+2026-12-09,P007,Rice,Grocery,289
+2026-12-10,P007,Rice,Grocery,284
+2026-12-11,P007,Rice,Grocery,258
+2026-12-12,P007,Rice,Grocery,292
+2026-12-13,P007,Rice,Grocery,329
+2026-12-14,P007,Rice,Grocery,278
+2026-12-15,P007,Rice,Grocery,289
+2026-12-16,P007,Rice,Grocery,245
+2026-12-17,P007,Rice,Grocery,245
+2026-12-18,P007,Rice,Grocery,274
+2026-12-19,P007,Rice,Grocery,315
+2026-12-20,P007,Rice,Grocery,275
+2025-06-29,P008,Office Chair,Furniture,22
+2025-06-30,P008,Office Chair,Furniture,14
+2025-07-01,P008,Office Chair,Furniture,16
+2025-07-02,P008,Office Chair,Furniture,21
+2025-07-03,P008,Office Chair,Furniture,22
+2025-07-04,P008,Office Chair,Furniture,16
+2025-07-05,P008,Office Chair,Furniture,21
+2025-07-06,P008,Office Chair,Furniture,22
+2025-07-07,P008,Office Chair,Furniture,22
+2025-07-08,P008,Office Chair,Furniture,17
+2025-07-09,P008,Office Chair,Furniture,18
+2025-07-10,P008,Office Chair,Furniture,22
+2025-07-11,P008,Office Chair,Furniture,18
+2025-07-12,P008,Office Chair,Furniture,24
+2025-07-13,P008,Office Chair,Furniture,19
+2025-07-14,P008,Office Chair,Furniture,19
+2025-07-15,P008,Office Chair,Furniture,15
+2025-07-16,P008,Office Chair,Furniture,17
+2025-07-17,P008,Office Chair,Furniture,21
+2025-07-18,P008,Office Chair,Furniture,19
+2025-07-19,P008,Office Chair,Furniture,22
+2025-07-20,P008,Office Chair,Furniture,22
+2025-07-21,P008,Office Chair,Furniture,19
+2025-07-22,P008,Office Chair,Furniture,20
+2025-07-23,P008,Office Chair,Furniture,22
+2025-07-24,P008,Office Chair,Furniture,14
+2025-07-25,P008,Office Chair,Furniture,18
+2025-07-26,P008,Office Chair,Furniture,24
+2025-07-27,P008,Office Chair,Furniture,23
+2025-07-28,P008,Office Chair,Furniture,21
+2025-07-29,P008,Office Chair,Furniture,20
+2025-07-30,P008,Office Chair,Furniture,19
+2025-07-31,P008,Office Chair,Furniture,19
+2025-08-01,P008,Office Chair,Furniture,19
+2025-08-02,P008,Office Chair,Furniture,27
+2025-08-03,P008,Office Chair,Furniture,23
+2025-08-04,P008,Office Chair,Furniture,20
+2025-08-05,P008,Office Chair,Furniture,21
+2025-08-06,P008,Office Chair,Furniture,24
+2025-08-07,P008,Office Chair,Furniture,20
+2025-08-08,P008,Office Chair,Furniture,22
+2025-08-09,P008,Office Chair,Furniture,27
+2025-08-10,P008,Office Chair,Furniture,24
+2025-08-11,P008,Office Chair,Furniture,20
+2025-08-12,P008,Office Chair,Furniture,20
+2025-08-13,P008,Office Chair,Furniture,20
+2025-08-14,P008,Office Chair,Furniture,22
+2025-08-15,P008,Office Chair,Furniture,21
+2025-08-16,P008,Office Chair,Furniture,25
+2025-08-17,P008,Office Chair,Furniture,23
+2025-08-18,P008,Office Chair,Furniture,19
+2025-08-19,P008,Office Chair,Furniture,26
+2025-08-20,P008,Office Chair,Furniture,21
+2025-08-21,P008,Office Chair,Furniture,19
+2025-08-22,P008,Office Chair,Furniture,24
+2025-08-23,P008,Office Chair,Furniture,26
+2025-08-24,P008,Office Chair,Furniture,27
+2025-08-25,P008,Office Chair,Furniture,21
+2025-08-26,P008,Office Chair,Furniture,21
+2025-08-27,P008,Office Chair,Furniture,21
+2025-08-28,P008,Office Chair,Furniture,18
+2025-08-29,P008,Office Chair,Furniture,21
+2025-08-30,P008,Office Chair,Furniture,26
+2025-08-31,P008,Office Chair,Furniture,30
+2025-09-01,P008,Office Chair,Furniture,22
+2025-09-02,P008,Office Chair,Furniture,16
+2025-09-03,P008,Office Chair,Furniture,21
+2025-09-04,P008,Office Chair,Furniture,27
+2025-09-05,P008,Office Chair,Furniture,23
+2025-09-06,P008,Office Chair,Furniture,24
+2025-09-07,P008,Office Chair,Furniture,27
+2025-09-08,P008,Office Chair,Furniture,20
+2025-09-09,P008,Office Chair,Furniture,19
+2025-09-10,P008,Office Chair,Furniture,21
+2025-09-11,P008,Office Chair,Furniture,22
+2025-09-12,P008,Office Chair,Furniture,18
+2025-09-13,P008,Office Chair,Furniture,24
+2025-09-14,P008,Office Chair,Furniture,26
+2025-09-15,P008,Office Chair,Furniture,21
+2025-09-16,P008,Office Chair,Furniture,23
+2025-09-17,P008,Office Chair,Furniture,19
+2025-09-18,P008,Office Chair,Furniture,24
+2025-09-19,P008,Office Chair,Furniture,19
+2025-09-20,P008,Office Chair,Furniture,30
+2025-09-21,P008,Office Chair,Furniture,23
+2025-09-22,P008,Office Chair,Furniture,20
+2025-09-23,P008,Office Chair,Furniture,23
+2025-09-24,P008,Office Chair,Furniture,26
+2025-09-25,P008,Office Chair,Furniture,23
+2025-09-26,P008,Office Chair,Furniture,23
+2025-09-27,P008,Office Chair,Furniture,27
+2025-09-28,P008,Office Chair,Furniture,24
+2025-09-29,P008,Office Chair,Furniture,21
+2025-09-30,P008,Office Chair,Furniture,20
+2025-10-01,P008,Office Chair,Furniture,19
+2025-10-02,P008,Office Chair,Furniture,23
+2025-10-03,P008,Office Chair,Furniture,20
+2025-10-04,P008,Office Chair,Furniture,27
+2025-10-05,P008,Office Chair,Furniture,24
+2025-10-06,P008,Office Chair,Furniture,23
+2025-10-07,P008,Office Chair,Furniture,21
+2025-10-08,P008,Office Chair,Furniture,25
+2025-10-09,P008,Office Chair,Furniture,23
+2025-10-10,P008,Office Chair,Furniture,25
+2025-10-11,P008,Office Chair,Furniture,25
+2025-10-12,P008,Office Chair,Furniture,27
+2025-10-13,P008,Office Chair,Furniture,20
+2025-10-14,P008,Office Chair,Furniture,21
+2025-10-15,P008,Office Chair,Furniture,22
+2025-10-16,P008,Office Chair,Furniture,21
+2025-10-17,P008,Office Chair,Furniture,20
+2025-10-18,P008,Office Chair,Furniture,24
+2025-10-19,P008,Office Chair,Furniture,22
+2025-10-20,P008,Office Chair,Furniture,20
+2025-10-21,P008,Office Chair,Furniture,24
+2025-10-22,P008,Office Chair,Furniture,19
+2025-10-23,P008,Office Chair,Furniture,19
+2025-10-24,P008,Office Chair,Furniture,26
+2025-10-25,P008,Office Chair,Furniture,25
+2025-10-26,P008,Office Chair,Furniture,28
+2025-10-27,P008,Office Chair,Furniture,24
+2025-10-28,P008,Office Chair,Furniture,24
+2025-10-29,P008,Office Chair,Furniture,19
+2025-10-30,P008,Office Chair,Furniture,22
+2025-10-31,P008,Office Chair,Furniture,19
+2025-11-01,P008,Office Chair,Furniture,32
+2025-11-02,P008,Office Chair,Furniture,23
+2025-11-03,P008,Office Chair,Furniture,20
+2025-11-04,P008,Office Chair,Furniture,20
+2025-11-05,P008,Office Chair,Furniture,19
+2025-11-06,P008,Office Chair,Furniture,25
+2025-11-07,P008,Office Chair,Furniture,27
+2025-11-08,P008,Office Chair,Furniture,26
+2025-11-09,P008,Office Chair,Furniture,24
+2025-11-10,P008,Office Chair,Furniture,17
+2025-11-11,P008,Office Chair,Furniture,22
+2025-11-12,P008,Office Chair,Furniture,21
+2025-11-13,P008,Office Chair,Furniture,21
+2025-11-14,P008,Office Chair,Furniture,23
+2025-11-15,P008,Office Chair,Furniture,27
+2025-11-16,P008,Office Chair,Furniture,27
+2025-11-17,P008,Office Chair,Furniture,21
+2025-11-18,P008,Office Chair,Furniture,20
+2025-11-19,P008,Office Chair,Furniture,23
+2025-11-20,P008,Office Chair,Furniture,22
+2025-11-21,P008,Office Chair,Furniture,24
+2025-11-22,P008,Office Chair,Furniture,28
+2025-11-23,P008,Office Chair,Furniture,23
+2025-11-24,P008,Office Chair,Furniture,19
+2025-11-25,P008,Office Chair,Furniture,20
+2025-11-26,P008,Office Chair,Furniture,19
+2025-11-27,P008,Office Chair,Furniture,23
+2025-11-28,P008,Office Chair,Furniture,22
+2025-11-29,P008,Office Chair,Furniture,28
+2025-11-30,P008,Office Chair,Furniture,27
+2025-12-01,P008,Office Chair,Furniture,22
+2025-12-02,P008,Office Chair,Furniture,24
+2025-12-03,P008,Office Chair,Furniture,23
+2025-12-04,P008,Office Chair,Furniture,22
+2025-12-05,P008,Office Chair,Furniture,25
+2025-12-06,P008,Office Chair,Furniture,26
+2025-12-07,P008,Office Chair,Furniture,25
+2025-12-08,P008,Office Chair,Furniture,20
+2025-12-09,P008,Office Chair,Furniture,23
+2025-12-10,P008,Office Chair,Furniture,24
+2025-12-11,P008,Office Chair,Furniture,21
+2025-12-12,P008,Office Chair,Furniture,24
+2025-12-13,P008,Office Chair,Furniture,21
+2025-12-14,P008,Office Chair,Furniture,25
+2025-12-15,P008,Office Chair,Furniture,21
+2025-12-16,P008,Office Chair,Furniture,20
+2025-12-17,P008,Office Chair,Furniture,26
+2025-12-18,P008,Office Chair,Furniture,21
+2025-12-19,P008,Office Chair,Furniture,20
+2025-12-20,P008,Office Chair,Furniture,25
+2025-12-21,P008,Office Chair,Furniture,21
+2025-12-22,P008,Office Chair,Furniture,19
+2025-12-23,P008,Office Chair,Furniture,23
+2025-12-24,P008,Office Chair,Furniture,19
+2025-12-25,P008,Office Chair,Furniture,19
+2025-12-26,P008,Office Chair,Furniture,24
+2025-12-27,P008,Office Chair,Furniture,28
+2025-12-28,P008,Office Chair,Furniture,26
+2025-12-29,P008,Office Chair,Furniture,20
+2025-12-30,P008,Office Chair,Furniture,20
+2025-12-31,P008,Office Chair,Furniture,19
+2026-01-01,P008,Office Chair,Furniture,18
+2026-01-02,P008,Office Chair,Furniture,18
+2026-01-03,P008,Office Chair,Furniture,23
+2026-01-04,P008,Office Chair,Furniture,22
+2026-01-05,P008,Office Chair,Furniture,17
+2026-01-06,P008,Office Chair,Furniture,21
+2026-01-07,P008,Office Chair,Furniture,21
+2026-01-08,P008,Office Chair,Furniture,24
+2026-01-09,P008,Office Chair,Furniture,19
+2026-01-10,P008,Office Chair,Furniture,25
+2026-01-11,P008,Office Chair,Furniture,25
+2026-01-12,P008,Office Chair,Furniture,20
+2026-01-13,P008,Office Chair,Furniture,22
+2026-01-14,P008,Office Chair,Furniture,22
+2026-01-15,P008,Office Chair,Furniture,21
+2026-01-16,P008,Office Chair,Furniture,19
+2026-01-17,P008,Office Chair,Furniture,23
+2026-01-18,P008,Office Chair,Furniture,21
+2026-01-19,P008,Office Chair,Furniture,18
+2026-01-20,P008,Office Chair,Furniture,18
+2026-01-21,P008,Office Chair,Furniture,17
+2026-01-22,P008,Office Chair,Furniture,21
+2026-01-23,P008,Office Chair,Furniture,22
+2026-01-24,P008,Office Chair,Furniture,22
+2026-01-25,P008,Office Chair,Furniture,24
+2026-01-26,P008,Office Chair,Furniture,17
+2026-01-27,P008,Office Chair,Furniture,19
+2026-01-28,P008,Office Chair,Furniture,18
+2026-01-29,P008,Office Chair,Furniture,21
+2026-01-30,P008,Office Chair,Furniture,18
+2026-01-31,P008,Office Chair,Furniture,25
+2026-02-01,P008,Office Chair,Furniture,23
+2026-02-02,P008,Office Chair,Furniture,18
+2026-02-03,P008,Office Chair,Furniture,17
+2026-02-04,P008,Office Chair,Furniture,20
+2026-02-05,P008,Office Chair,Furniture,21
+2026-02-06,P008,Office Chair,Furniture,20
+2026-02-07,P008,Office Chair,Furniture,28
+2026-02-08,P008,Office Chair,Furniture,26
+2026-02-09,P008,Office Chair,Furniture,18
+2026-02-10,P008,Office Chair,Furniture,18
+2026-02-11,P008,Office Chair,Furniture,20
+2026-02-12,P008,Office Chair,Furniture,17
+2026-02-13,P008,Office Chair,Furniture,22
+2026-02-14,P008,Office Chair,Furniture,24
+2026-02-15,P008,Office Chair,Furniture,23
+2026-02-16,P008,Office Chair,Furniture,20
+2026-02-17,P008,Office Chair,Furniture,23
+2026-02-18,P008,Office Chair,Furniture,19
+2026-02-19,P008,Office Chair,Furniture,19
+2026-02-20,P008,Office Chair,Furniture,22
+2026-02-21,P008,Office Chair,Furniture,25
+2026-02-22,P008,Office Chair,Furniture,22
+2026-02-23,P008,Office Chair,Furniture,19
+2026-02-24,P008,Office Chair,Furniture,19
+2026-02-25,P008,Office Chair,Furniture,20
+2026-02-26,P008,Office Chair,Furniture,16
+2026-02-27,P008,Office Chair,Furniture,15
+2026-02-28,P008,Office Chair,Furniture,21
+2026-03-01,P008,Office Chair,Furniture,20
+2026-03-02,P008,Office Chair,Furniture,17
+2026-03-03,P008,Office Chair,Furniture,20
+2026-03-04,P008,Office Chair,Furniture,18
+2026-03-05,P008,Office Chair,Furniture,19
+2026-03-06,P008,Office Chair,Furniture,16
+2026-03-07,P008,Office Chair,Furniture,21
+2026-03-08,P008,Office Chair,Furniture,24
+2026-03-09,P008,Office Chair,Furniture,20
+2026-03-10,P008,Office Chair,Furniture,17
+2026-03-11,P008,Office Chair,Furniture,19
+2026-03-12,P008,Office Chair,Furniture,23
+2026-03-13,P008,Office Chair,Furniture,19
+2026-03-14,P008,Office Chair,Furniture,21
+2026-03-15,P008,Office Chair,Furniture,22
+2026-03-16,P008,Office Chair,Furniture,19
+2026-03-17,P008,Office Chair,Furniture,18
+2026-03-18,P008,Office Chair,Furniture,19
+2026-03-19,P008,Office Chair,Furniture,15
+2026-03-20,P008,Office Chair,Furniture,16
+2026-03-21,P008,Office Chair,Furniture,22
+2026-03-22,P008,Office Chair,Furniture,22
+2026-03-23,P008,Office Chair,Furniture,17
+2026-03-24,P008,Office Chair,Furniture,18
+2026-03-25,P008,Office Chair,Furniture,19
+2026-03-26,P008,Office Chair,Furniture,21
+2026-03-27,P008,Office Chair,Furniture,18
+2026-03-28,P008,Office Chair,Furniture,23
+2026-03-29,P008,Office Chair,Furniture,21
+2026-03-30,P008,Office Chair,Furniture,20
+2026-03-31,P008,Office Chair,Furniture,19
+2026-04-01,P008,Office Chair,Furniture,21
+2026-04-02,P008,Office Chair,Furniture,20
+2026-04-03,P008,Office Chair,Furniture,20
+2026-04-04,P008,Office Chair,Furniture,22
+2026-04-05,P008,Office Chair,Furniture,23
+2026-04-06,P008,Office Chair,Furniture,21
+2026-04-07,P008,Office Chair,Furniture,17
+2026-04-08,P008,Office Chair,Furniture,17
+2026-04-09,P008,Office Chair,Furniture,19
+2026-04-10,P008,Office Chair,Furniture,20
+2026-04-11,P008,Office Chair,Furniture,21
+2026-04-12,P008,Office Chair,Furniture,23
+2026-04-13,P008,Office Chair,Furniture,19
+2026-04-14,P008,Office Chair,Furniture,14
+2026-04-15,P008,Office Chair,Furniture,19
+2026-04-16,P008,Office Chair,Furniture,19
+2026-04-17,P008,Office Chair,Furniture,19
+2026-04-18,P008,Office Chair,Furniture,26
+2026-04-19,P008,Office Chair,Furniture,20
+2026-04-20,P008,Office Chair,Furniture,17
+2026-04-21,P008,Office Chair,Furniture,14
+2026-04-22,P008,Office Chair,Furniture,18
+2026-04-23,P008,Office Chair,Furniture,18
+2026-04-24,P008,Office Chair,Furniture,18
+2026-04-25,P008,Office Chair,Furniture,26
+2026-04-26,P008,Office Chair,Furniture,25
+2026-04-27,P008,Office Chair,Furniture,20
+2026-04-28,P008,Office Chair,Furniture,19
+2026-04-29,P008,Office Chair,Furniture,22
+2026-04-30,P008,Office Chair,Furniture,19
+2026-05-01,P008,Office Chair,Furniture,18
+2026-05-02,P008,Office Chair,Furniture,20
+2026-05-03,P008,Office Chair,Furniture,23
+2026-05-04,P008,Office Chair,Furniture,21
+2026-05-05,P008,Office Chair,Furniture,25
+2026-05-06,P008,Office Chair,Furniture,20
+2026-05-07,P008,Office Chair,Furniture,18
+2026-05-08,P008,Office Chair,Furniture,17
+2026-05-09,P008,Office Chair,Furniture,25
+2026-05-10,P008,Office Chair,Furniture,20
+2026-05-11,P008,Office Chair,Furniture,21
+2026-05-12,P008,Office Chair,Furniture,22
+2026-05-13,P008,Office Chair,Furniture,21
+2026-05-14,P008,Office Chair,Furniture,20
+2026-05-15,P008,Office Chair,Furniture,21
+2026-05-16,P008,Office Chair,Furniture,25
+2026-05-17,P008,Office Chair,Furniture,23
+2026-05-18,P008,Office Chair,Furniture,24
+2026-05-19,P008,Office Chair,Furniture,20
+2026-05-20,P008,Office Chair,Furniture,22
+2026-05-21,P008,Office Chair,Furniture,15
+2026-05-22,P008,Office Chair,Furniture,23
+2026-05-23,P008,Office Chair,Furniture,28
+2026-05-24,P008,Office Chair,Furniture,25
+2026-05-25,P008,Office Chair,Furniture,22
+2026-05-26,P008,Office Chair,Furniture,22
+2026-05-27,P008,Office Chair,Furniture,20
+2026-05-28,P008,Office Chair,Furniture,22
+2026-05-29,P008,Office Chair,Furniture,19
+2026-05-30,P008,Office Chair,Furniture,24
+2026-05-31,P008,Office Chair,Furniture,28
+2026-06-01,P008,Office Chair,Furniture,23
+2026-06-02,P008,Office Chair,Furniture,20
+2026-06-03,P008,Office Chair,Furniture,20
+2026-06-04,P008,Office Chair,Furniture,20
+2026-06-05,P008,Office Chair,Furniture,23
+2026-06-06,P008,Office Chair,Furniture,24
+2026-06-07,P008,Office Chair,Furniture,27
+2026-06-08,P008,Office Chair,Furniture,23
+2026-06-09,P008,Office Chair,Furniture,22
+2026-06-10,P008,Office Chair,Furniture,24
+2026-06-11,P008,Office Chair,Furniture,21
+2026-06-12,P008,Office Chair,Furniture,22
+2026-06-13,P008,Office Chair,Furniture,24
+2026-06-14,P008,Office Chair,Furniture,29
+2026-06-15,P008,Office Chair,Furniture,21
+2026-06-16,P008,Office Chair,Furniture,23
+2026-06-17,P008,Office Chair,Furniture,22
+2026-06-18,P008,Office Chair,Furniture,20
+2026-06-19,P008,Office Chair,Furniture,21
+2026-06-20,P008,Office Chair,Furniture,30
+2026-06-21,P008,Office Chair,Furniture,28
+2026-06-22,P008,Office Chair,Furniture,21
+2026-06-23,P008,Office Chair,Furniture,23
+2026-06-24,P008,Office Chair,Furniture,23
+2026-06-25,P008,Office Chair,Furniture,30
+2026-06-26,P008,Office Chair,Furniture,24
+2026-06-27,P008,Office Chair,Furniture,27
+2026-06-28,P008,Office Chair,Furniture,31
+2026-06-29,P008,Office Chair,Furniture,19
+2026-06-30,P008,Office Chair,Furniture,24
+2026-07-01,P008,Office Chair,Furniture,28
+2026-07-02,P008,Office Chair,Furniture,23
+2026-07-03,P008,Office Chair,Furniture,20
+2026-07-04,P008,Office Chair,Furniture,27
+2026-07-05,P008,Office Chair,Furniture,32
+2026-07-06,P008,Office Chair,Furniture,25
+2026-07-07,P008,Office Chair,Furniture,22
+2026-07-08,P008,Office Chair,Furniture,22
+2026-07-09,P008,Office Chair,Furniture,23
+2026-07-10,P008,Office Chair,Furniture,25
+2026-07-11,P008,Office Chair,Furniture,32
+2026-07-12,P008,Office Chair,Furniture,31
+2026-07-13,P008,Office Chair,Furniture,25
+2026-07-14,P008,Office Chair,Furniture,21
+2026-07-15,P008,Office Chair,Furniture,22
+2026-07-16,P008,Office Chair,Furniture,26
+2026-07-17,P008,Office Chair,Furniture,22
+2026-07-18,P008,Office Chair,Furniture,29
+2026-07-19,P008,Office Chair,Furniture,30
+2026-07-20,P008,Office Chair,Furniture,22
+2026-07-21,P008,Office Chair,Furniture,23
+2026-07-22,P008,Office Chair,Furniture,25
+2026-07-23,P008,Office Chair,Furniture,26
+2026-07-24,P008,Office Chair,Furniture,27
+2026-07-25,P008,Office Chair,Furniture,32
+2026-07-26,P008,Office Chair,Furniture,30
+2026-07-27,P008,Office Chair,Furniture,24
+2026-07-28,P008,Office Chair,Furniture,23
+2026-07-29,P008,Office Chair,Furniture,24
+2026-07-30,P008,Office Chair,Furniture,26
+2026-07-31,P008,Office Chair,Furniture,26
+2026-08-01,P008,Office Chair,Furniture,26
+2026-08-02,P008,Office Chair,Furniture,29
+2026-08-03,P008,Office Chair,Furniture,28
+2026-08-04,P008,Office Chair,Furniture,26
+2026-08-05,P008,Office Chair,Furniture,23
+2026-08-06,P008,Office Chair,Furniture,31
+2026-08-07,P008,Office Chair,Furniture,26
+2026-08-08,P008,Office Chair,Furniture,32
+2026-08-09,P008,Office Chair,Furniture,32
+2026-08-10,P008,Office Chair,Furniture,25
+2026-08-11,P008,Office Chair,Furniture,25
+2026-08-12,P008,Office Chair,Furniture,31
+2026-08-13,P008,Office Chair,Furniture,29
+2026-08-14,P008,Office Chair,Furniture,28
+2026-08-15,P008,Office Chair,Furniture,33
+2026-08-16,P008,Office Chair,Furniture,30
+2026-08-17,P008,Office Chair,Furniture,29
+2026-08-18,P008,Office Chair,Furniture,25
+2026-08-19,P008,Office Chair,Furniture,27
+2026-08-20,P008,Office Chair,Furniture,23
+2026-08-21,P008,Office Chair,Furniture,22
+2026-08-22,P008,Office Chair,Furniture,33
+2026-08-23,P008,Office Chair,Furniture,31
+2026-08-24,P008,Office Chair,Furniture,23
+2026-08-25,P008,Office Chair,Furniture,28
+2026-08-26,P008,Office Chair,Furniture,32
+2026-08-27,P008,Office Chair,Furniture,30
+2026-08-28,P008,Office Chair,Furniture,27
+2026-08-29,P008,Office Chair,Furniture,33
+2026-08-30,P008,Office Chair,Furniture,35
+2026-08-31,P008,Office Chair,Furniture,30
+2026-09-01,P008,Office Chair,Furniture,27
+2026-09-02,P008,Office Chair,Furniture,28
+2026-09-03,P008,Office Chair,Furniture,28
+2026-09-04,P008,Office Chair,Furniture,29
+2026-09-05,P008,Office Chair,Furniture,33
+2026-09-06,P008,Office Chair,Furniture,33
+2026-09-07,P008,Office Chair,Furniture,31
+2026-09-08,P008,Office Chair,Furniture,30
+2026-09-09,P008,Office Chair,Furniture,29
+2026-09-10,P008,Office Chair,Furniture,31
+2026-09-11,P008,Office Chair,Furniture,27
+2026-09-12,P008,Office Chair,Furniture,37
+2026-09-13,P008,Office Chair,Furniture,35
+2026-09-14,P008,Office Chair,Furniture,35
+2026-09-15,P008,Office Chair,Furniture,25
+2026-09-16,P008,Office Chair,Furniture,26
+2026-09-17,P008,Office Chair,Furniture,29
+2026-09-18,P008,Office Chair,Furniture,29
+2026-09-19,P008,Office Chair,Furniture,38
+2026-09-20,P008,Office Chair,Furniture,32
+2026-09-21,P008,Office Chair,Furniture,30
+2026-09-22,P008,Office Chair,Furniture,31
+2026-09-23,P008,Office Chair,Furniture,30
+2026-09-24,P008,Office Chair,Furniture,26
+2026-09-25,P008,Office Chair,Furniture,31
+2026-09-26,P008,Office Chair,Furniture,37
+2026-09-27,P008,Office Chair,Furniture,35
+2026-09-28,P008,Office Chair,Furniture,29
+2026-09-29,P008,Office Chair,Furniture,29
+2026-09-30,P008,Office Chair,Furniture,28
+2026-10-01,P008,Office Chair,Furniture,30
+2026-10-02,P008,Office Chair,Furniture,28
+2026-10-03,P008,Office Chair,Furniture,32
+2026-10-04,P008,Office Chair,Furniture,32
+2026-10-05,P008,Office Chair,Furniture,27
+2026-10-06,P008,Office Chair,Furniture,29
+2026-10-07,P008,Office Chair,Furniture,28
+2026-10-08,P008,Office Chair,Furniture,29
+2026-10-09,P008,Office Chair,Furniture,29
+2026-10-10,P008,Office Chair,Furniture,33
+2026-10-11,P008,Office Chair,Furniture,37
+2026-10-12,P008,Office Chair,Furniture,28
+2026-10-13,P008,Office Chair,Furniture,27
+2026-10-14,P008,Office Chair,Furniture,29
+2026-10-15,P008,Office Chair,Furniture,24
+2026-10-16,P008,Office Chair,Furniture,27
+2026-10-17,P008,Office Chair,Furniture,36
+2026-10-18,P008,Office Chair,Furniture,30
+2026-10-19,P008,Office Chair,Furniture,31
+2026-10-20,P008,Office Chair,Furniture,32
+2026-10-21,P008,Office Chair,Furniture,28
+2026-10-22,P008,Office Chair,Furniture,29
+2026-10-23,P008,Office Chair,Furniture,31
+2026-10-24,P008,Office Chair,Furniture,33
+2026-10-25,P008,Office Chair,Furniture,36
+2026-10-26,P008,Office Chair,Furniture,27
+2026-10-27,P008,Office Chair,Furniture,27
+2026-10-28,P008,Office Chair,Furniture,27
+2026-10-29,P008,Office Chair,Furniture,29
+2026-10-30,P008,Office Chair,Furniture,31
+2026-10-31,P008,Office Chair,Furniture,33
+2026-11-01,P008,Office Chair,Furniture,31
+2026-11-02,P008,Office Chair,Furniture,26
+2026-11-03,P008,Office Chair,Furniture,29
+2026-11-04,P008,Office Chair,Furniture,32
+2026-11-05,P008,Office Chair,Furniture,29
+2026-11-06,P008,Office Chair,Furniture,27
+2026-11-07,P008,Office Chair,Furniture,35
+2026-11-08,P008,Office Chair,Furniture,33
+2026-11-09,P008,Office Chair,Furniture,27
+2026-11-10,P008,Office Chair,Furniture,26
+2026-11-11,P008,Office Chair,Furniture,31
+2026-11-12,P008,Office Chair,Furniture,22
+2026-11-13,P008,Office Chair,Furniture,30
+2026-11-14,P008,Office Chair,Furniture,32
+2026-11-15,P008,Office Chair,Furniture,33
+2026-11-16,P008,Office Chair,Furniture,31
+2026-11-17,P008,Office Chair,Furniture,26
+2026-11-18,P008,Office Chair,Furniture,26
+2026-11-19,P008,Office Chair,Furniture,27
+2026-11-20,P008,Office Chair,Furniture,29
+2026-11-21,P008,Office Chair,Furniture,32
+2026-11-22,P008,Office Chair,Furniture,30
+2026-11-23,P008,Office Chair,Furniture,26
+2026-11-24,P008,Office Chair,Furniture,30
+2026-11-25,P008,Office Chair,Furniture,28
+2026-11-26,P008,Office Chair,Furniture,28
+2026-11-27,P008,Office Chair,Furniture,27
+2026-11-28,P008,Office Chair,Furniture,31
+2026-11-29,P008,Office Chair,Furniture,36
+2026-11-30,P008,Office Chair,Furniture,27
+2026-12-01,P008,Office Chair,Furniture,26
+2026-12-02,P008,Office Chair,Furniture,30
+2026-12-03,P008,Office Chair,Furniture,26
+2026-12-04,P008,Office Chair,Furniture,26
+2026-12-05,P008,Office Chair,Furniture,32
+2026-12-06,P008,Office Chair,Furniture,32
+2026-12-07,P008,Office Chair,Furniture,28
+2026-12-08,P008,Office Chair,Furniture,31
+2026-12-09,P008,Office Chair,Furniture,28
+2026-12-10,P008,Office Chair,Furniture,22
+2026-12-11,P008,Office Chair,Furniture,27
+2026-12-12,P008,Office Chair,Furniture,32
+2026-12-13,P008,Office Chair,Furniture,32
+2026-12-14,P008,Office Chair,Furniture,27
+2026-12-15,P008,Office Chair,Furniture,27
+2026-12-16,P008,Office Chair,Furniture,26
+2026-12-17,P008,Office Chair,Furniture,28
+2026-12-18,P008,Office Chair,Furniture,25
+2026-12-19,P008,Office Chair,Furniture,30
+2026-12-20,P008,Office Chair,Furniture,38
