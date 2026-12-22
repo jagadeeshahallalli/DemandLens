@@ -1,4 +1,4 @@
-﻿# DemandLens - Intelligent Retail Forecasting Platform
+# DemandLens - Intelligent Retail Forecasting Platform
 
 DemandLens is a full-stack machine learning application for retail sales forecasting, analytics and inventory planning.
 
@@ -58,4 +58,20 @@ Dayananda Sagar University
 
 ## Status
 
-Core functionality implemented and locally tested. Cloud database connectivity verified. Public deployment pending.
+Developed, cloud deployed and functionally tested.
+
+
+## Live Deployment
+
+- Live Website: https://demand-lens-jade.vercel.app/
+- Backend API: https://demandlens-yybg.onrender.com
+- Health Check: https://demandlens-yybg.onrender.com/api/health
+
+### Cloud Architecture
+
+- Frontend: Vercel
+- Backend: Render with Docker
+- Database: TiDB Cloud
+- Version Control: GitHub
+
+Free backend hosting may require a cold start.
